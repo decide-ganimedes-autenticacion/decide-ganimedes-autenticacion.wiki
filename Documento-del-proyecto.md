@@ -1,5 +1,5 @@
 # Documentación del equipo Decide Ganímedes Autentificación
-# Documentación basada en la documentación común del grupo Ganímedes para intentar homogeneizar en la medida de lo posible el Proyecto con algunas adecuaciones.
+Documentación basada en la documentación común del grupo Ganímedes para intentar homogeneizar en la medida de lo posible el Proyecto con algunas adecuaciones.
 
 ## Gestión del cambio, incidencias y depuración
 Detallamos cómo deben de interactuar los varios colaboradores con este repositorio. 
