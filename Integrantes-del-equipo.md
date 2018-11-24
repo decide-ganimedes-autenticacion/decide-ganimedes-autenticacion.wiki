@@ -1,1 +1,6 @@
-asdas
+* David Iglesias Domínguez (davigldom)
+* Carmen Jara Álvarez (carjaralv)
+* Javier Rodríguez Gallego (javrodgal)
+* Rubén Toro Matas (rubtormat)
+* Daniel Castilla Marín (dancasmar)
+* Javier Marín Chaves (framarcha2)
