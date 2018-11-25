@@ -1,0 +1,35 @@
+****23 DE NOVIEMBRE DE 2018****
+
+**REUNIÓN CON TODO EL GRUPO DECIDE GANÍMEDES**
+
+PUNTO 1: Discusión sobre el esquema del proyecto que se va a realizar, llegando a la concluisión que será hacer una organización donde se incluirá decide-ganimedes y cada coordinador se hará cargo de su módulo.
+
+PUNTO 2: Cada grupo deberá subir los issues correspondientes con que tarea van a realizar, además se llega a la conclusión que se deberá hacer un CCS común y una traducción a un segundo lenguaje.
+
+PUNTO 3: Discusión sobre la estructura de los issues, commits y pull request.
+
+PUNTO 4: Se elige al representante del grupo decide-ganimedes (Eduardo del Palacio Lirola)
+
+**TUTORÍA CON JOSÉ ÁNGEL GALINDO DUARTE**
+
+PUNTO 1: La necesidad de Python3 en manage.py se plantea como incidencia. El tutor plantea la necesidad de propagación y por tanto que se decida en la organización como realizarse.
+
+PUNTO 2: Posibilidad de usar Windows; el tuto lo afirma.
+
+PUNTO 3: Preguntamos posibilidad de cambiar el puerto coincidente con Docker. Afinmación del profesor.
+ 
+PUNTO 4: Se le pide información sobre el incremento funcional por persona. Nos remite a consulta con Benavides.
+
+PUNTO 5: Le preguntamos sobre la manera de conectar el proceso de gestión del código con el proceso de gestión de incidencia. Con #.
+
+****24 noviembre de 2018****
+
+**REUNIÓN DE COORDINADORES DECIDE-GANÍMEDES**
+
+PUNTO 1: Se discute sobre el la falta de conocimiento de Django en 4 o 6 grupos. Se propuso mirar los apuntes de Acceso Inteligente a la Infomarción. 
+
+PUNTO 2: Se proponen diferentes mejoras al proyecto y sus respectivos issues.
+
+PUNTO 3: Se habló sobre la organización de los distintos forks de cada subsistema: se propuso que el propietario de cada uno fuera una organización, en vez del coordinador del subsistema -> la propuesta se rechazó.
+
+PUNTO 4: Se propuso que se abriera la wiki a todo los miembros de decide-ganímedes. Aprobado
