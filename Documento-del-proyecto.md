@@ -15,7 +15,7 @@ Para coordinarse con el resto de módulos de Decide-Ganímedes se diferenciarán
 #### Formato
 El formato de las incidencias que se creen en el repositorio, diferenciando según sean cambios/mejoras, tareas o bug, será el siguiente:
 * Título: deberá ser lo más claro y conciso posible, con pocos caracteres, dejando la explicación de la incidencia para la descripción.
-* Descripción
+* Descripción (CORREGIR)
 * * Para cambios/mejoras:
 * * * Describir qué es lo que se tiene actualmente y se quiere cambiar/mejorar
 * * * Describir cómo se quiere cambiar/mejorar y cuál es el motivo
