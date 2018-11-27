@@ -16,21 +16,21 @@ Para coordinarse con el resto de módulos de Decide-Ganímedes se diferenciarán
 El formato de las incidencias que se creen en el repositorio, diferenciando según sean cambios/mejoras, tareas o bug, será el siguiente:
 * Título: deberá ser lo más claro y conciso posible, con pocos caracteres, dejando la explicación de la incidencia para la descripción.
 * Descripción (CORREGIR)
-* * Para cambios/mejoras:
-* * * Describir qué es lo que se tiene actualmente y se quiere cambiar/mejorar
-* * * Describir cómo se quiere cambiar/mejorar y cuál es el motivo
-* * * Describir cuál es el resultado que se espera después de cambiarlo/mejorarlo
-* * Para tareas:
-* * * Referenciar a la tarea padre
-* * * Describir qué y cómo se quiere cambiar/mejorar
-* * * Describir cuál es el resultado que se espera después de esta tarea y qué faltaría por hacer para completar la incidencia padre
-* * Para bugs:
-* * * Información sobre el/los sistema/s operativo/s en los que se conoce que se da el bug (incluyendo si es en máquina virtual o no)
-* * * Información sobre las versiones de los distintos softwares que implican el bug (en nuestro caso, será sobre todo la versión de Python, de Visual Code y de Django o Docker)
-* * * Describir los pasos para replicar el bug
-* * * Describir qué es lo que se esperaba
-* * * Incluir el código de error o el resultado que se ha obtenido (en formato de código)
-* * * Opcional: Información adicional, como una descripción más exhaustiva del error
+  * Para cambios/mejoras:
+    * Describir qué es lo que se tiene actualmente y se quiere cambiar/mejorar
+    * Describir cómo se quiere cambiar/mejorar y cuál es el motivo
+    * Describir cuál es el resultado que se espera después de cambiarlo/mejorarlo
+  * Para tareas:
+    * Referenciar a la tarea padre
+    * Describir qué y cómo se quiere cambiar/mejorar
+    * Describir cuál es el resultado que se espera después de esta tarea y qué faltaría por hacer para completar la incidencia padre
+  * Para bugs:
+    * Información sobre el/los sistema/s operativo/s en los que se conoce que se da el bug (incluyendo si es en máquina virtual o no)
+    * Información sobre las versiones de los distintos softwares que implican el bug (en nuestro caso, será sobre todo la versión de Python, de Visual Code y de Django o Docker)
+    * Describir los pasos para replicar el bug
+    * Describir qué es lo que se esperaba
+    * Incluir el código de error o el resultado que se ha obtenido (en formato de código)
+    * Opcional: Información adicional, como una descripción más exhaustiva del error
 
 #### Asignación de responsables
 En el momento de creación de la incidencia, será asignada a todos los integrantes del equipo, para que todos tengan conocimiento de ella. Posteriormente, se decidirá en una reunión o por el grupo de Telegram del equipo el reparto de tareas, dejando asignados únicamente a los responsables de dicha incidencia.
@@ -85,6 +85,7 @@ Habrán cuatro milestones disponibles a lo largo del desarrollo del proyecto, ca
 * Milestone 2 – Taller de automatización: 18 y 21 de diciembre de 2018
 * Milestone 3 – Entrega y defensa de proyectos: 15 y 18 de enero de 2019
 * Mileston 4 – Mejoras: 31 de enero de 2019
+
 #### Otras consideraciones
 * Se pueden usar los comentarios de las incidencias para cualquier necesidad, ya sea contacto con los demás miembros asignados a la incidencia, tener un historial de avance de la incidencia, o comentar sobre los estados de la misma.
 * El coordinador del módulo debe ser el encargado de revisar cada incidencia, la tenga asignada o no, para comprobar que se cumplen las normas, avisar al responsable en caso contrario, o cerrar la incidencia en caso de que se considere necesario.
@@ -100,10 +101,10 @@ La organización de las distintas ramas está basada en Git Flow, pero adecuada 
 * Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que solo pueda cambiarse una sola línea, ni nada por el estilo. Más bien, se tiene que intentar evitar abarcar más de una incidencia simultáneamente.
 * Los mensajes de los commit deben de ser al mismo tiempo cortos y descriptivos. 
 * Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit. Para ello, en la descripción del mensaje del commit, se añadirá:
-* * Para hacer mención a una incidencia: ref #NúmeroDeIncidencia
-* * Para indicar cierre de forma general: Closed #NúmeroDeIncidencia
-* * Para indicar cierre por que ha sido arreglado un bug: Fixed #NúmeroDeIncidencia
-* * Para indicar cierre por que ha sido resuelto un cambio: Resolved #NúmeroDeIncidencia
+  * Para hacer mención a una incidencia: ref #NúmeroDeIncidencia
+  * Para indicar cierre de forma general: Closed #NúmeroDeIncidencia
+  * Para indicar cierre por que ha sido arreglado un bug: Fixed #NúmeroDeIncidencia
+  * Para indicar cierre por que ha sido resuelto un cambio: Resolved #NúmeroDeIncidencia
 * Los commits deben de realizarse siempre de la rama de tarea a la de Develop. 
 
 #### Pull request (En corrección)
