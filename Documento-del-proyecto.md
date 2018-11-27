@@ -99,20 +99,18 @@ La organización de las distintas ramas está basada en Git Flow, pero adecuada 
 
 #### Commits
 * Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que solo pueda cambiarse una sola línea, ni nada por el estilo. Más bien, se tiene que intentar evitar abarcar más de una incidencia simultáneamente.
-* Los mensajes de los commit deben de ser al mismo tiempo cortos y descriptivos. 
-* Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit. Para ello, en la descripción del mensaje del commit, se añadirá:
+* Los mensajes de los commit deben de ser al mismo tiempo cortos y descriptivos, a menos que el commit sea el que vaya a cerrar una incidencia. Entonces el commit debe contener, aparte del título descriptivo, una descripción de lo que se ha realizado y hacer referencia a la incidencia de la siguiente manera:
   * Para hacer mención a una incidencia: ref #NúmeroDeIncidencia
   * Para indicar cierre de forma general: Closed #NúmeroDeIncidencia
   * Para indicar cierre por que ha sido arreglado un bug: Fixed #NúmeroDeIncidencia
   * Para indicar cierre por que ha sido resuelto un cambio: Resolved #NúmeroDeIncidencia
+Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit.
 * Los commits deben de realizarse siempre de la rama de tarea a la de Develop. 
 
 #### Pull request (En corrección)
 Cuando se quieran incorporar cambios de la rama Develop a la rama Master, se debe de crear un pull request. Una vez abierto, es necesario que, al menos, 3 integrantes del grupo (sin contar a la persona que ha hecho el pull request, es decir, mayoría absoluta) lo revisen manualmente y lo acepten. La única persona que puede descartar un pull request es el coordinador (davigldom). Estas dos últimas reglas están incluidas en una "Branch protection rule" de la rama master. Si se encontrase algún problema con el código, se deben de solicitar las modificaciones necesarias al colaborador que intentó introducir los cambios.
 
-El formato del pull request debe ser el siguiente:
-* Un título claro y conciso y con pocos caracteres, que resuma por encima el pull request
-* Una descripción que entre más en detalle sobre todo lo que se ha realizado y qué se ha solucionado
+El formato del pull request debe ser el siguiente deberá ser el mismo mensaje que el commit realizado desde la rama de la tarea correspondiente (ver [apartado anterior]()).
 
 ### Gestión de la construcción e integración continua
 Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a la rama master de este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
