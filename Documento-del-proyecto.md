@@ -39,13 +39,13 @@ En el momento de creación de la incidencia, será asignada a todos los integran
 Se establecerán diferentes tipos de etiquetas con el objetivo de categorizar las incidencias y tener un acceso más rápido y ordenado a las mismas. 
 Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos clases:
 
-* __Etiquetas de prioridad__: Designan la importancia o precedencia de una incidencia respecto a otra.
+* __Etiquetas de prioridad__: Designan la importancia o precedencia de una incidencia respecto a otra:
   * `prioridad:crítica`: Debe solucionarse de inmediato
   * `prioridad:alta`: Debe solucionarse cuanto antes
   * `prioridad:media`: Debe solucionarse cuando sea posible
   * `prioridad:baja`: Debe solucionarse en algún momento
 
-* __Etiquetas de tipología de incidencia__: Clasifican la incidencia según el contenido principal de la misma.
+* __Etiquetas de tipología de incidencia__: Clasifican la incidencia según el contenido principal de la misma:
   * `bug`: Algo no funciona
   * `ayuda`: Se necesita ayuda para solucionarse
   * `mejora`: Nueva característica
