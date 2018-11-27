@@ -48,17 +48,28 @@ Designan la importancia o precedencia de una incidencia respecto a otra.
 
 * __Etiquetas de tipología de incidencia__
 Clasifican la incidencia según el contenido principal de la misma.
-`bug`: Algo no funciona 
-`ayuda`: Se necesita ayuda para solucionarse 
+`bug`: Algo no funciona
+
+`ayuda`: Se necesita ayuda para solucionarse
+
 `mejora`: Nueva característica
+
 `cambio`: Solicitud de cambio
-`tarea`: Incidencia hija de una incidencia de mayor envergadura 
-`duplicado`: La incidencia ya existe 
-`inválido`: Esto parece no tener sentido 
-`wontfix`: No se resolverá, funciona como debería  
+
+`tarea`: Incidencia hija de una incidencia de mayor envergadura
+
+`duplicado`: La incidencia ya existe
+
+`inválido`: Esto parece no tener sentido
+
+`wontfix`: No se resolverá, funciona como debería
+
 `pregunta`: Información necesaria
+
 `documentacion`: Implica la realización de documentos
+
 `código`: Implica la realización de código
+
 `investigacion`: Implica la realización de investigación
 
 Para la gestión de incidencias se usará la [herramienta de tracking](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues) que provee la plataforma GitHub.
