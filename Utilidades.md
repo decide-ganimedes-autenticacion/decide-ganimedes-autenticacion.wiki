@@ -5,14 +5,23 @@ situarse en repositorio local (comprobar con ls -a que tenemos el archivo .git)
 desde rama sigupInvestigation:
 
 git pull origin signupInvestigacion
+
 git add .    (desde esa carpeta, por tanto situarse en raiz del proyecto)
+
 git commit
+
 git push origin signupInvestigacion 
+
 git checkout develop 
+
 git pull origin develop
+
 git merge signupInvestigacion --no-ff
+
 git push origin develop 
+
 git log --stat 
+
 
 Pull request desde web de gitHub 
 
