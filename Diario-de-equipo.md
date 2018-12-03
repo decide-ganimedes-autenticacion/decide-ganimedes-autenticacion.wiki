@@ -58,4 +58,4 @@ Se tramitarán las revisiones de incidencias corrigiendo a otro integrante del e
  
 **Daniel Castilla:** CSS
 
-**Tareas para Javi Marín**: Montar el entorno y sacar vista Miércoles 5 de Noviembre.
+**Tareas para Javi Marín**: Montar el entorno y sacar una vista  antes del Miércoles 5 de Noviembre.
