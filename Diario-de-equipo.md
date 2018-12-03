@@ -38,7 +38,10 @@
 ## **REUNION DE PLANIFICACIÓN DEL MILESTONE**
 
 **PUNTO 1**: Se resumen las impresiones del primer Milestone de cada integrante.
+
 **PUNTO 2**: Se realiza la repartición de tareas para el segundo Milestone.
+
+**PUNTO 3**: Se habla con el integrante del equipo Javier Marín por la falta de interés en el primer Milestone, proponiéndole un acuerdo en el que deberá desplegar la aplicación Decide e incrementar una vista en una semana (**Fecha límite**: 5 de noviembre de 2018) para permanecer en el equipo. No se le asignará otra tarea hasta haber conseguido lo propuesto.
 
 **Tarea para todos**:
 Se debe revisar la wiki completa.
@@ -55,4 +58,4 @@ Se tramitarán las revisiones de incidencias corrigiendo a otro integrante del e
  
 **Daniel Castilla:** CSS
 
-**Tareas para Javi Marin**: Montar el entorno y sacar vista Miércoles 5 de Noviembre.
+**Tareas para Javi Marín**: Montar el entorno y sacar vista Miércoles 5 de Noviembre.
