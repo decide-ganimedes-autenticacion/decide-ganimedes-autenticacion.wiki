@@ -35,4 +35,5 @@ git fetch origin
 
 # Si cambios en local y rama con conflicto
 evita merge y baja de rama a local
+
 git pull --rebase
