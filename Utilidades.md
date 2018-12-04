@@ -29,3 +29,10 @@ Pull request desde web de gitHub
 # editar último commit
 git commit --amend
 
+# actualizar todas las ramas 
+(ojo!! TODAS, incluidas las de decide no nuestras)
+git fetch origin
+
+# Si cambios en local y rama con conflicto
+evita merge y baja de rama a local
+git pull - - rebase
