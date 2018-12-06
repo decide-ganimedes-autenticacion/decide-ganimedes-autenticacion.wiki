@@ -81,3 +81,13 @@ Rubén se encargará de solucionar el problema con el gitignore que se ha produc
 ** Situación de los trabajos:
 
 Cada componente informa de la situación de los trabajos abordados, que se van desarrollando conforme a lo acordado, salvo que los issues iniciados en otros subsistemas no están muy definidos aun.
+
+## **Comunicación Javi Marín**
+
+# ****06 diciembre de 2018****
+
+Javi Marín comunica en el grupo de telegram que se encontraba fuera y no pudo asistir a la videoconferencia y que ha conseguido el despliegue de la aplicación.No habiendo realizado cambio alguno aunque dice seguir trabando.
+
+Se le comunica la decisión adoptada en el día de ayer.
+
+
