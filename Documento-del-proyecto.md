@@ -102,9 +102,9 @@ La organización de las distintas ramas está basada en Git Flow, pero adecuada 
   * Para indicar cierre de forma general: Closed #NúmeroDeIncidencia
   * Para indicar cierre por que ha sido arreglado un bug: Fixed #NúmeroDeIncidencia
   * Para indicar cierre por que ha sido resuelto un cambio: Resolved #NúmeroDeIncidencia
+* Los commits deben de realizarse siempre de la rama de tarea a la de Develop. 
 
 Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit.
-* Los commits deben de realizarse siempre de la rama de tarea a la de Develop. 
 
 #### Pull request (En corrección)
 Cuando se quieran incorporar cambios de la rama Develop a la rama Master, se debe de crear un pull request. Una vez abierto, es necesario que, al menos, 3 integrantes del grupo (sin contar a la persona que ha hecho el pull request, es decir, mayoría absoluta) lo revisen manualmente y lo acepten. La única persona que puede descartar un pull request es el coordinador (davigldom). Estas dos últimas reglas están incluidas en una "Branch protection rule" de la rama master. Si se encontrase algún problema con el código, se deben de solicitar las modificaciones necesarias al colaborador que intentó introducir los cambios.
