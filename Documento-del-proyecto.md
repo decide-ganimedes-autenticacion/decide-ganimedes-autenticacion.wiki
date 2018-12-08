@@ -102,6 +102,7 @@ La organización de las distintas ramas está basada en Git Flow, pero adecuada 
   * Para indicar cierre de forma general: Closed #NúmeroDeIncidencia
   * Para indicar cierre por que ha sido arreglado un bug: Fixed #NúmeroDeIncidencia
   * Para indicar cierre por que ha sido resuelto un cambio: Resolved #NúmeroDeIncidencia
+
 Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit.
 * Los commits deben de realizarse siempre de la rama de tarea a la de Develop. 
 
