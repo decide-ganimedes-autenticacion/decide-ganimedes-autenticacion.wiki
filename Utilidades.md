@@ -41,10 +41,15 @@ git pull --rebase
 # Renovar BD tras cambio
 
 sudo su - postgres
+
 >dropdb 'decide'
+
 >psql -c "create database decide owner decide"
+
 >exit
+
 sudo python3 ./manage.py makemigrations
+
 sudo python3 ./manage.py migrate
 
 
