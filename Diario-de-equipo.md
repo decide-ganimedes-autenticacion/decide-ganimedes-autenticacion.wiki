@@ -100,7 +100,12 @@ Asistentes: David, Rubén, Javi y Carmen
 Se ha detectado que travís no estaba funcionando (estaba conectado al repositorio antiguo, no a la organización)
 Se ha modificado y ya se encuentra activo.
 
-Hemos acordado activarlo no solo para la rama master como teníamos sino para todas. Se busca sintaxis y se hace commit.
+Hemos acordado activarlo no solo para la rama master, como teníamos, sino para todas. Se busca sintaxis y se hace commit. La sintaxis sería la siguiente:
+
+branches:
+only:
+  - gh-pages
+  - /.*/
 
 Se he realizado pruebas con tradución, con la funcionalidad signup. 
 
