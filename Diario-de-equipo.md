@@ -91,4 +91,20 @@ Javi Marín comunica en el grupo de telegram que se encontraba fuera y no pudo a
 
 Se le comunica la decisión adoptada en el día de ayer.
 
+# ****10 diciembre de 2018****
+
+## **Trabajo automatización**
+
+Asistentes: David, Rubén, Javi y Carmen
+
+Se ha detectado que travís no estaba funcionando (estaba conectado al repositorio antiguo, no a la organización)
+Se ha modificado y ya se encuentra activo.
+
+Hemos acordado activarlo no solo para la rama master como teníamos sino para todas. Se busca sintaxis y se hace commit.
+
+Se he realizado pruebas con tradución, con la funcionalidad signup. 
+
+Se acuerda proponerle al profesor de práctica, mantener unicamente la vista de nuevo-usuario, ya que utiliza formulario y completa más funcionalidades juntas.
+
+Eso supondrá desechar los test y vistas ya realizadas de signup.
 
