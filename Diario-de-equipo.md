@@ -125,3 +125,5 @@ Se pregunta por la situación de código realizado pero que se va ha borrar para
 ## **INCIDENCIA LOGIN: REUNIÓN DE URGENCIA**
 
 Cabina y Otros subsistemas con problema en el login. Situación estaba solucionada pero al haberse realizado numerosos commit en la práctica de Heroku, estábamos intentando estudiar como eliminarlos. Ante la necesidad de los compañeros/as se decide subir.
+
+En el grupo general, no quieren subida de Heroku actualmente, por lo que se elimina y se sube sin su configuración.
