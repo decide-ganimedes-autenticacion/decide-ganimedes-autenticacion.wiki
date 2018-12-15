@@ -116,3 +116,12 @@ Eso supondrá desechar los test y vistas ya realizadas de signup.
 # ****12 DE DICIEMBRE DE 2018****
 
 ## **TUTORÍA**
+
+Se comunica la situación en el equipo (Javi no ha asistido)
+Se pregunta por la situación de código realizado pero que se va ha borrar para dejar otra funcionalidad. Nos comenta referenciemos el commit de borrado.
+
+# ****15 DE DICIEMBRE DE 2018****
+
+## **INCIDENCIA LOGIN: REUNIÓN DE URGENCIA**
+
+Cabina y Otros subsistemas con problema en el login. Situación estaba solucionada pero al haberse realizado numerosos commit en la práctica de Heroku, estábamos intentando estudiar como eliminarlos. Ante la necesidad de los compañeros/as se decide subir.
