@@ -113,3 +113,6 @@ Se acuerda proponerle al profesor de práctica, mantener unicamente la vista de 
 
 Eso supondrá desechar los test y vistas ya realizadas de signup.
 
+# ****12 DE DICIEMBRE DE 2018****
+
+## **TUTORÍA**
