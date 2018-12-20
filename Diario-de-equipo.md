@@ -133,3 +133,10 @@ En el grupo general, no quieren subida de Heroku actualmente, por lo que se elim
 ## **PRIORIZANDO TAREAS PENDIENTES**
 
 Dada la cercaní del M2, se prioriza poner nuevamente heroku automatizado, los texts y la resolución del bug
+
+# ****20 DE DICIEMBRE DE 2018****
+
+## **REPO PADRE HA RECOGIDO CAMBIOS NO DESEADOS**
+
+Cambios de distintos módulos que no han realizado pull request. El proyecto no funciona. Los tests tampoco se pasan.
+Se ha trabajado conjuntamente con otros módulos pero no se localiza el problema. Se va a visitar al tutor.
