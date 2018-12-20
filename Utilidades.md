@@ -54,4 +54,11 @@ sudo python3 ./manage.py migrate
 
 
 
+# actualizar rama tarea con datos rama develop
+
+situado en rama tarea
+
+git merge develop
+
+
 
