@@ -139,4 +139,20 @@ Dada la cercaní del M2, se prioriza poner nuevamente heroku automatizado, los t
 ## **REPO PADRE HA RECOGIDO CAMBIOS NO DESEADOS**
 
 Cambios de distintos módulos que no han realizado pull request. El proyecto no funciona. Los tests tampoco se pasan.
-Se ha trabajado conjuntamente con otros módulos pero no se localiza el problema. Se va a visitar al tutor.
+Se ha trabajado conjuntamente con otros módulos pero no se localiza el problema. Se va a visitar al tutor.Se ha retrocedido en el repositorio de autenticación. Repositorio padre pendiente de consulta con tutor.
+
+# ****21 DE DICIEMBRE DE 2018****
+
+## **REVISIÓN M2**
+
+Hay que mejorar lo siguiente:
+
+*Automatizar más el script
+
+*Comentar issues
+
+*Realizar versiones
+
+
+Del repositorio general: posibilidad de rama, realizar lo que hemos hecho para recuperar, lo que veamos
+
