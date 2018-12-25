@@ -61,4 +61,12 @@ situado en rama tarea
 git merge develop
 
 
+# permisos para tests
+
+En la shell de postgres:
+
+psql -c "ALTER USER decide CREATEDB"
+
+
+
 
