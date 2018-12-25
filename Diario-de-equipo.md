@@ -156,3 +156,8 @@ Hay que mejorar lo siguiente:
 
 Del repositorio general: posibilidad de rama, realizar lo que hemos hecho para recuperar, lo que veamos
 
+# ****25 DE DICIEMBRE DE 2018****
+
+## **ELIMINACIÓN TRABAJO PREVIO**
+
+Tal como comentamos en la tutoría del 12/12/18, se ha procedido al borrado del trabajo previo de signup: commit bd4858524b13d36cbd26016d03e90f9f80e1a471 
