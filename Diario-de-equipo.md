@@ -163,4 +163,6 @@ Del repositorio general: posibilidad de rama, realizar lo que hemos hecho para r
 Tal como comentamos en la tutoría del 12/12/18, se ha procedido al borrado del trabajo previo de signup. commit:
 bd4858524b13d36cbd26016d03e90f9f80e1a471
 
+0306e9160781d37040903816aca6866c5338b2cf
+
  
