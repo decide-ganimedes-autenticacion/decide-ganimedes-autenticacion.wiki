@@ -195,3 +195,5 @@ Donde:
 
 Quedamos a la espera del equipo de visualización, el cual debe actualizar la rama Master del padre con todos sus cambios, para integrarnos con el resto del módulo. Para ello se ha organizado otra reunión para el día 30 de Diciembre de 2018.
 
+Con vistas a tener una release del milestone 2, se va a crear manualmente dicha release antes de la integración con los demás módulos de las nuevas funcionalidades. A partir de esta release, se comenzarán las nuevas release relacionadas con el Milestone 3.
+
