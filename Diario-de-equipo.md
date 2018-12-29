@@ -166,4 +166,14 @@ bd4858524b13d36cbd26016d03e90f9f80e1a471
 
 0306e9160781d37040903816aca6866c5338b2cf
 
- 
+ # ****28 DE DICIEMBRE DE 2018****
+
+## **REUNIÓN GRUPO**
+
+Se plantea las posibles soluciones al issue #35 que afecta a todo decide-ganímedes. Se sube una de ella y se comenta la situación para su replicado en el repositorio padre. 
+
+Se realizan pruebas de automatización de las releases. Sin éxito la creación de etiquetas.
+
+Se prepara la subida de heroku al repositorio padre.
+
+Se convoca nueva reunión el 29 de 2018, para seguir trabajando en el tema release y actualizar la rama master para la subida de heroku.
