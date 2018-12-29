@@ -64,7 +64,7 @@ Se tramitarán las revisiones de incidencias corrigiendo a otro integrante del e
 
 ## **REUNIÓN DE REVISIÓN**
 
-**Revisión tareas con fecha límite Javi Marín
+**Revisión tareas con fecha límite Javi Marín**
 
 Javi Marín, no se conecta ni envía mensaje alguno a la videoconferencia que tenemos constancia conoce por la hora de conexión al grupo de telegram.
 
@@ -72,13 +72,13 @@ Dado que durante el día ha estado preguntando en el grupo problemas relacionado
 
 Se acuerda pedir tutoría con nuestro profesor de práctica para comunicárselo a la que se le invitará a acudir para que manifieste su punto de vista.
 
-**Problema con pull request
+**Problema con pull request**
 
 Se informa que nos han indicado que el pull request acumula commit hasta la última aprobación, en contra de lo que pensábamos, que era que acumulaba commit hasta su petición.
 
 Rubén se encargará de solucionar el problema con el gitignore que se ha producido por este desconocimiento.
 
-** Situación de los trabajos:
+** Situación de los trabajos:**
 
 Cada componente informa de la situación de los trabajos abordados, que se van desarrollando conforme a lo acordado, salvo que los issues iniciados en otros subsistemas no están muy definidos aun.
 
