@@ -165,10 +165,6 @@ Tal como comentamos en la tutoría del 12/12/18, se ha procedido al borrado del 
 Commit [#bd48585](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/commit/bd4858524b13d36cbd26016d03e90f9f80e1a471)
 
 Merge [#0306e91](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/commit/0306e9160781d37040903816aca6866c5338b2cf)
-***
-
-
-0306e9160781d37040903816aca6866c5338b2cf
 
  # ****28 DE DICIEMBRE DE 2018****
 
