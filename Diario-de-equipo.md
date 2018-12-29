@@ -78,7 +78,7 @@ Se informa que nos han indicado que el pull request acumula commit hasta la últ
 
 Rubén se encargará de solucionar el problema con el gitignore que se ha producido por este desconocimiento.
 
-** Situación de los trabajos: **
+**Situación de los trabajos:**
 
 Cada componente informa de la situación de los trabajos abordados, que se van desarrollando conforme a lo acordado, salvo que los issues iniciados en otros subsistemas no están muy definidos aun.
 
