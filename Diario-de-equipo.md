@@ -193,3 +193,5 @@ Donde:
 - YYYY se corresponderá al año en el que se realiza la release.
 - Tanto X como Y deberemos definirlos a mano en el script e incrementarlos cuando consideremos oportunos.
 
+Quedamos a la espera del equipo de visualización, el cual debe actualizar la rama Master del padre con todos sus cambios, para integrarnos con el resto del módulo. Para ello se ha organizado otra reunión para el día 30 de Diciembre de 2018.
+
