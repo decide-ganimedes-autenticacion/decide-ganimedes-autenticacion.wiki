@@ -166,7 +166,7 @@ Commit [#bd48585](https://github.com/decide-ganimedes-autenticacion/decide-ganim
 
 Merge [#0306e91](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/commit/0306e9160781d37040903816aca6866c5338b2cf)
 
- # ****28 DE DICIEMBRE DE 2018****
+# ****28 DE DICIEMBRE DE 2018****
 
 ## **REUNIÓN GRUPO**
 
@@ -177,3 +177,19 @@ Se realizan pruebas de automatización de las releases. Sin éxito la creación 
 Se prepara la subida de heroku al repositorio padre.
 
 Se convoca nueva reunión el 29 de 2018, para seguir trabajando en el tema release y actualizar la rama master para la subida de heroku.
+
+# ****29 DE DICIEMBRE DE 2018****
+
+## **REUNIÓN GRUPO**
+
+Se realiza la automatización de creación de Releases. Todo el proceso queda explicado en la Issue #59.
+Finalmente se ha decidido que la nomenclatura de las releases sea la siguiente: 
+- vM.X.ZZZ-YYYY
+
+Donde:
+- M corresponderá al milestone actual. Por ejemplo, si nos encontramos en el Milstone 1 será "1".
+- X se podrá ir agregando según estimemos por cada funcionalidad o Issue que completemos.
+- Z se corresponderá al "BUILD_NUMBER" de travis, el cual se aumentará de manera automática.
+- YYYY se corresponderá al año en el que se realiza la release.
+- Tanto X como Y deberemos definirlos a mano en el script e incrementarlos cuando consideremos oportunos.
+
