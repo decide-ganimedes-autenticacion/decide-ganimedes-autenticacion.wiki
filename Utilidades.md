@@ -69,7 +69,7 @@ En la shell de postgres:
 psql -c "ALTER USER decide CREATEDB"
 
 
-#Actualizar del repositorio padre
+# Actualizar del repositorio padre
 
 git remote add principal urlrepositoriogithub
 
