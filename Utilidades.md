@@ -1,8 +1,9 @@
 # Ej subida desde modificación en local de rama de tarea signupInvestigation hasta rama master
 
 
-situarse en repositorio local (comprobar con ls -a que tenemos el archivo .git)
-desde rama sigupInvestigation:
+Situarse en repositorio local (comprobar con ls -a que tenemos el archivo .git)
+
+Desde rama sigupInvestigation:
 
 git pull origin signupInvestigacion
 
@@ -23,14 +24,14 @@ git push origin develop
 git log --stat 
 
 
-Pull request desde web de gitHub 
+Pull request desde web de GitHub 
 
 
-# editar último commit
+# Editar último commit
 git commit --amend
 
-# actualizar todas las ramas 
-(ojo!! TODAS, incluidas las de decide no nuestras)
+# Actualizar todas las ramas 
+(ojo!! TODAS, incluidas las de decide que no son nuestras)
 git fetch origin
 
 # Si cambios en local y rama con conflicto
@@ -54,14 +55,14 @@ sudo python3 ./manage.py migrate
 
 
 
-# actualizar rama tarea con datos rama develop
+# Actualizar rama tarea con datos rama develop
 
 situado en rama tarea
 
 git merge develop
 
 
-# permisos para tests
+# Permisos para tests
 
 En la shell de postgres:
 
