@@ -197,3 +197,8 @@ Quedamos a la espera del equipo de visualización, el cual debe actualizar la ra
 
 Con vistas a tener una release del milestone 2, se va a crear manualmente dicha release antes de la integración con los demás módulos de las nuevas funcionalidades. A partir de esta release, se comenzarán las nuevas release relacionadas con el Milestone 3.
 
+# **** 02 DE ENERO DE 2018****
+
+## **REUNIÓN GRUPO**
+
+Se decide realizar traer cambios de padre en rama nueva.
