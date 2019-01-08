@@ -10,5 +10,7 @@ traducción da problema httprequest
 
 Automatizar 2º número release
 
+Mensaje de la release
+
 Personalizar travis por subsistema
 
