@@ -19,6 +19,10 @@
 [Gestión de la construcción e integración continua](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
 
 [Gestión de liberaciones, despliegue y entregas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas)
+- Liberaciones
+- Despliegue
+- Entregas
+
 
 [Mapa de herramientas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Mapa-de-herramientas)
 
