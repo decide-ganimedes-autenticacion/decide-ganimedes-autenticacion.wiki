@@ -4,7 +4,7 @@
  
 **Issue Templete detallada y específica**
 
-Como ya se ha indicado en el apartado [Nombre apartado](Url), existen plantillas específicas (imagen 1) y etiquetas asociadas para distintas tipologías de bugs (imagen 2). Según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna. (imágenes 3 y 4)
+Como ya se ha indicado en el apartado [Gestión de incidencias](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias), existen plantillas específicas (imagen 1) y etiquetas asociadas para distintas tipologías de bugs (imagen 2). Según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna. (imágenes 3 y 4)
 También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre.(Imagen 5)
 
 
