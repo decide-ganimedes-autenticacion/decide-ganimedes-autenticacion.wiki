@@ -31,4 +31,6 @@
 
 [Diario del equipo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Diario-de-equipo)
 
+[Utilidades](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Utilidades)
+
 [Conclusiones y trabajo futuro](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Conclusiones-y-trabajo-futuro)
