@@ -1,3 +1,1 @@
-Decide-Ganímedes | Módulo de Autenticación
-
-2018-2019
+Decide-Ganímedes | Módulo de Autenticación | 2018-2019 ![image](https://user-images.githubusercontent.com/14946011/51077150-901f6380-16a2-11e9-94f1-f970176b5926.png)
