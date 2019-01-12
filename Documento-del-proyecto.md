@@ -383,4 +383,137 @@ Además, si los test de Travis tampoco pasan, se impediría la aceptación del P
 
 ![image](https://user-images.githubusercontent.com/14946011/51067571-b8ac4c80-1613-11e9-974d-0a9b3d5e9678.png)
 
+**Paso 10: Test de travis, release y despliegue en Heroku**
+
+Cuando se acepta un pull request a nuestra rama master comienzan a pasarse automáticamente los test de travis de manera automática.
+
+Además, puesto que se ha realizado un cambio a la rama master, tenemos configurada la automatización de la release.
+
+Por último, tras la creación de la release, travis pasará automáticamente de nuevo sus test sobre ésta y sólo, en el caso de que todos los test anteriores desde la aceptación del pull request hayan pasado satisfactoriamente, comenzará de manera automática el despliegue de Heroku.
+
+Podemos consultar los test de travis y el despliegue de Heroku de este cambio en los siguientes enlaces:
+
+- [Comprobación de travis tras la aceptación del pull request](https://travis-ci.org/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/builds/478715590)
+- [Comprobación de travis sobre la nueva release creada](https://travis-ci.org/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/builds/478716554)
+- [Build de Heroku](https://dashboard.heroku.com/apps/ganimedes-authentication/activity/builds/e3ddc76d-11f7-4ab6-ad0b-d416cad88813)
+- [Despliegue de Heroku](https://dashboard.heroku.com/apps/ganimedes-authentication/activity/releases/d520d72a-4317-4cd5-8bd4-36acf3841f82)
+
+**Paso 11: Integrar cambios en masterPR**
+
+"masterPR" es una rama creada únicamente con la finalidad de enviar nuestros cambios a la rama del repositorio padre.
+Es por esto, que al integrar nuestros cambios en dicha rama, tendremos que asegurarnos de que los archivos de configuración personalizados para nuestro repositorio se cambian y se dejan tal y como deben aparecer en el repositorio padre.
+
+Lo primero que haremos será actualizar nuestra rama master en local (ya que el pull request se ha aceptado).
+
+```
+$ git checkout master
+$ git pull origin master
+```
+
+Una vez actualizada nos movemos a la rama masterPR, la actualizamos e integramos los nuevos cambios en ella.
+
+```
+$ git checkout masterPR
+$ git pull origin masterPR
+$ git merge master
+```
+
+![image](https://user-images.githubusercontent.com/14946011/51074021-cb596c80-1679-11e9-99c6-aec1b766f0c8.png)
+
+**Paso 12: Excluir cambios personalizados**
+
+Como podremos observar en la imagen anterior, se han agregado muchos archivos nuevos, aparte de los archivos que hemos añadido nosotros.
+Muchos de ellos son configuraciones personalizadas para nuestro repositorio, por lo que habrá que modificarlos como explicaremos a continuación. Pero hay otros archivos que se han modificado en otros módulos. Esto se debe a que el jefe de proyecto va actualizando la rama develop continuamente con los cambios que llegan al repositorio padre. Por lo tanto, en un pull request anterior al nuestro, se integró nuestro repositorio con el del padre, pero no se llegó a actualizar la rama masterPR debido a que no era necesario subir al repositorio padre ninguna funcionalidad nueva. Más adelante, cuando vayamos a crear el pull request al repositorio padre, podremos observar como todas las modificaciones que se han producido en masterPR desaparecen y quedarán únicamente las nuevas que hemos incluido nosotros para la corrección de la incidencia.
+
+Por lo tanto, procedemos a la modificación de los archivos personalizados de nuestro repositorio.
+
+Primero modificaremos el archivo pull_request_template.md.
+
+_Izquierda el personalizado, derecha el del repositorio padre._
+![image](https://user-images.githubusercontent.com/14946011/51074292-cd252f00-167d-11e9-9351-aa1cfd2d84bd.png)
+
+Eliminaremos la carpeta ISSUE_TEMPLATE.
+
+`$ rm -rf .github/ISSUE_TEMPLATE/`
+
+Añadiremos el archivo local_settings.py al gitignore.
+
+![image](https://user-images.githubusercontent.com/14946011/51074372-aadfe100-167e-11e9-8ee8-967775ba08ef.png)
+
+Añadimos el tag (que se encuentra modificado en nuestro repositorio) dentro del archivo travis.yml.
+
+![image](https://user-images.githubusercontent.com/14946011/51074398-fbefd500-167e-11e9-8c1d-1d3db7330283.png)
+
+En el archivo README.md eliminaremos una pequeña información adicional que damos en nuestro repositorio.
+
+_Hay que eliminar las frases seleccionadas_
+![image](https://user-images.githubusercontent.com/14946011/51074437-6e60b500-167f-11e9-9926-9e8a5ef1da91.png)
+![image](https://user-images.githubusercontent.com/14946011/51074427-5721c780-167f-11e9-9b42-c986b3c1a21d.png)
+
+Borraremos el archivo "local_settings.py".
+
+`$ rm ./decide/local_settings.py`
+
+En el archivo Dockerfile sustituiremos la ruta de nuestro repositorio por la del repositorio padre.
+
+![image](https://user-images.githubusercontent.com/14946011/51074488-1fffe600-1680-11e9-87ec-8d40819f6c1a.png)
+
+Y por último borraremos la carpeta scripts (ya que es de uso personalizado para nuestro equipo).
+
+`$ rm -rf ./scripts/`
+
+_Nota: todos los comandos de este paso se han realizado desde la raíz del repositorio._
+
+Una vez finalicemos todos los cambios, los deberemos subir al repositorio para posteriormente enviar al repositorio padre.
+
+```
+$ git add .
+$ git commit
+$ git push origin masterPR
+```
+
+_Visualizando los comandos_
+![image](https://user-images.githubusercontent.com/14946011/51074601-66097980-1681-11e9-9e27-d63f643d6b00.png)
+
+_Contenido del commit_
+![image](https://user-images.githubusercontent.com/14946011/51074563-e2e82380-1680-11e9-9957-e5b8ddd6f04f.png)
+
+**Paso 13: El jefe de equipo creará pull request al padre**
+
+Llegados a este punto, el jefe de equipo deberá crear un pull request al padre con toda la información posible que incluya los nuevos cambios realizados en la rama masterPR.
+
+![image](https://user-images.githubusercontent.com/14946011/51074819-05c80700-1684-11e9-9492-4a3ea6df7463.png)
+
+Una vez que se haya creado, tendrán que pasar los test de travis para que pueda ser aceptado.
+En nuestro repositorio padre hemos definido que para aceptar un pull request debe haberlo revisado previamente otra persona distinta. Por lo que, en este caso, se ha avisado al módulo de cabina, los cuales se han ofrecido para revisar nuestro pull request con rapidez.
+
+![image](https://user-images.githubusercontent.com/14946011/51075027-68220700-1686-11e9-971c-f8f9a6347851.png)
+
+**Paso 14: Verificación de la incidencia**
+
+Lo que deberemos hacer a continuación será actualizar la incidencia.
+Primero comprobaremos que todo está funcionando correctamente una vez más, y en caso positivo actualizaremos el estado de la incidencia a "verificado", puesto que ya se encuentra funcionando en el repositorio padre.
+
+_Comprobación de la incidencia en el repositorio padre_
+![image](https://user-images.githubusercontent.com/14946011/51075148-209c7a80-1688-11e9-81bf-8be1440c0f71.png)
+_Comprobación de la segunda parte de la incidencia en el repositorio padre_
+![image](https://user-images.githubusercontent.com/14946011/51075155-3873fe80-1688-11e9-83f6-27b775a6c498.png)
+
+**Paso 15: Cierre de la incidencia**
+
+Una vez que ya estemos en el estado verificado, procederemos a cerrar la incidencia.
+Para ello, escribiremos un breve comentario y pulsaremos en comentar y cerrar la incidencia.
+
+A su vez, procederemos de igual manera a cerrar la incidencia del repositorio padre, referenciando nuevamente, en el comentario final, la incidencia de nuestro repositorio y la solución que se ha obtenido.
+
+Con el cierre de la incidencia se daría por finalizado el problema. Si por algún motivo, el problema persistiese o se generase nuevamente en un futuro, se debería reabrir la incidencia y explicar el motivo por el que se reabre.
+
+_Cierre de la incidencia en nuestro repositorio_
+![image](https://user-images.githubusercontent.com/14946011/51075204-e5e71200-1688-11e9-9ebf-c07cb70ec24f.png)
+
+_Cierre de la incidencia en el repositorio padre_
+![image](https://user-images.githubusercontent.com/14946011/51075227-0616d100-1689-11e9-82d8-2176f9a76a2e.png)
+
+[Se puede acceder a esta incidencia pulsando aquí.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/93)
+
 
