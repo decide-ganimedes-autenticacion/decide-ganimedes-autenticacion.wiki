@@ -29,4 +29,6 @@
 
 [Ejercicio de propuesta de cambios](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Ejercicio-de-propuesta-de-cambios)
 
+[Diario del equipo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Diario-de-equipo)
+
 [Conclusiones y trabajo futuro](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Conclusiones-y-trabajo-futuro)
