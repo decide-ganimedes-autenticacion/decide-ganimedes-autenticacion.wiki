@@ -181,7 +181,7 @@ Se usará un sistema de integración continua que construya el proyecto y ejecut
 
 ### Gestión del equipo (En desarrollo)
 
-### Ejercicio de propuesta de cambio (En desarrollo también, así que imagina lo que va a ocupar cuando acabe)
+### Ejercicio de propuesta de cambio
 
 Para la realización de este ejercicio se parte de un entorno de desarrollo preparado para trabajar tal y como se expone en el apartado [Entorno de desarrollo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Documento-del-proyecto#entorno-de-desarrollo)
 
