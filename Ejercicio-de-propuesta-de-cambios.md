@@ -157,6 +157,8 @@ Y seguidamente volvemos a proceder con el "paso 5".
 _Comentando incidencia y cambiando estado_
 ![image](https://user-images.githubusercontent.com/14946011/51066478-a11c9600-160a-11e9-8d6f-c6f86ef45e3d.png)
 
+[subir](./#ejercicio-de-propuesta-de-cambio)
+
 **Paso 7: Integrar los cambios en develop**
 
 Este paso consiste en actualizar la rama "develop" con los cambios que hemos realizado en la otra rama.
