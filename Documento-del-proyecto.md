@@ -316,6 +316,6 @@ Se nos abrirá la plantilla personalizada para la creación de Pull Request.
 Una vez creado el pull request será necesaria la aprobación de dos o más miembros del equipo (distintos al creador) para poder aceptarlo.
 Además, si los test de Travis tampoco pasan, se impediría la aceptación del Pull Request como medida de precaución.
 
-![image](https://user-images.githubusercontent.com/14946011/51067398-340cfe80-1612-11e9-9be5-45c0901ca158.png)
+![image](https://user-images.githubusercontent.com/14946011/51067571-b8ac4c80-1613-11e9-974d-0a9b3d5e9678.png)
 
 
