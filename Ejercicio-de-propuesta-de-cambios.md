@@ -1,6 +1,6 @@
 ### Ejercicio de propuesta de cambio
 
-Para la realización de este ejercicio se parte de un entorno de desarrollo preparado para trabajar tal y como se expone en el apartado [Entorno de desarrollo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Documento-del-proyecto#entorno-de-desarrollo)
+Para la realización de este ejercicio se parte de un entorno de desarrollo preparado para trabajar tal y como se expone en el apartado [Entorno de desarrollo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Entorno-de-desarrollo)
 
 Este caso se ha creado explícitamente para mostrar todo el proceso de cambio que seguimos dentro del equipo mediante un ejemplo simple y sencillo, por ello se asume que la solución al problema presentado a continuación no tiene por qué ser real.
 
