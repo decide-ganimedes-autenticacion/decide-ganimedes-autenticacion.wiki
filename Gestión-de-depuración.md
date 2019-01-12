@@ -1,4 +1,63 @@
--
+# Gestión de Depuración
+
+## Informar
+ 
+**Issue Templete detallada y específica**
+
+Como ya se ha indicado en el apartado ....., existen plantillas específicas (imagen 1) y etiquetas asociadas para distintas tipologías de bugs (imagen 2). Según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna. (imágenes 3 y 4)
+También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre.(Imagen 5)
+
+
+_Imagen 1_
+
+_Imagen 2_
+_Imagen 3_
+
+
+_Imagen 4_
+
+_Image 5_
+
+**Incidencias únicas** 
+
+El tratamiento de las issues ha sido individual. Si se detecta más de una en la misma issue, se rehace y separa. Y si una vez cerrada se detecta de nuevo, se reapertura, como podemos ver en la imagen 6
+_Imagen 6_
+
+
+## Reproducir
+
+### Si no dispongo de toda la información:
+No se nos ha dado el caso. La estructura de plantilla ha conllevado que toda incidencia haya estado correctamente documentada.
+
+### Si dispongo de la información:
+Se ha intentado reproducir en en el mismo entorno.
+
+Técnicas de pruebas
+
+Reproducir casos de prueba
+Usar logs
+
+## Diagnosticar
+Hipótesis y experimentos
+
+
+## Arreglar
+Arreglar, pruebas y regresión
+
+Subir a preproducción
+Documentar
+
+Cambiar estado
+
+Analizar
+
+El conjunto de incidencias catalogadas como bugs que nos ha correspondido debugear, han sido de fácil reproducción y detección.  
+
+La estructura de forks utilizada por Decide-Ganímedes, ha resultado por una parte, costosa por la necesidad de replicados, pero por otra parte, a obligado a documentar, dejar constancia y analizar de forma clara para su puesta a disposición de otros módulos.
+
+Como ejemplo:
+
+
 
 
 ## Enlaces de interés (borrar si no son necesarios)
