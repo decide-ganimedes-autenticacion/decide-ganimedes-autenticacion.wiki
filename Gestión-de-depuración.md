@@ -1,6 +1,4 @@
-# Gestión de Depuración
-
-## Informar
+1. ## Informar
  
 **Issue Templete detallada y específica**
 
@@ -18,8 +16,11 @@ _Imagen 2- Etiquetas automáticas_
 
 _Imagen 3_
 
+![Bugs para replicar](https://i.imgur.com/hnxnvhA.png)
 
 _Imagen 4_
+
+![Bug propio](https://i.imgur.com/dvN3zKT.png)
 
 _Image 5- Plantilla Informe de bug_
 
@@ -33,7 +34,7 @@ _Imagen 6- Reapertura de Issue_
 
 ![Reapertura de Issue](https://i.imgur.com/bnfd8Uh.png)
 
-## Reproducir
+2. ## Reproducir
 
 ### Si no dispongo de toda la información:
 No se nos ha dado el caso. La estructura de plantilla ha conllevado que toda incidencia haya estado correctamente documentada.
@@ -54,11 +55,11 @@ _Imagen 8-Pruebas_
 Reproducir casos de prueba
 Usar logs
 
-## Diagnosticar
+3. ## Diagnosticar
 Se han realizado hipótesis y experimentos, tal como hemos podido ver anteriormente en la imagen 7, donde se prevee que el bug pudiese estar relacionado con otro, y en la imagen 8, donde se van realizando pruebas excluyentes.
 
 
-## Arreglar
+4. ## Arreglar
 Arreglar, pruebas y regresión
 
 ![Pruebas en desarrollo e integración](https://i.imgur.com/ghbexah.png)
@@ -71,7 +72,7 @@ Documentar
 
 Cambiar estado
 
-Analizar
+5. ## Analizar
 
 El conjunto de incidencias catalogadas como bugs que nos ha correspondido debugear, han sido de fácil reproducción y detección.  
 
