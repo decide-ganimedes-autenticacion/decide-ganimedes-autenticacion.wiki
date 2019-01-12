@@ -336,5 +336,5 @@ _Cierre de la incidencia en el repositorio padre_
 ## Enlaces de interés (borrar si no son necesarios)
 
 
-**[^^ Ir arriba](./Ejercicio-de-propuesta-de-cambios#ejercicio-de-propuesta-de-cambio)**
+**[^^ Ir arriba](./Ejercicio-de-propuesta-de-cambios#ejercicio-de-propuesta-de-cambio)** 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
