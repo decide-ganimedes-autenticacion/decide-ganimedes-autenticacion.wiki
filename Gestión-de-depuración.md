@@ -41,13 +41,21 @@ No se nos ha dado el caso. La estructura de plantilla ha conllevado que toda inc
 ### Si dispongo de la información:
 Se ha intentado reproducir en en el mismo entorno.
 
+_Imagen 7-Reproducción bug_
+
+![Reproducción bug](https://i.imgur.com/LPM26TX.png)
+
 Técnicas de pruebas
+
+_Imagen 8-Pruebas_
+
+![Pruebas](https://i.imgur.com/JbnwDSK.png)
 
 Reproducir casos de prueba
 Usar logs
 
 ## Diagnosticar
-Hipótesis y experimentos
+Se han realizado hipótesis y experimentos, tal como hemos podido ver anteriormente en la imagen 7, donde se prevee que el bug pudiese estar relacionado con otro, y en la imagen 8, donde se van realizando pruebas excluyentes.
 
 
 ## Arreglar
@@ -56,7 +64,10 @@ Arreglar, pruebas y regresión
 ![Pruebas en desarrollo e integración](https://i.imgur.com/ghbexah.png)
 
 Subir a preproducción
+
 Documentar
+
+![Arreglo documentado](https://i.imgur.com/gHHZTui.png)
 
 Cambiar estado
 
