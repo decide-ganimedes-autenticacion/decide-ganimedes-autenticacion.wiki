@@ -20,14 +20,14 @@ Por tanto, se procede a realizar una explicación de la configuración realizada
 ### Paso 1: Cambiar el script ".travis.yml"
 Lo primero que necesitaremos es realizar una serie de cambios en el script ".travis.yml" para que Travis CI realice la "release" en GitHub después de pasar los tests correspondientes. Para ello partiremos del script de la Imagen 1.
 
-_Imagen 1: Script .travis.yml inicial_
+_Imagen 1 - Script .travis.yml inicial_
 
 ![image](https://user-images.githubusercontent.com/34518143/50725854-dc97fb80-1104-11e9-9cc8-9f46071b3f9a.png)
 
 #### Paso 1.1: Cambiar el apartado "script"
 El primer cambio en dicho script será la inclusión de un comando de git para exportar a un archivo .zip el código del proyecto. Dicho archivo será necesario para realizar la "release" más adelante. Cabe destacar que el archivo se creará en el flujo de trabajo de Travis CI, por lo que se borrara del directorio una vez Travis CI termine, al igual que la base de datos que utilice. Este comando para crear el .zip, el cual se puede observar en la Imagen 2, habrá que escribirlo en el apartado "script" dentro de ".travis.yml".
 
-_Imagen 2: Código del apartado "script" del ".travis.yml"_
+_Imagen 2 - Código del apartado "script" del ".travis.yml"_
 
 ![image](https://user-images.githubusercontent.com/34518143/50725905-ad35be80-1105-11e9-8219-68ef32f863ed.png)
 
@@ -37,19 +37,19 @@ Por otro lado, este comando se encuentra dentro de una condición if. La primera
 
 Despúes del comando, se encuentra un "echo" de un mensaje, utilizado para comprobar en el log de una build de Travis CI si el .zip se ha creado o no, ya que el comando (como se pueden ver en la Imagen 3 y la Imagen 4) siempre devuelve un 0, tanto si entra dentro del if como si no:
 
-_Imagen 3: Caso en el que no ha entrado dentro del if (push a la rama develop)_
+_Imagen 3 - Caso en el que no ha entrado dentro del if (push a la rama develop)_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726039-a3ad5600-1107-11e9-9f53-bcbf62943e5a.png)
 
 
-_Imagen 4: Caso en el que sí ha entrado dentro del if (push a master)_
+_Imagen 4 - Caso en el que sí ha entrado dentro del if (push a master)_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726061-e111e380-1107-11e9-9a56-afff62a07ee0.png)
 
 #### Paso 1.2: Añadir el apartado "before_deploy"
 El segundo cambio será la inclusión de un apartado "before_deploy", el cual utilizaremos para crear la tag correspondiente a la release que se va a generar. El código de dicho apartado se puede ver en la Imagen 5, el cual explicaremos a continuación.
 
-_Imagen 5: Código del apartado "before_deploy" del ".travis.yml"_ 
+_Imagen 5 - Código del apartado "before_deploy" del ".travis.yml"_ 
 
 ![image](https://user-images.githubusercontent.com/34518143/50726091-6e553800-1108-11e9-9dc2-7a91b6b2e6ca.png)
 
@@ -64,7 +64,7 @@ Por último, hay que añadir dicha tag a GitHub. Al último comando se le pasa l
 #### Paso 1.3: Añadir el apartado "deploy"
 El último cambio en ".travis.yml" será la inclusión del apartado "deploy", el cual será el encargado de crear la release. El código de dicho apartado se puede ver en la Imagen 6, y pasaremos a ver a continuación.
 
-_Imagen 6: Código del apartado "deploy" del ".travis.yml"_
+_Imagen 6 - Código del apartado "deploy" del ".travis.yml"_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726195-d6584e00-1109-11e9-9d11-79f596863335.png)
 
@@ -80,14 +80,22 @@ Por último, tenemos que incluir una serie de condiciones en el `on:`:
 - La rama en la que queremos realizar la release, en nuestro caso, será en la rama master (`branch: master`).
 - Usaremos la variable usada al exportar el .zip, "DEPLOY_TRAVIS", para que solo se realice la release si ésta tiene valor 1, para así evitar que se hagan releases si no queremos (`condition: $DEPLOY_TRAVIS = 1`).
 - Para que Travis CI no nos pregunte por la tag que queremos añadir, y así utilice la creada en el apartado "before_deploy"), pondremos `tags: false`.
-Cabe destacar, que estas condiciones también afectan a los comandos del apartado "before_deploy", es decir, Travis CI no realizará dichos comandos si está realizando la build en una rama diferente a la que hemos especificado (master en nuestro caso), o si la variable "DEPLOY_TRAVIS" está a 0. Es por esta razón, que no hemos comprobado estas dos condiciones con un if en el apartado "before_deploy", como sí hicimos en el apartado "script" para el comando que exportaba al .zip.
+Cabe destacar, que estas condiciones también afectan a los comandos del apartado "before_deploy", es decir, Travis CI no realizará dichos comandos si está realizando la build en una rama diferente a la que hemos especificado (master en nuestro caso, ver Imagen 7), o si la variable "DEPLOY_TRAVIS" está a 0. Es por esta razón, que no hemos comprobado estas dos condiciones con un if en el apartado "before_deploy", como sí hicimos en el apartado "script" para el comando que exportaba al .zip.
 
-Otro aspecto importante a recalcar es que, por defecto, los releases no se realizarán al crear un pull request a la rama especificada, solo se creará cuando dicho pull request es aceptado y realizado el "merge".
+_Imagen 7- Mensaje al realizar Travis CI una build en la rama develop_
+
+![image](https://user-images.githubusercontent.com/34518143/50727066-baf34000-1115-11e9-8213-a5556677a1fe.png)
+
+Otro aspecto importante a recalcar es que, por defecto, los releases no se realizarán al crear un pull request a la rama especificada (ver Imagen 8), solo se creará cuando dicho pull request es aceptado y realizado el "merge".
+
+_Imagen 8 - Mensaje al realizar Travis CI una build de un pull request_
+
+![image](https://user-images.githubusercontent.com/34518143/50727073-cb0b1f80-1115-11e9-911e-76e6418d2bd3.png)
 
 ### Paso 2: Creación del "Personal access token"
-Debido a que las organizaciones no tienen un "Personal access token" deberemos crear uno desde la cuenta de GitHub de algunos de los propietarios de dicha organización. Para ello, nos vamos al apartado "Settings" de nuestro perfil, luego a "Developer settings", y ahí entramos en "Personal access tokens". Para crear un nuevo token, pulsamos en el botón de "Generate new token", y nos llevará a una vista como la de la Imagen 7.
+Debido a que las organizaciones no tienen un "Personal access token" deberemos crear uno desde la cuenta de GitHub de algunos de los propietarios de dicha organización. Para ello, nos vamos al apartado "Settings" de nuestro perfil, luego a "Developer settings", y ahí entramos en "Personal access tokens". Para crear un nuevo token, pulsamos en el botón de "Generate new token", y nos llevará a una vista como la de la Imagen 9.
 
-_Imagen 7: Vista de creación de un "personal access token"_
+_Imagen 9 - Vista de creación de un "personal access token"_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726388-a65e7a00-110c-11e9-9fec-b064202fcf09.png)
 
@@ -104,9 +112,9 @@ Una vez instalado, ejecutaremos el siguiente comando, al cual hay que añadirle 
 Este comando nos devolverá el token encriptado (un conjunto bastante extenso de número, letras y símbolos), el cual deberemos añadir en el apartado "deploy" de ".travis.yml", concretamente en `api-key: secure:`.
 
 ### Paso 3: Configuración de las variables de entorno en la web de Travis
-Para configurar las variables de entorno que hemos ido nombrando a lo largo de la explicación, deberemos entrar en la web de [Travis](https://travis-ci.org/), acceder al repositorio de nuestro proyecto, y entrar en "Settings". En esta vista, encontraremos un apartado de "Environment Variables" como el de la Imagen 8.
+Para configurar las variables de entorno que hemos ido nombrando a lo largo de la explicación, deberemos entrar en la web de [Travis](https://travis-ci.org/), acceder al repositorio de nuestro proyecto, y entrar en "Settings". En esta vista, encontraremos un apartado de "Environment Variables" como el de la Imagen 10.
 
-_Imagen 8: Apartado de "Environment Variables" de Travis_
+_Imagen 10 - Apartado de "Environment Variables" de Travis_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726516-b9724980-110e-11e9-9d0b-73354ce6f461.png)
 
@@ -116,9 +124,9 @@ Las variables de entorno que tendremos que crear para que nuestra configuración
 - **DEPLOY_TRAVIS**: cuyo valor será 1 si queremos que se realice la release, u otro si no queremos que se realice.
 - **MILESTONE_TRAVIS**: cuyo valor será el milestone actual del release. Esta variable de entorno es opcional, según como quieras nombrar las tags.
 
-Aparte de estas dos variables de entornos, se pueden crear cualquier otra que ayude a nombrar las tags de las releases. Al final, nuestro apartado de "Environment Variables" debe quedar de una forma parecida a los que se ve en la Imagen 9.
+Aparte de estas dos variables de entornos, se pueden crear cualquier otra que ayude a nombrar las tags de las releases. Al final, nuestro apartado de "Environment Variables" debe quedar de una forma parecida a los que se ve en la Imagen 11.
 
-_Imagen 9: "Environment Variables" configuradas_
+_Imagen 11 - "Environment Variables" configuradas_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726675-c728ce80-1110-11e9-9e48-6eb2b6dc1f11.png)
 
@@ -133,22 +141,22 @@ A lo largo de la configuración realizada en este script para la automatización
 #### Paso 1.1: Modificaciones en el apartado "script"
 En este apartado, realizaremos dos modificaciones: una para que cada repositorio pueda realizar las releases en la rama que prefiera, y otra para que cada repositorio escoja el nombre del fichero .zip que prefiera.
 
-_Imagen 10: Apartado "script de ".travis.yml" modificado_
+_Imagen 12 - Apartado "script de ".travis.yml" modificado_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726805-51256700-1112-11e9-9f55-90f0ac947379.png)
 
-Como podemos observar en la Imagen 10, hemos introducidos dos variables de entorno nuevas:
+Como podemos observar en la Imagen 12, hemos introducidos dos variables de entorno nuevas:
 - **RAMA_TRAVIS**, la cual tendrá como valor el nombre de la rama en la que se quiera realizar las releases.
 - **NOMBRE_ZIP**, la cual tendrá como valor el nombre del fichero .zip que contendrá el código del repositorio.
 
 #### Paso 1.2: Modificaciones en el apartado "before_deploy"
 En este apartado, deberemos introducir tres variables, una para el usuario de GitHub, otra para el email (para que cada repositorio introduzca el usuario y el email con el que van a subir las tags a GitHub), y otra para la forma de la tag que se va a asociar a la release.
 
-_Imagen 11: Apartado "before_deploy" de ".travis.yml" modificado_
+_Imagen 13 - Apartado "before_deploy" de ".travis.yml" modificado_
 
 ![image](https://user-images.githubusercontent.com/34518143/50728743-45946900-112f-11e9-9534-1eb2a2c95334.png)
 
-Nótese en la Imagen 11 que ya no es necesario los comandos para crear la variable "GIT_TAG", ya que ésta pasa a ser una variable de entorno y se creará en la web de Travis. Las tres variables serían:
+Nótese en la Imagen 13 que ya no es necesario los comandos para crear la variable "GIT_TAG", ya que ésta pasa a ser una variable de entorno y se creará en la web de Travis. Las tres variables serían:
 - **USER_TRAVIS**, la cual tendrá como valor el usuario de GitHub para subir las tags.
 - **EMAIL_TRAVIS**,  la cual tendrá como valor el email para subir las tags.
 - **GIT_TAG**, la cual tendrá como valor el formato para la tag que prefiramos, pudiéndosele añadir a este formato otras variables de entorno, como en la configuración anterior.
@@ -156,11 +164,11 @@ Nótese en la Imagen 11 que ya no es necesario los comandos para crear la variab
 #### Paso 1.3: Modificaciones en el apartado "deploy"
 En este apartado, tendremos que incluir tres variables de entorno, dos nombradas anteriormente para el nombre del .zip y la rama de releases, y otra para el token.
 
-_Imagen 12: Apartado "deploy" de ".travis.yml" modificado_
+_Imagen 14 - Apartado "deploy" de ".travis.yml" modificado_
 
 ![image](https://user-images.githubusercontent.com/34518143/50726893-72d31e00-1113-11e9-828c-b7f0cc29fc1f.png)
 
-Las tres variables, a ver en la Imagen 12, serían las siguientes:
+Las tres variables, a ver en la Imagen 14, serían las siguientes:
 - **TOKEN_TRAVIS**, la cual tendrá como valor el número del "Personal access token" creado en GitHub **SIN** pasarlo por el comando `travis encrypt`, es decir, el número del token se copia directamente en la web de Travis para crear dicha variable. Importante mantener en false el selector de "Display value in build log", para que el token no se muestre.
 - **NOMBRE_ZIP**, la cual tendrá como valor el nombre del fichero .zip que contendrá el código del repositorio.
 - **RAMA_TRAVIS**, la cual tendrá como valor el nombre de la rama en la que se quiera realizar las releases.
@@ -168,33 +176,38 @@ Las tres variables, a ver en la Imagen 12, serían las siguientes:
 ### Paso 2: Creación de las variables de entorno en la web de Travis
 Después de modificar el script correctamente, el siguiente paso será añadir todas las variables de entorno que hemos nombrado en él, en la web de Travis. Cada repositorio de cada módulo añadirá todas las variables de entorno con el valor que ellos prefieran, pudiendo así tener cada repositorio unos valores distintos. Esto es muy importante sobre todo para el token de GitHub que, como es lógico, cada repositorio debe tener el suyo propio, así como el nombre de usuario de GitHub y el email. 
 
-Como resultado, nuestro apartado "Environment Variables" de nuestro repositorio en la web de Travis tendría que tener un parecido como el de la Imagen 13.
+Como resultado, nuestro apartado "Environment Variables" de nuestro repositorio en la web de Travis tendría que tener un parecido como el de la Imagen 15.
 
-_Imagen 13: "Environment Variables" modificadas en la web de Travis
+_Imagen 15 - "Environment Variables" modificadas en la web de Travis
 
 ![image](https://user-images.githubusercontent.com/34518143/50728820-2b0ebf80-1130-11e9-94eb-5b572f962a62.png)
 
 ---
 
-## Comprobación de que todo funciona correctamente
-Una vez seguido los pasos anteriores, ya sea para una configuración única de nuestro repositorio o una configuración compartida con los demás módulos, deberíamos tener nuestro ".travis.yml" de alguna de las siguientes dos formas:
+## Uso del script para realizar "releases" automáticas
+Una vez seguido los pasos anteriores, ya sea para una configuración única de nuestro repositorio o una configuración compartida con los demás módulos, deberíamos tener nuestro ".travis.yml" como el de la Imagen 16 o como el de la Imagen 17.
+
+_Imagen 16 - Script para configuración única_
+
 ![image](https://user-images.githubusercontent.com/34518143/50726966-9185e480-1114-11e9-9e78-d2f0be84cd75.png)
-Script para configuración única
+
+
+_Imagen 17 - Script para configuración compartida_
 
 ![image](https://user-images.githubusercontent.com/34518143/50728785-cd7a7300-112f-11e9-9dad-be544a9ad098.png)
-Script para configuración compartida
 
-Para comprobar que todo funciona como debería, tendremos que realizar un push a la rama que hemos especificado para que se haga la release. Para saber que todo se ha realizado con éxito, en el log de Travis CI tendría que aparecer las siguientes líneas:
+Con todo configurado correctamente, ahora se realizará una nueva "release" en GitHub cada vez que aceptemos un pull request a nuestra rama `master`, siempre y cuando definamos la variable "DEPLOY_TRAVIS" a 1. En el log de Travis CI de la build correspondiente al "merge" posterior al pull request, aparecerá un mensaje de que se ha realizado un deploy (ver Imagen 18), que en nuestro caso corresponde al de realizar la "release" en GitHub.
+
+_Imagen 18 - Log de Travis CI indicando que se ha realizado un "deploy"_
+
 ![image](https://user-images.githubusercontent.com/34518143/50727003-12dd7700-1115-11e9-836b-52bb92d3c35e.png)
 
-Y en el apartado "releases" de nuestro repositorio (al lado del apartado "commits"), deberá aparecer la release que acabamos de subir, con el fichero .zip con el nombre elegido, y con la tag que hemos generado:
+Tras esto, en [el apartado "releases" de nuestro repositorio](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/releases) (al lado del apartado "commits"), deberá aparecer la "release" que acabamos de subir (ver Imagen 19), con el fichero .zip con el nombre elegido, y con la tag con el formato que hemos generado, el cual pasaremos a explicar en el siguiente apartado.
+
+_Imagen 19 - Release realizada en nuestro repositorio_
+
 ![image](https://user-images.githubusercontent.com/34518143/50727024-47e9c980-1115-11e9-8605-8cc47af01515.png)
 
-Cabe destacar que el mensaje que aparece después de la tag ("Merge pull request #65 from decide-ganimedes-autenticacion/develop"), aparece siempre si la release se realiza al aceptar un pull request, no así si la release se realiza después de un push, sin pasar por el pull request. Actualmente, desconocemos el motivo de esto y su posible solución.
-
-Por último, se adjunta los mensajes del log de Travis CI cuando se realiza la build en una rama que no es la especificada para que se realicen las releases, y cuando se realiza un pull request: 
-![image](https://user-images.githubusercontent.com/34518143/50727066-baf34000-1115-11e9-8213-a5556677a1fe.png)
-
-![image](https://user-images.githubusercontent.com/34518143/50727073-cb0b1f80-1115-11e9-911e-76e6418d2bd3.png)
+Cabe destacar que el mensaje que aparece después de la tag ("Merge pull request #65 from decide-ganimedes-autenticacion/develop"), aparece siempre si la "release" se realiza al aceptar un pull request, no así si la "release" se realiza después de un push, sin pasar por el pull request. Esto es así debido a que si el push lo hace GitHub (el caso del "merge" tras aceptar un pull request), siempre crea una tag con un mensaje, y dicho mensaje será el del "merge" en cuestión.
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
