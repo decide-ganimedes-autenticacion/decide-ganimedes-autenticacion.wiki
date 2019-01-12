@@ -115,3 +115,207 @@ El formato del pull request debe ser el siguiente deberá ser el mismo mensaje q
 Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a la rama master de este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
 
 ### Gestión del equipo (En desarrollo)
+
+### Ejercicio de propuesta de cambio (En desarrollo también, así que imagina lo que va a ocupar cuando acabe)
+
+Para la realización de este ejercicio se parte de un entorno de desarrollo preparado para trabajar tal y como se expone en el apartado [Entorno de desarrollo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Documento-del-proyecto#entorno-de-desarrollo)
+
+Este caso se ha creado explícitamente para mostrar todo el proceso de cambio que seguimos dentro del equipo mediante un ejemplo simple y sencillo, por ello se asume que la solución al problema presentado a continuación no tiene por qué ser real.
+
+**Ejercicio propuesto**
+
+Uno de los miembros del equipo ha encontrado un error en ciertas traducciones al realizar el despliegue de la aplicación en Heroku.
+Considera que puede ser un error leve pero que debe ser solucionado cuanto antes.
+Además, puesto que es algo que podría tocar cualquier módulo, deberá ponerse en contacto con el resto de grupos para coordinarse y que no trabaje más de un módulo en el mismo error.
+
+**Paso 1: Abrir una incidencia (Issue)**
+
+Para comenzar el proceso de cambio, debemos abrir una incidencia.
+
+![image](https://user-images.githubusercontent.com/14946011/51061625-31031580-15f4-11e9-865d-0a47fcd0548d.png)
+
+En este caso elegimos la primera opción "Informe de bug para replicar".
+Automáticamente se nos generará una incidencia con una plantilla (a rellenar), todos los miembros de la organización asignados por defecto, así como las etiquetas "bug" y "para replicar".
+
+![image](https://user-images.githubusercontent.com/14946011/51061966-69efba00-15f5-11e9-8241-c566b1698ab3.png)
+
+Añadimos la etiqueta "prioridad:media" para indicar el grado de urgencia que tiene la incidencia.
+
+![image](https://user-images.githubusercontent.com/14946011/51062022-9b688580-15f5-11e9-992b-3c3e16be3686.png)
+
+Asignamos la incidencia al proyecto actual, de esta forma, como veremos más adelante, podremos gestionar todas las incidencias que se han asignado a un proyecto concreto. Así como ver el estado del proyecto de un vistazo general.
+
+![image](https://user-images.githubusercontent.com/14946011/51062101-e2ef1180-15f5-11e9-8d03-02d35c0412fe.png)
+
+Además, enlazamos la incidencia con el Milestone en el que queremos que se desarrolle su solución. En nuestro caso es el M3.
+
+![image](https://user-images.githubusercontent.com/14946011/51062200-54c75b00-15f6-11e9-9b0b-8965263e76a8.png)
+
+A continuación escribimos un título descriptivo del problema y rellenamos toda la plantilla con la información necesaria.
+
+![image](https://user-images.githubusercontent.com/14946011/51062919-fea7e700-15f8-11e9-8b3c-ea60fb32cf9c.png)
+
+**Paso 2: Aceptar y comenzar la incidencia**
+
+Como hemos mencionado en el paso 1, podemos acceder a la sección de incidencias de un proyecto, para organizarlas, e incluso automatizar sus acciones.
+En este caso, aceptaremos la incidencia que acaba de crearse en nuestro repositorio moviéndola a la columna de la derecha.
+
+![image](https://user-images.githubusercontent.com/14946011/51063145-fd2aee80-15f9-11e9-9c31-6995282b6bb7.png)
+
+Una vez se haya aceptado, cualquier persona podrá optar por empezar a trabajar en la incidencia si la tiene asignada y ésta aun no se ha comenzado.
+Para ello, tendrá que mover la incidencia a la columna "Comenzado" de la misma forma que antes.
+
+![image](https://user-images.githubusercontent.com/14946011/51063320-c73a3a00-15fa-11e9-9359-89f3e527ad3d.png)
+
+**Paso 3: Replicar incidencia al repositorio padre**
+
+El jefe de proyecto debe replicar la incidencia al repositorio padre. Para poner en conocimiento a todos los módulos del fallo que hay en estos momentos en el repositorio, y evitar que más de un módulo se ponga a trabajar en ello.
+Es por eso, que además de replicar la incidencia la marcará como aceptada y comenzada, al igual que se ha hecho en nuestro repositorio, para hacer ver a todos que ya estamos trabajando en ese fallo.
+
+![image](https://user-images.githubusercontent.com/14946011/51064050-0fa72700-15fe-11e9-88a3-d6a9fd59e718.png)
+
+Además, el jefe de proyecto avisará a su vez de que ésta ha sido replicada, para poder comenzar a trabajar sobre ella sin problemas.
+
+![image](https://user-images.githubusercontent.com/14946011/51064030-fa31fd00-15fd-11e9-8b2b-4804c43326a7.png)
+
+**Paso 4: Corrección y revisión del problema**
+
+Para la realización de este paso, se deben realizar las siguientes tareas:
+- Crear una rama nueva:
+
+Creamos una rama a partir de la rama actualizada "develop". Para ello utilizaremos los siguientes comandos:
+```
+$ git pull origin develop
+$ git checkout -b errorTraduccionesHeroku
+```
+
+![image](https://user-images.githubusercontent.com/14946011/51064342-7b3dc400-15ff-11e9-8514-3389903d0988.png)
+
+Con esto tenemos una rama nueva y actualizada en la que podremos experimentar, probar y corregir todos los cambios necesarios.
+
+- Cambiar el código necesario:
+
+Para cambiar el código, utilizamos la herramienta Visual Studio Code.
+En este caso concreto, hemos descubierto que el error se encuentra en el archivo Procfile
+
+![image](https://user-images.githubusercontent.com/14946011/51064640-fc498b00-1600-11e9-9b6b-12eb6b65148c.png)
+
+Más concretamente a la hora de compilar los mensajes, ya que solamente se encuentra la compilación de los mensajes en Español. Para arreglar el problema, generalizamos el comando para que ejecute la compilación de todos los idiomas disponibles.
+
+![image](https://user-images.githubusercontent.com/14946011/51064692-42065380-1601-11e9-8289-72f85857aabe.png)
+
+- Comprobar que el problema se ha solucionado:
+
+Para la comprobación del problema, tenemos que ejecutar los mismos pasos descritos en la incidencia, y verificar que efectivamente obtenemos el resultado esperado.
+Puesto que, en este caso, el problema se encuentra al realizar un despliegue de Heroku, tendremos que subir el código nuevo al repositorio antes de comprobarlo.
+
+Para ello utilizamos los siguientes comandos:
+
+```
+$ git add Procfile
+$ git commit
+$ git push origin errorTraduccionesHeroku
+```
+
+![image](https://user-images.githubusercontent.com/14946011/51065067-2ac86580-1603-11e9-8fd2-1b2b4445f7c2.png)
+
+Donde, al realizar el commit, escribiremos en la primera línea un título descriptivo, luego dejaremos una línea en blanco y comenzaremos la descripción donde detallaremos un poco más los cambios agregados y referenciaremos la incidencia.
+
+![image](https://user-images.githubusercontent.com/14946011/51065019-fd7bb780-1602-11e9-8348-f738c5b01f81.png)
+
+Una vez que todo el código se ha subido, podremos observar como el commit realizado queda referenciado en la incidencia.
+
+![image](https://user-images.githubusercontent.com/14946011/51065494-5ea48a80-1605-11e9-8436-a192a5d0de70.png)
+
+A continuación, tendremos que ejecutar un despliegue manual de Heroku (ya que por defecto tenemos configurado para que se despliegue únicamente al actualizarse la rama master).
+
+Para ello accedemos a la aplicación de Heroku, y en la pestaña deploy (al final) podremos seleccionar la rama sobre la que queremos forzar el despliegue.
+Una vez finalizado el despliegue podremos acceder a la página de la aplicación donde realizaremos las pruebas antes mencionadas.
+
+![image](https://user-images.githubusercontent.com/14946011/51065234-1afd5100-1604-11e9-802a-dcdaf08fd8dd.png)
+
+En nuestro caso, tras ejecutar los pasos explícitos de la incidencia, comprobamos que se muestra correctamente el catalán traducido:
+
+![image](https://user-images.githubusercontent.com/14946011/51065277-5566ee00-1604-11e9-8dad-4eac6156e134.png)
+
+**Paso 5: Comentar la incidencia y su resolución**
+
+Puesto que ya se ha solucionado el problema, debemos redactar la solución que hemos encontrado para, que si en un futuro hiciera falta, pudiésemos consultar toda la información sobre la incidencia, sabiendo el procedimiento que se siguió hasta resolverse.
+
+Es por esto, que vamos a comentar la incidencia con la solución obtenida.
+Y una vez comentada, actualizaremos su estado
+
+![image](https://user-images.githubusercontent.com/14946011/51065653-50a33980-1606-11e9-9b95-406d3084a799.png)
+
+**Paso 6: Petición de cambio en la incidencia**
+
+Hemos recibido una nueva petición de cambio en la misma incidencia.
+
+![image](https://user-images.githubusercontent.com/14946011/51065925-c4921180-1607-11e9-9f7a-eb248573f50a.png)
+
+Puesto que aún no hemos integrado todos los cambios con el repositorio padre, vamos a corregir ambos errores a la vez. Por lo que lo primero será volver a poner el estado de la incidencia en "comenzado" y repetir el "Paso 4".
+
+En este caso se corrige el error que se menciona en el comentario.
+
+![image](https://user-images.githubusercontent.com/14946011/51066145-d9bb7000-1608-11e9-8a84-41dd29baa0e2.png)
+
+Se sube al repositorio y se comprueba que el mensaje se muestra.
+
+_Mensaje del commit_
+![image](https://user-images.githubusercontent.com/14946011/51066285-96153600-1609-11e9-8451-271980ef1e7a.png)
+
+_Comandos utilizados para subir el código al repositorio_
+![image](https://user-images.githubusercontent.com/14946011/51066307-ae855080-1609-11e9-81a2-91404026f611.png)
+
+_Comprobación en la aplicación de Heroku_
+![image](https://user-images.githubusercontent.com/14946011/51066396-379c8780-160a-11e9-81bd-c51082e0e95d.png)
+
+Y seguidamente volvemos a proceder con el "paso 5".
+
+_Comentando incidencia y cambiando estado_
+![image](https://user-images.githubusercontent.com/14946011/51066478-a11c9600-160a-11e9-8d6f-c6f86ef45e3d.png)
+
+**Paso 7: Integrar los cambios en develop**
+
+Este paso consiste en actualizar la rama "develop" con los cambios que hemos realizado en la otra rama.
+Esto lo realizamos así, ya que la rama master tan sólo la podemos actualizar mediante un "pull reques". Y dichos "pull request" los creamos únicamente desde develop. Por lo que, la últimas comprobaciones, antes de subir los cambios a master, se comprueban en develop integrando todas las funcionalidades de la aplicación.
+
+En este caso, no se han producido más cambios (aparte del que hemos realizado nosotros), pero si hubiese más cambios, al unir ambas ramas podría dar conflictos, los cuales tan sólo tendrían que arreglarse y comprobar que las funcionalidades siguen funcionando correctamente.
+
+Por lo tanto, ejecutaremos los siguientes comandos:
+
+```
+$ git checkout develop
+$ git pull origin develop
+$ git merge errorTraduccionesHeroku
+$ git push origin develop
+```
+
+Y así se vería en la consola:
+
+![image](https://user-images.githubusercontent.com/14946011/51066633-a4fce800-160b-11e9-8ba0-5fe95fd49ebf.png)
+
+**Paso 8: Integración contínua con Travis**
+
+Una vez finalizados los comandos ya habremos integrado ambas ramas.
+Para comprobar que la aplicación sigue funcionando con normalidad utilizaremos la herramienta Travis.
+
+En [esta build](https://travis-ci.org/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/builds/478607817) de Travis podemos ver que se ha efectuado correctamente, por lo que seguiremos adelante en el proceso.
+
+**Paso 9: Pull Request a master**
+
+Para crear el pull request a master utilizaremos GitHub directamente desde la web.
+Para ello, dentro de nuestro repositorio, seleccionaremos la opción "new pull request", elegiremos pasar los cambios de "develop" a "master" y pulsaremos en "create pull request".
+
+![image](https://user-images.githubusercontent.com/14946011/51067226-746b7d00-1610-11e9-80c0-a362cffec933.png)
+
+Se nos abrirá la plantilla personalizada para la creación de Pull Request.
+
+![image](https://user-images.githubusercontent.com/14946011/51067293-27d47180-1611-11e9-9fdb-76b88605be33.png)
+
+Una vez creado el pull request será necesaria la aprobación de dos o más miembros del equipo (distintos al creador) para poder aceptarlo.
+Además, si los test de Travis tampoco pasan, se impediría la aceptación del Pull Request como medida de precaución.
+
+![image](https://user-images.githubusercontent.com/14946011/51067398-340cfe80-1612-11e9-9be5-45c0901ca158.png)
+
+
