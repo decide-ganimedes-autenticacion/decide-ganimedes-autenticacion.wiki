@@ -37,6 +37,8 @@ A continuación escribimos un título descriptivo del problema y rellenamos toda
 
 ![image](https://user-images.githubusercontent.com/14946011/51062919-fea7e700-15f8-11e9-8b3c-ea60fb32cf9c.png)
 
+[subir](./Ejercicio-de-propuesta-de-cambios#ejercicio-de-propuesta-de-cambio)
+
 **Paso 2: Aceptar y comenzar la incidencia**
 
 Como hemos mencionado en el paso 1, podemos acceder a la sección de incidencias de un proyecto, para organizarlas, e incluso automatizar sus acciones.
@@ -156,8 +158,6 @@ Y seguidamente volvemos a proceder con el "paso 5".
 
 _Comentando incidencia y cambiando estado_
 ![image](https://user-images.githubusercontent.com/14946011/51066478-a11c9600-160a-11e9-8d6f-c6f86ef45e3d.png)
-
-[subir](./#ejercicio-de-propuesta-de-cambio)
 
 **Paso 7: Integrar los cambios en develop**
 
