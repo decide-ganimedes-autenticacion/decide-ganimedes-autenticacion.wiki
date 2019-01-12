@@ -333,4 +333,6 @@ _Cierre de la incidencia en el repositorio padre_
 
 [Se puede acceder a esta incidencia pulsando aquí.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/93)
 
+## Enlaces de interés (borrar si no son necesarios)
 
+**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
