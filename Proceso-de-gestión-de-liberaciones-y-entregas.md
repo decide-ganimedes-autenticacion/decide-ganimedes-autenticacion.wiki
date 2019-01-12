@@ -1,8 +1,25 @@
-Después de haber dejado pasar un tiempo para comprobar que no se reportan errores en la automatización de las releases de GitHub con Travis CI, además de que otros módulos han usado esta configuración para hacer sus releases y les funciona correctamente; se va a dejar constancia en este comentario el procedimiento para configurarlo todo correctamente. Este comentario será pasado posteriormente al documento del proyecto, y replicado al repositorio padre de Decide-Ganímedes, si lo requieren. Cabe destacar que el procedimiento parte de tener Travis CI configurado correctamente para realizar la build del proyecto y funcionando a la perfección.
+El proceso de gestión de entregas del proyecto vendrá marcado por una serie de "milestones", cuyas fechas son públicas en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/index.php/Proyecto_-_18/19). Dichas fechas serían las siguientes:
+- _"M0: Inscripción de los grupos"_
+  - _"V 26 Oct (G1 y G2)"_
+- _"M1: Sistema funcionando con incremento"_
+  - _"M 27 Nov (G1 y G2)"_
+- _"M2: Taller de automatización"_
+  - _"Semana del 17 de Diciembre (G1 Y G2 en horarios de teoría y laboratorios)"_
+- _"M3: Entrega y defensa de poyectos"_
+  - _"Semana del 14 de Enero (G1 Y G2 en horarios de teoría  laboratorios)"_
+- _"M4: Mejoras"_
+  - _"31 Enero (G1 y G2) en horario oficial"_
 
-## Configuración de releases automáticas de GitHub con Travis CI
+Al finalizar dichos "milestones", el equipo deberá tener el código del proyecto hasta ese momento disponible en el [repositorio del proyecto](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion), para que sea evaluado por los profesores en las distintas defensas asociadas a dichos "milestones". Aparte del código del proyecto, los profesores se encargarán de evaluar si se han seguido las diferentes gestiones explicadas en los apartados anteriores, todas ellas disponibles en el [repositorio del proyecto](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion). Además, para los "milestones" tres y cuatro, el equipo deberá realizar la entrega a través de un [formulario](https://forms.office.com/Pages/ResponsePage.aspx?id=TmhK77WBHEmpjsezG-bEaQKkCykoczJPnsNJZMMkCNlUQVJTWEYwOUxWSEIzMVhMV083UzNZMVBENy4u) habilitado para ello. Esos dos "milestones", incluirán como entregables, además del [repositorio del proyecto](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion), un documento del proyecto, el entorno de despliegue, y el diario del equipo, como mínimo.
+
+Por otro lado, se ha definido un proceso de gestión de liberaciones, para que el código del proyecto esté disponible en el apartado de "releases" de GitHub. Para ello, cada vez que se añada una nueva funcionalidad (o lo que es lo mismo, aceptar un pull request de nuestra rama `develop` a nuestra rama `master`, según lo visto en la [Gestión del código fuente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)), se creará una nueva "release" en GitHub. Para aprovechar el potencial de automatización de Travis CI (veáse [Gestión de la construcción e integración continua](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)), dichas "releases" se realizan automáticamente siempre que Travis CI pase los tests y realice una "build" correcta de la rama `master` del proyecto. Cabe destacar, como veremos en uno de los apartados de la explicación siguiente, que es posible configurar Travis CI para que no realice la "release" de un pull request concreto, para los casos en los que el equipo vea conveniente que los cambios incluidos en dicho pull request no son suficientes para crear una nueva "release".
+
+Por tanto, se procede a realizar una explicación de la configuración realizada en Travis CI para la automatización de las "releases" en GitHub de nuestro proyecto, diferenciando los casos de si queremos una configuración para un módulo que no pretenda integrarse con el resto de módulos de su subgrupos de prácticas, o el caso de que sí se desee una integración con algunos o todos los demás módulos. Para esta explicación, se partirá de un script ".travis.yml" de Travis CI bien configurado y funcionando correctamente, según lo visto en la [Gestión de la construcción e integración continua](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua).
+
+## Configuración para un único módulo sin necesidad de integrarse
 ### Paso 1: Cambiar el script ".travis.yml"
-Lo primero que necesitaremos es realizar una serie de cambios en el script ".travis.yml" para que Travis CI realice la release en GitHub después de pasar los tests correspondientes. Para ello partiremos del script siguiente:
+Lo primero que necesitaremos es realizar una serie de cambios en el script ".travis.yml" para que Travis CI realice la "release" en GitHub después de pasar los tests correspondientes. Para ello partiremos del script de la Imagen 1:
+_Imagen 1:_
 ![image](https://user-images.githubusercontent.com/34518143/50725854-dc97fb80-1104-11e9-9cc8-9f46071b3f9a.png)
 
 #### Paso 1.1: Cambiar el apartado "script"
