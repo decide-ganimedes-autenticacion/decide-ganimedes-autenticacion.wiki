@@ -8,21 +8,30 @@ Como ya se ha indicado en el apartado [Gestión de incidencias](https://github.c
 También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre.(Imagen 5)
 
 
-_Imagen 1_
+_Imagen 1-Issues templates_
 
-_Imagen 2_
+![Issues templates](https://i.imgur.com/LmFS0hf.png)
+
+_Imagen 2- Etiquetas automáticas_
+
+![Etiquetas automáticas](https://i.imgur.com/PjD7hgn.png)
+
 _Imagen 3_
 
 
 _Imagen 4_
 
-_Image 5_
+_Image 5- Plantilla Informe de bug_
+
+![Informe de bug](https://i.imgur.com/hnxnvhA.png)
 
 **Incidencias únicas** 
 
 El tratamiento de las issues ha sido individual. Si se detecta más de una en la misma issue, se rehace y separa. Y si una vez cerrada se detecta de nuevo, se reapertura, como podemos ver en la imagen 6
-_Imagen 6_
 
+_Imagen 6- Reapertura de Issue_
+
+![Reapertura de Issue](https://i.imgur.com/bnfd8Uh.png)
 
 ## Reproducir
 
@@ -43,6 +52,8 @@ Hipótesis y experimentos
 
 ## Arreglar
 Arreglar, pruebas y regresión
+
+![Pruebas en desarrollo e integración](https://i.imgur.com/ghbexah.png)
 
 Subir a preproducción
 Documentar
