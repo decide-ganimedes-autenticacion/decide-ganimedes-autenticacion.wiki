@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/14946011/51077280-84cd3780-16a4-11e9-8c64-3fa61bc489d1.png) 2018-2019  Decide-Ganímedes-Autenticación
+![image](https://user-images.githubusercontent.com/14946011/51077298-daa1df80-16a4-11e9-926d-0d1ca50c638b.png) 2018-2019  Decide-Ganímedes-Autenticación
