@@ -125,33 +125,42 @@ _Imagen 9: "Environment Variables" configuradas_
 ---
 
 ## Configuración compartida para subir a un repositorio padre
-En el caso de que los módulos se hayan distribuidos en distintos repositorios, los cuales tengan un padre común para integrarse todos ellos, y se quiera compartir la configuración de las releases automáticas con Travis CI, habrá que crear algunas variables de entorno extras y hacer unos pequeños cambios en ".travis.yml".
+En el caso de que los módulos se hayan distribuidos en distintos repositorios, los cuales tengan un padre común para integrarse todos ellos, y se quiera compartir la configuración de las "releases" automáticas con Travis CI (como es el caso de Decide-Ganímedes), habrá que crear algunas variables de entorno extras y hacer unos pequeños cambios en ".travis.yml".
 
 ### Paso 1: Modificaciones en ".travis.yml"
 A lo largo de la configuración realizada en este script para la automatización de las releases, hemos ido introduciendo información como el token, el usuario y el email de GitHub, o el nombre del fichero .zip, los cuales no van a ser los mismos para todos los repositorios. Además, el token es algo que debemos mantener guardado, ya que le hemos dado todos los permisos de "repo", con lo que cualquiera con dicho token puede acceder y modificar nuestros repositorios.
 
 #### Paso 1.1: Modificaciones en el apartado "script"
-En este apartado, realizaremos dos modificaciones: una para que cada repositorio pueda realizar las releases en la rama que prefiera, y otra para que cada repositorio escoja el nombre del fichero .zip que prefiera. Para ello, el código del apartado "script" será el siguiente:
+En este apartado, realizaremos dos modificaciones: una para que cada repositorio pueda realizar las releases en la rama que prefiera, y otra para que cada repositorio escoja el nombre del fichero .zip que prefiera.
+
+_Imagen 10: Apartado "script de ".travis.yml" modificado_
+
 ![image](https://user-images.githubusercontent.com/34518143/50726805-51256700-1112-11e9-9f55-90f0ac947379.png)
 
-Como podemos observar, hemos introducidos dos variables de entorno nuevas:
+Como podemos observar en la Imagen 10, hemos introducidos dos variables de entorno nuevas:
 - **RAMA_TRAVIS**, la cual tendrá como valor el nombre de la rama en la que se quiera realizar las releases.
 - **NOMBRE_ZIP**, la cual tendrá como valor el nombre del fichero .zip que contendrá el código del repositorio.
 
 #### Paso 1.2: Modificaciones en el apartado "before_deploy"
-En este apartado, deberemos introducir tres variables, una para el usuario de GitHub, otra para el email (para que cada repositorio introduzca el usuario y el email con el que van a subir las tags a GitHub), y otra para la forma de la tag que se va a asociar a la release. Por tanto, el código sería el siguiente:
+En este apartado, deberemos introducir tres variables, una para el usuario de GitHub, otra para el email (para que cada repositorio introduzca el usuario y el email con el que van a subir las tags a GitHub), y otra para la forma de la tag que se va a asociar a la release.
+
+_Imagen 11: Apartado "before_deploy" de ".travis.yml" modificado_
+
 ![image](https://user-images.githubusercontent.com/34518143/50728743-45946900-112f-11e9-9534-1eb2a2c95334.png)
 
-Nótese de que ya no es necesario los comandos para crear la variable "GIT_TAG", ya que ésta pasa a ser una variable de entorno y se creará en la web de Travis. Las tres variables serían:
+Nótese en la Imagen 11 que ya no es necesario los comandos para crear la variable "GIT_TAG", ya que ésta pasa a ser una variable de entorno y se creará en la web de Travis. Las tres variables serían:
 - **USER_TRAVIS**, la cual tendrá como valor el usuario de GitHub para subir las tags.
 - **EMAIL_TRAVIS**,  la cual tendrá como valor el email para subir las tags.
 - **GIT_TAG**, la cual tendrá como valor el formato para la tag que prefiramos, pudiéndosele añadir a este formato otras variables de entorno, como en la configuración anterior.
 
 #### Paso 1.3: Modificaciones en el apartado "deploy"
-En este apartado, tendremos que incluir tres variables de entorno, dos nombradas anteriormente para el nombre del .zip y la rama de releases, y otra para el token. Por tanto, el código sería el siguiente:
+En este apartado, tendremos que incluir tres variables de entorno, dos nombradas anteriormente para el nombre del .zip y la rama de releases, y otra para el token.
+
+_Imagen 12: Apartado "deploy" de ".travis.yml" modificado_
+
 ![image](https://user-images.githubusercontent.com/34518143/50726893-72d31e00-1113-11e9-828c-b7f0cc29fc1f.png)
 
-Las tres variables serían las siguientes:
+Las tres variables, a ver en la Imagen 12, serían las siguientes:
 - **TOKEN_TRAVIS**, la cual tendrá como valor el número del "Personal access token" creado en GitHub **SIN** pasarlo por el comando `travis encrypt`, es decir, el número del token se copia directamente en la web de Travis para crear dicha variable. Importante mantener en false el selector de "Display value in build log", para que el token no se muestre.
 - **NOMBRE_ZIP**, la cual tendrá como valor el nombre del fichero .zip que contendrá el código del repositorio.
 - **RAMA_TRAVIS**, la cual tendrá como valor el nombre de la rama en la que se quiera realizar las releases.
@@ -159,7 +168,10 @@ Las tres variables serían las siguientes:
 ### Paso 2: Creación de las variables de entorno en la web de Travis
 Después de modificar el script correctamente, el siguiente paso será añadir todas las variables de entorno que hemos nombrado en él, en la web de Travis. Cada repositorio de cada módulo añadirá todas las variables de entorno con el valor que ellos prefieran, pudiendo así tener cada repositorio unos valores distintos. Esto es muy importante sobre todo para el token de GitHub que, como es lógico, cada repositorio debe tener el suyo propio, así como el nombre de usuario de GitHub y el email. 
 
-Como resultado, nuestro apartado "Environment Variables" de nuestro repositorio en la web de Travis tendría que tener un parecido como el siguiente:
+Como resultado, nuestro apartado "Environment Variables" de nuestro repositorio en la web de Travis tendría que tener un parecido como el de la Imagen 13.
+
+_Imagen 13: "Environment Variables" modificadas en la web de Travis
+
 ![image](https://user-images.githubusercontent.com/34518143/50728820-2b0ebf80-1130-11e9-94eb-5b572f962a62.png)
 
 ---
