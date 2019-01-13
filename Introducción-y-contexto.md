@@ -1,4 +1,4 @@
-Durante la asignatura de Evaluación y Gestión de la Configuración (EGC) se pretende conseguir añadir cambios y mejoras a una aplicación externa, en este caso [Decide](https://github.com/wadobo/decide). El objetivo de este proyecto es implementar una plataforma de voto electrónico seguro, que cumpla una serie de garantías básicas, como la anonimidad y el secreto del voto.
+Durante la asignatura de [Evaluación y Gestión de la Configuración (EGC)](https://1984.lsi.us.es/wiki-egc/index.php/2018/2019) se pretende conseguir añadir cambios y mejoras a una aplicación externa, en este caso [Decide](https://github.com/wadobo/decide). El objetivo de este proyecto es implementar una plataforma de voto electrónico seguro, que cumpla una serie de garantías básicas, como la anonimidad y el secreto del voto.
 
 Se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible. Por lo tanto, se asumen algunas carencias para permitir que sea entendible y extensible.
 
