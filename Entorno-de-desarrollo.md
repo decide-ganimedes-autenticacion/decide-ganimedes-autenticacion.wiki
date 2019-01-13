@@ -87,4 +87,4 @@ Una vez en el sistema operativo (se aconseja Ubuntu o similares) abrimos el term
 _Se aconseja instalar un entorno de desarrollo como sería Visual Studio Code_ 
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)** 
-**[ | Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias)**
+|  **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias)**
