@@ -104,12 +104,7 @@ Asistentes: David, Rubén, Javi y Carmen
 Se ha detectado que travís no estaba funcionando (estaba conectado al repositorio antiguo, no a la organización)
 Se ha modificado y ya se encuentra activo.
 
-Hemos acordado activarlo no solo para la rama master, como teníamos, sino para todas. Se busca sintaxis y se hace commit. La sintaxis sería la siguiente:
-
-branches:
-only:
-  - gh-pages
-  - /.*/
+Hemos acordado activarlo no solo para la rama master, como teníamos, sino para todas. Se busca sintaxis y se hace commit. 
 
 Se he realizado pruebas con tradución, con la funcionalidad signup. 
 
@@ -147,7 +142,7 @@ Dada la cercanía del M2, se prioriza poner nuevamente heroku automatizado, los 
 ## **REPO PADRE HA RECOGIDO CAMBIOS NO DESEADOS**
 
 Cambios de distintos módulos que no han realizado pull request. El proyecto no funciona. Los tests tampoco se pasan.
-Se ha trabajado conjuntamente con otros módulos pero no se localiza el problema. Se va a visitar al tutor.Se ha retrocedido en el repositorio de autenticación. Repositorio padre pendiente de consulta con tutor.
+Se ha trabajado conjuntamente con otros módulos pero no se localiza el problema.Se ha retrocedido en el repositorio de autenticación. Repositorio padre pendiente de consulta con tutor.
 
 # ****21 DE DICIEMBRE DE 2018****
 
