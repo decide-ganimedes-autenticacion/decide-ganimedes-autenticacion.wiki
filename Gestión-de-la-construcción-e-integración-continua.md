@@ -1,4 +1,34 @@
-hkgigi
+### Gestión de la construcción
+En el caso de nuestro proyecto, no es necesaria la etapa de compilación del proyecto, debido a que el lenguaje utilizado es Python, el cual es un lenguaje interpretado, evitando así el debate de si realizar la compilación en local o en remoto.
+
+Por otro lado, nuestro proyecto tendrá distintas construcciones y entregas, realizadas cada vez que se integran los cambios con nuestra rama `master` mediante la aceptación de un pull request. En este caso, si el equipo lo considera oportuno debido a la magnitud de los cambios, se realizará una nueva "release" la cual se versionará y se liberará en el apartado de "releases" de GitHub. Para más información sobre esto último, consultar las [Liberaciones y entregas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-de-liberaciones-y-entregas).
+
+Por último, nuestro proyecto utiliza una serie de librerías externas o dependencias. Dichas dependencias se pueden clasificar en dos tipos:
+- **Dependencias basadas en Python**: las cuales 
+Respecto a esto, el resto de dependencias externas no basadas en Python (como puede ser el "materializeCSS", vendrán incluidas en nuestro proyecto, sin necesidad de instalación).
+ Dichas dependencias se encuentran listadas en el fichero ["requirements.txt"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/requirements.txt), y se utilizará el instalador de paquetes "pip" para su instalación. 
+
+### Automatización de la construcción del proyecto
+
+### Gestión de la Integración Continua
+Para la realización de la integración continua, nuestro proyecto (al igual que el resto de módulos y el padre de Decide-Ganímedes) dispone de Travis CI como sistema de integración continua, el cual se encarga de realizar una serie de pasos y comprobar que los tests de la aplicación se ejecuten correctamente, antes de realizar una "build" de una versión del proyecto. Dicha realización de una "build" del proyecto, está automatizada mediante un script [".travis.yml"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/.travis.yml) (ver Imagen 1), de tal forma que cada vez que algún miembro del equipo realice un "push" a nuestro repositorio con una nueva funcionalidad, sea en la rama que sea, Travis CI procederá a la comprobación de los tests y la posterior realización de la "build".
+
+_Imagen 1: Script ".travis.yml"_    
+![image](https://user-images.githubusercontent.com/34518143/50725854-dc97fb80-1104-11e9-9cc8-9f46071b3f9a.png)
+
+De esta forma, se comprobará continuamente que todo funciona según lo esperado, aunque se hayan realizado múltiples cambios, dando así luz verde a su integración con otras ramas superiores como pueden ser `develop`, `master`, o incluso la rama `master` del repositorio padre de Decide-Ganímedes. Por tanto, en la realización de un pull request, ya sea a nuestro `master` o al `master` del padre, Travis CI procederá a realizar dichas comprobaciones, ofreciendo así a los revisores la posibilidad de rechazar el pull request en el caso de que falle la realización de la build. En este caso, el responsable de dicho pull request (o de dicho push si hablamos de otras ramas), deberá revisar el log de la build correspondiente, y solucionar los errores que hayan causado que Travis CI falle en su tarea. Cabe destacara que en nuestro proyecto, tenemos configurada una regla en la rama `master` la cual no permite hacer el "merge" de un pull request si Travis CI no ha realizado la build correspondiente (para más información, consultar la [Gestión del código fuente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)). Del mismo modo, Heroku esperará que Travis CI realice dicha build correctamente para proceder con el despliegue de la aplicación (para más información, consultar el [Despliegue con Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-del-despliegue-con-Heroku)).
+
+Respecto al script ".travis.yml", como podemos ver en la Imagen 1 consta de varios apartados, que indican que debe hacer Travis CI al realizar cada build del proyecto. Algún fallo en cualquiera de dichos apartados, tendrá como consecuencia que Travis CI reporte un error en la build el proyecto. Procedemos a explicar los apartados de dicho script:
+- Los primeros apartados (desde "language" hasta "env") indican algunas configuraciones de nuestro proyecto, como el lenguaje de programación utilizado (python), su versión, la base de datos que utilizamos (postgresql), o que es necesario el sudo (administrador de Linux) para la ejecución de dicho script.
+- **install**: Marca la instalación de las dependencias externas basadas en Python, necesarias para nuestro proyecto. Dichas dependencias se pueden consultar en [el primer apartado el documento]().
+- **before_script**: Antes de ejecutar el apartado "script" del ".travis.yml", es necesaria la creación de la base de datos a utilizar por Travis CI para la ejecución de los tests. Para ello se ejecutan los dos comandos que se pueden ver en la Imagen 1, el primero para crear el usuario que va a crear la base de datos, y el segundo para crear la base de datos en sí. Cabe destacar que Travis CI elimina las configuraciones que utiliza para realizar la build, para no dejar "archivos basura" ni alterar nuestras configuraciones, es por esto que tenemos que indicarle que vuelva a instalar las dependencias y crear la base de datos, aunque ya las tengamos instaladas y creada en nuestro proyecto.
+- **script**: Ejecuta el "makemigrations" y "migrate" pertenecientes a crear el modelo de datos de la base de datos creada anteriormente, para luego poder ejecutar los tests correspondientes en la aplicación, mediante el tercer comando que se puede ver en la Imagen 1, utilizando el framework de Django para los tests. Este último comando es el que más suele fallar en las builds de Travis CI, ya que algún cambio ha podido concadenar que algún test de la aplicación falle, por lo que el responsable de dicho cambio deberá detectar el fallo en el test correspondiente, y solucionarlo.
+
+Este script de Travis CI tiene un gran potencial, y puede ser aprovechado para otras tareas además de para la realización de la build, en especial para la creación de "releases" tras la integración de nuevas funcionalidades, como veremos en la [Gestión de liberaciones, despliegue y entregas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas).
+
+### Modelo de integración del proyecto
+
+asdasd
 
 ---
 
