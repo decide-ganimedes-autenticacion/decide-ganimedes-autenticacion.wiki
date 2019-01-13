@@ -1,8 +1,36 @@
 ### Ramas y flujo de trabajo
-La organización de las distintas ramas está basada en Git Flow, pero adecuada a nuestro proyecto de menor envergadura, por lo que tiene menos tipos de ramas. En resumen, habrá tres tipos de ramas distintas:
-1. Master: será la rama principal del repositorio, en la cual solo puede haber una versión totalmente funcional y estable del proyecto. A esta rama solo se podrá acceder mediante un pull request desde la rama Develop. Desde esta rama, se creará un pull request a la rama Master del repositorio padre de Decide-Ganímedes, cuando sea necesario coordinarse con los demás módulos, y para la entrega final.
-2. Develop: será una rama única en la que se encuentre una versión del proyecto que está sufriendo distintos cambios. Una vez que se tenga una modificación funcional del proyecto, totalmente probada y en funcionamiento, se realizará un pull request a la rama Master.
-3. Ramas de tareas: se deberá crear una rama para cada incidencia de tipo tarea. El nombre de dicha rama, será el nombre de la tarea acortado. Una vez se implemente la funcionalidad indicada en la tarea, se hará un merge a la rama Develop.
+La organización de las distintas ramas está basada en Git Flow, pero adecuada a nuestro proyecto de menor envergadura, por lo que tiene menos tipos de ramas. En resumen, habrá cinco tipos de ramas distintas:
+- `master`: será la rama principal del repositorio, en la cual solo puede haber una versión totalmente funcional y estable del proyecto. A esta rama solo se podrá acceder mediante un pull request desde la rama Develop. 
+- `develop`: será una rama única en la que se encuentre una versión del proyecto que está sufriendo distintos cambios. Una vez que se tenga una modificación funcional del proyecto, totalmente probada y en funcionamiento, se realizará un pull request a la rama Master.
+- Ramas de tareas: se deberá crear una rama para cada incidencia de tipo tarea. El nombre de dicha rama, será el nombre de la tarea acortado. Una vez se implemente la funcionalidad indicada en la tarea, se hará un merge a la rama Develop.
+- `integracionGanimedes`: será una rama creada para integrar los cambios provenientes del repositorio padre de Decide-Ganímedes. Una vez se integren los cambios, arreglando los conflictos pertinentes, se hará un merge a la rama Develop.
+- `masterPR`: será una rama que tenga los últimos cambios de nuestra rama `master`, con las modificaciones pertinentes para que no surjan conflictos con la configuración del repositorio padre de Decide-Ganímedes. Desde esta rama, se creará un pull request a la rama `master` del repositorio padre, cuando sea necesario integrar los cambios con los del resto de módulos.
+
+Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo un flujo de trabajo parecido:
+1. Actualizar la rama `develop` mediante el comando `git pull origin develop`. Dicha rama deberá contener los últimos cambios de `master`, ya que dichos cambios se integran mediante un pull request de `develop` a `master`.
+2. Cambiarse a la rama `integracionGanimedes`, mediante el comando `git checkout integracionGanimedes`.
+3. Integrar los cambios de `develop` en dicha rama, mediante el comando `git merge develop`.
+4. Solucionar los conflictos si los hubiera. Esto se explica mejor en el paso 23242424.
+5. Añadir el repositorio padre mediante el comando `git remote add padre http://github.com/decide-ganimedes/decide-ganimedes.git`.
+6. Traer los cambios del repositorio padre, mediante el comando `git fetch padre`.
+7. Integrar los cambios de la rama `master` del repositorio padre en nuestra rama `integracionGanimedes`, mediante el comando `git merge padre/master`, solucionar los conflictos si surgiesen.
+8. Realizar un push de la rama `integracionGanimedes`, mediante el comando `git push origin integracionGanimedes`, y voler a la rama `develop`.
+9. Crear una nueva rama para realizar los cambios pensados, o cambiar a la rama, en el caso de que ya exista. Para crear una nueva rama, se utilizará el comando `git checkout -b nombreRama`, y para cambiar a la rama, en el caso de que exista, `git checkout nombreRama`.
+10. Una vez en dicha rama, integrar los cambios de `integracionGanimedes` en la rama nueva, mediante el comando `git merge integracionGanimedes`.
+11. Realizar los cambios necesarios en el [Entorno de desarrollo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Entorno-de-desarrollo).
+12. Añadir los archivos cambiados. Para consultar los archivos que han sufrido cambios, utilizar el comando `git status`. Para añadir dichos archivos, `git add nombreArchivo` (tendrás que especificar la ruta del archivo en "nombreArchivo", además de su nombre).
+13. Realizar un commit, mediante el comando `git commit`. Para más información, consultar [el apartado siguiente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#commits).
+14. Realizar un push del commit o commits realizados. Para ello, usar el comando `git push origin nombreRama`. Tendrás que introducir tus credenciales de GitHub, siempre que tengas acceso al repositorio.
+15. Cambiarse a la rama develop mediante el comando `git checkout develop`.
+16. Realizar un merge para integrar los cambios de la rama anterior en la rama develop, mediante el comando `git merge nombreRama`.
+17. Solucionar los conflictos si surgiesen. Para ello, habría que modificar los archivos con conflictos en el entorno de desarrollo, añadirlos como en el paso 4, y hacer un commit como en el paso 5.
+18. Realizar un push de la rama develop, mediante el comando `git push origin develop`.
+19. En GitHub, realizar un pull request de la rama `develop` a la rama `master`, si se ha añadido una nueva funcionalidad. Para más información, consultar [el apartado correspondiente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#pull-requests).
+20. Tras ser aceptado el pull request, descargarse los cambios de la rama `master` en nuestra rama `master` en local, mediante el comando `git pull origin master`.
+21. Cambiarse a la rama `masterPR`, mediante el comando `git checkout masterPR`.
+22. Integrar los cambios de la rama `master`, mediante el comando `git merge master` y solucionar conflictos si los hubiera.
+23. Cambiar los archivos necesarios para que, al subir el código de la rama `masterPR` a la rama `master` del repositorio padre, no surjan conflictos de configuración.
+24. Realizar un pull request desde GitHub de nuestra rama `masterPR` a la rama `master` del repositorio padre.
 
 ### Commits
 * Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que sólo pueda cambiarse una funcionalidad, pero hay que tratar de evitar que se realicen commits que contengan correcciones de varias incidencias.
