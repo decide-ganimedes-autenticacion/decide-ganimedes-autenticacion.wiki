@@ -205,7 +205,7 @@ Cabe destacar que, como se ha visto anteriormente, este versionado se genera aut
 
 ## Licencia de software del proyecto
 
-asdasdsa
+La licencia de software de este proyecto es la "GNU Affero General Public License v3.0", la cual viene heredada del [repositorio del proyecto inicial](https://github.com/wadobo/decide), es decir, el creado por Wadobo. Actualmente, debido a nuestras limitaciones de estar en un marco educacional y no ser un proyecto real, nos es imposible obtener una licencia más restrictiva que la actual (la cual es una licencia "Copyleft"). Por tanto, como sería ilógico cambiar a una licencia menos restrictiva que la actual, el proyecto mantiene la licencia heredada del proyecto inicial de Wadobo. Se puede consultar la licencia en [el archivo "LICENSE"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/LICENSE) del proyecto.
 
 ---
 
