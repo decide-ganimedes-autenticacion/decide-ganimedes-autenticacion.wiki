@@ -2,9 +2,9 @@
 La organización de las distintas ramas está basada en Git Flow, pero adecuada a nuestro proyecto de menor envergadura, por lo que tiene menos tipos de ramas. En resumen, habrá cinco tipos de ramas distintas:
 - `master`: será la rama principal del repositorio, en la cual solo puede haber una versión totalmente funcional y estable del proyecto. A esta rama solo se podrá acceder mediante un pull request desde la rama Develop. 
 - `develop`: será una rama única en la que se encuentre una versión del proyecto que está sufriendo distintos cambios. Una vez que se tenga una modificación funcional del proyecto, totalmente probada y en funcionamiento, se realizará un pull request a la rama Master.
-- Ramas de tareas: se deberá crear una rama para cada incidencia de tipo tarea. El nombre de dicha rama, será el nombre de la tarea acortado. Una vez se implemente la funcionalidad indicada en la tarea, se hará un merge a la rama Develop.
 - `integracionGanimedes`: será una rama creada para integrar los cambios provenientes del repositorio padre de Decide-Ganímedes. Una vez se integren los cambios, arreglando los conflictos pertinentes, se hará un merge a la rama Develop.
 - `masterPR`: será una rama que tenga los últimos cambios de nuestra rama `master`, con las modificaciones pertinentes para que no surjan conflictos con la configuración del repositorio padre de Decide-Ganímedes. Desde esta rama, se creará un pull request a la rama `master` del repositorio padre, cuando sea necesario integrar los cambios con los del resto de módulos.
+- Ramas de tareas: se deberá crear una rama para cada incidencia de tipo tarea. El nombre de dicha rama, será el nombre de la tarea acortado. Una vez se implemente la funcionalidad indicada en la tarea, se hará un merge a la rama Develop.
 
 Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo un flujo de trabajo parecido:
 1. Actualizar la rama `develop` mediante el comando `git pull origin develop`. Dicha rama deberá contener los últimos cambios de `master`, ya que dichos cambios se integran mediante un pull request de `develop` a `master`.
