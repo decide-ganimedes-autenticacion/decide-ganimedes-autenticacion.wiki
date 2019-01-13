@@ -32,6 +32,10 @@ Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo
 23. Cambiar los archivos necesarios para que, al subir el código de la rama `masterPR` a la rama `master` del repositorio padre, no surjan conflictos de configuración.
 24. Realizar un pull request desde GitHub de nuestra rama `masterPR` a la rama `master` del repositorio padre.
 
+- **[Ejemplo práctico completo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Ejercicio-de-propuesta-de-cambios)**
+
+    En este enlace se puede ver un ejemplo completo de propuesta de cambio dentro de nuestro repositorio. El ejemplo muestra más herramientas y pasos en la gestión del equipo, aparte de los nombrados en este apartado, pero se hace uso de todo lo mencionado anteriormente.
+
 ### Commits
 * Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que sólo pueda cambiarse una funcionalidad, pero hay que tratar de evitar que se realicen commits que contengan correcciones de varias incidencias.
 
@@ -45,6 +49,8 @@ Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo
   * Para indicar cierre por que ha sido resuelto un cambio:    
 `Resolved nombre-organizacion/nombre-repositorio#NúmeroDeIncidencia#NúmeroDeIncidencia`
 
+- Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit.
+
 - Ejemplo de commit para nuestro repositorio:
 
     **[Cambios para la configuración de Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/commit/1ba3f7eac0fcc894af417aed0cbab385bbe4f509)**
@@ -53,8 +59,6 @@ Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo
 Se ha eliminado settings_heroku.py ya que se han unificado ambos archivos de configuración.
 Se ha eliminado el archivo local_settings_heroku.py del .gitignore.
 Ref [decide-ganimedes-autenticacion/decide-ganimedes-autenticacion#40](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/40)
-
-- Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit.
 
 ### Pull requests
 Cuando se quieran incorporar cambios de la rama Develop a la rama Master, se debe de crear un pull request. Una vez abierto, es necesario que, al menos, dos integrantes del grupo (sin contar a la persona que ha hecho el pull request, es decir, mayoría absoluta) lo revisen manualmente y lo acepten. La única persona que puede descartar un pull request es el coordinador (davigldom). Estas dos últimas reglas están incluidas en una "Branch protection rule" de la rama master. Si se encontrase algún problema con el código, se deben de solicitar las modificaciones necesarias al colaborador que intentó introducir los cambios.
