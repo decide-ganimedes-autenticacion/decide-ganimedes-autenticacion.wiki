@@ -82,7 +82,7 @@ Rubén se encargará de solucionar el problema con el gitignore que se ha produc
 
 Cada componente informa de la situación de los trabajos abordados, que se van desarrollando conforme a lo acordado, salvo que los issues iniciados en otros subsistemas no están muy definidos aun.
 
-# ****06 diciembre de 2018****
+# ****06 DICIEMBRE DE 2018****
 
 ## **Comunicación Javi Marín**
 
