@@ -7,4 +7,4 @@ Decide, al ser una aplicación Django, esta dividida en módulos. Los módulos d
 ---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
-|  **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Descripci%C3%B3n-del-sistema)**
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Descripci%C3%B3n-del-sistema)**
