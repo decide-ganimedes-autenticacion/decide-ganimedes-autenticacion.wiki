@@ -1,3 +1,40 @@
+## Mapa de herramientas
+Realizaremos un recorrido secuencial para ilustrar el proceso y la relacción entre las principales herramientas del proyecto:
+
+1. Creación del código  
+  
+   Se utiliza Django como framework    
+   https://www.djangoproject.com/
+
+   El IDE utilizado por el equipo ha sido Visual Studio Code    
+   https://code.visualstudio.com/
+
+   Terminal de Ubuntu y Debian    
+   https://help.ubuntu.com/community/UsingTheTerminal
+
+2. Subida a GitHub    
+
+   GitHub es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git.    
+https://github.com
+
+3. Integración continua con Travis    
+   https://travis-ci.org
+
+4. Versión    
+   Lanzamiento de release etiquetada en github con travis
+
+5. Despliegue con Heroku    
+   https://www.heroku.com/
+
+6. Despliegue en Google Cloud
+   Se ha instanciado una máquina virtual ubuntu en Google Cloud, en donde se ha desplegado con docker-compose tres contenedores en producción.    
+   https://cloud.google.com   
+   https://www.docker.com   
+   https://docs.docker.com/compose   
+
+
+![Mapa](https://i.imgur.com/E6LI8Y3.jpg)
+
 ## Toolset
 
 El proyecto Decide-Ganímedes, viene de origen con una serie de herramientas que se han mantenido:
