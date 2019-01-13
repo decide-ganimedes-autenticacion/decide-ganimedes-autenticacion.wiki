@@ -10,7 +10,7 @@ Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo
 1. Actualizar la rama `develop` mediante el comando `git pull origin develop`. Dicha rama deberá contener los últimos cambios de `master`, ya que dichos cambios se integran mediante un pull request de `develop` a `master`.
 2. Cambiarse a la rama `integracionGanimedes`, mediante el comando `git checkout integracionGanimedes`.
 3. Integrar los cambios de `develop` en dicha rama, mediante el comando `git merge develop`.
-4. Solucionar los conflictos si los hubiera. Esto se explica mejor en el paso 23242424.
+4. Solucionar los conflictos si los hubiera. Esto se explica mejor en el paso 17.
 5. Añadir el repositorio padre mediante el comando `git remote add padre http://github.com/decide-ganimedes/decide-ganimedes.git`.
 6. Traer los cambios del repositorio padre, mediante el comando `git fetch padre`.
 7. Integrar los cambios de la rama `master` del repositorio padre en nuestra rama `integracionGanimedes`, mediante el comando `git merge padre/master`, solucionar los conflictos si surgiesen.
