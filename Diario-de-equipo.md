@@ -208,9 +208,9 @@ Se decide realizar traer cambios de padre en rama nueva.
 Estando trabajando, los miembros del equipo David Iglesias y Javier Rodríguez, en la subida al repositorio padre de Decide-Ganímedes de la configuración de Heroku, se vio innecesario hacer cambios en nuestra rama master (lo cual hay que hacer mediante pull request) de ciertos archivos antes de hacer un pull request de diche rama a la rama master del repositorio padre, para que no hubiera conflictos (por ejemplo, que no se subieran nuestras templates de incidencias a dicho repositorio). Por tanto, tras investigar mejores soluciones, se llegó al acuerdo de crear una rama aparte, sincronizada con master y accesible mediante push (sin necesidad de pull requests), en la que se harían todos los cambios necesarios para realizar el pull request correspondiente al repositorio padre. El nombre de esta rama sería "masterPR".
 
 # **** 8 DE ENERO DE 2018****
-## **CONSULTA A RESINAS**
+## **CONSULTA A TUTOR DE PRÁCTICAS**
 
-Se consulta con nuestro tutor de prácticas el etiquetado de las releases que estamos realizando y el uso de la misma licencia heredada del proyecto.
+Se consulta con nuestro tutor de prácticas, Manuel Reinas, el etiquetado de las releases que estamos realizando y el uso de la misma licencia heredada del proyecto.
 
 # ****11 DE ENERO DE 2018****
 ## **REUNIÓN TODOS LOS MÓDULOS**
