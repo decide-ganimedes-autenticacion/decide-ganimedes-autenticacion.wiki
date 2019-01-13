@@ -219,9 +219,22 @@ Se decide poner fecha límite de subida al repositorio común, al sábado día 1
 
 # ****13 DE ENERO DE 2018****
 ## **REUNIÓN GRUPO**
-**Se hace una reunión de cierre, donde revisamos la documentación a entregar y se contabilizan y valora por parte del equipo los tiempos dedicados.**
 
-**Todos están de acuerdo en que los tiempos calculados y los efectuados por issue, han sido más adecuados esta vez, pero el grave problema que hubo en le M2 con el repositorio padre, que hubo que rehacer al completo así como la documentación final que ha sido más de la esperada, nos hace sobrepasar las previsiones. **
+Se hace una reunión de cierre, donde revisamos la documentación a entregar y se contabilizan y valora por parte del equipo los tiempos dedicados.
+
+Todos están de acuerdo en que los tiempos calculados y los efectuados por issue, han sido más adecuados esta vez, pero el grave problema que hubo en le M2 con el repositorio padre, que hubo que rehacer al completo así como la documentación final que ha sido más de la esperada, nos hace sobrepasar las previsiones.
+
+**El total de horas acumuladas por integrante a lo largo del desarrollo del proyecto son:**
+
+**Daniel Catilla-79,5 horas**
+
+**David Iglesias-131 horas**
+
+**Carmen Jara-130 horas**
+
+**Javier Rodriguez-130 horas**
+
+**Rubén Toro-82 horas**
 
 [El detalle de los trabajos efectuados finalmente se ha trasladado a la sección de planificación.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Planificaci%C3%B3n-del-proyecto#milestone-3)
 
