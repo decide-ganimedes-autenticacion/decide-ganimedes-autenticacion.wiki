@@ -42,17 +42,17 @@ Una vez en el sistema operativo (se aconseja Ubuntu o similares) abrimos el term
 
 > `apt-get install -y gitgit init`
 
-> `git remote add origin "url del repositorio"`
+> `git remote add origin **"url del repositorio"**`
 
-"url del repositorio:": En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git
+**"url del repositorio"**: En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git
 
-> `git config user.name “usuario”`
+> `git config user.name **“usuario”`**
 
-"usuario": Usuario de GitHub
+**"usuario":** Usuario de GitHub
 
-> `git config user.email “email”`
+> `git config user.email **“email”`**
 
-"email": Email de GitHub
+**"email":** Email de GitHub
 
 > `git pull origin master`
 
