@@ -47,7 +47,7 @@ Tareas realizadas por Javier Rodríguez:
 Tareas realizadas por Rubén Toro: 
 
 * Traducir la interfaz a otros idiomas. #8
-* Modifciar los templates para generar la traducción #8
+* Modificar los templates para generar la traducción #8
 * Implementar el selector de idioma y toda la configuración necesaria para activar la traducción #8
 * Select no aparece en las vistas #28
 
