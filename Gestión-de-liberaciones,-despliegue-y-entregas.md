@@ -7,4 +7,4 @@ Este apartado se divide en tres subapartados debido a la longitud de la explicac
 ---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)** 
-| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Mapa-de-herramientas)**
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-de-liberaciones-y-entregas)**
