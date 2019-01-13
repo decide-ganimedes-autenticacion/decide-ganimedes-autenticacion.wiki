@@ -2,6 +2,11 @@ Durante el desarrollo del proyecto, nuestro equipo ha podido sacar las siguiente
 
 * Al principio, fue costosa la adaptación de nuestra metodología de trabajo a la requerida, pues nunca habíamos trabajado sobre una aplicación externa y con repositorios en GitHub, lo cual planteaba un cambio radical de mentalidad al adaptarnos al control de versiones basados en ramas. Sin embargo una vez dedicado más tiempo, se comprendía la nueva metodología y a todos los integrantes nos parece un cambio positivo debido a las ventajas obvias como mayor seguridad, flujo de trabajo adaptable, ramificación, compartición selectiva entre otras muchas.
 
+Como mejoras, se proponen:
+
+Un mejor flujo de navegación para el usuario, pudiendo realizarse más vistas para cada función evitando lo máximo posible la interacción con el panel de administrador de Django pues resulta muy tedioso tareas sencillas como crear una votación o un censo.
+
+
 # Opinión y mejora de Javier Rodríguez Gallego
 La asignatura ofrece mucha libertad a la hora de tomar decisiones, lo cuál hace que se diferencie de las demás asignaturas significativamente, y me parece una idea muy buena.
 A pesar de que la idea sea buena, no pienso que se lleve a cabo de la mejor manera posible.
