@@ -214,8 +214,10 @@ Se consulta con nuestro tutor de prácticas, Manuel Reinas, el etiquetado de las
 
 # ****11 DE ENERO DE 2018****
 ## **REUNIÓN TODOS LOS MÓDULOS**
+
 Se hace un breve resumen de situación y se asignan las pocas tareas pendientes que quedan.
 Se decide poner fecha límite de subida al repositorio común, al sábado día 12.
+
 ---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)** 
