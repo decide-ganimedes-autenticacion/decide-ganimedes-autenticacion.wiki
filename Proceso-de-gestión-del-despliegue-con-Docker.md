@@ -68,6 +68,12 @@ Ejemplo de ejecución en Ubuntu desde directorio /home/usuario con script situad
 
 Este único comando, nos permite tanto el lanzamiento manual, como su planificación iterada en el tiempo mediante [Cron y Crontab](https://es.wikipedia.org/wiki/Cron_(Unix)).
 
+## Configuración de Docker
+
+Los ficheros de configuración [docker.settings](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/docker/docker-settings.py) y [docker-compose.yml](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/docker/docker-compose.yml) han necesitado modificarse para ponerlos en producción. Se ha modificado la red, volúmenes, puertos y acceso de las APIS.
+
+Esta configuración propuesta, no permite realizar el logeo con redes sociales, al no disponer de dominio y no ser reconocida por dichas redes sociales. También plantea problemas para descargas dentro del contenedor, por el mismo motivo, pero es una situación que no se produciría en un entorno real.
+
 ---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
