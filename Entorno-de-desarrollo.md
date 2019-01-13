@@ -17,7 +17,7 @@
 
 ---
 
-Una vez en el sistema operativo (se aconseja Ubuntu o similares) abrimos el terminal e introducimos los siguientes comandos:
+Una vez en el sistema operativo (se aconseja sistemas operativos basados en Linux) abrimos la terminal e introducimos los siguientes comandos:
 ```
 mkdir ~/librería
 cd ~/librería
