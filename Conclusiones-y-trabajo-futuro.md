@@ -6,13 +6,11 @@ La asignatura ofrece mucha **libertad a la hora de tomar decisiones**, lo cuál 
 
 Además, también nos parece muy positiva la idea inicial de **modificar una aplicación "real"**, con código de otras personas, para que nos enfrentemos a los problemas que esto conlleva, mientras que nos **coordinamos entre un número alto de integrantes** por equipos.
 
-Es de considerar que no hemos visto nunca antes ese framework, ni hemos trabajado lo suficiente con Python a lo largo de la carrera. Se hace muy cuesta arriba comenzar a implantar las funcionalidades.
+Es de considerar que es un **framework nuevo** para nosotros, y hemos trabajado poco con Phyton a lo largo de la carrera. Se hace cuesta arriba comenzar a implantar las funcionalidades. Si bien es cierto que hay una asignatura, Acceso Inteligente a la Información, donde dan una introducción a Django, se trata de una asignatura optativa, que no todos los alumnos cursan. Creando así una diferenciación o escalón entre conocimientos de unos y otros.
 
-Si bien es cierto que hay una asignatura, Acceso Inteligente a la Información, donde dan una introducción a Django, se trata de una asignatura optativa, que no todos los alumnos cursan. Creando así una diferenciación o escalón entre conocimientos de unos y otros.
+Un aspecto que ha restado tiempo al proyecto ha sido **las jornadas**. Pero dado que nos parece que hemos aprendido mucho con ellas nuestra propuesta es realizarla un curso previo. Podría aportar soltura y compañerismo que se podrían aprovechar en el resto de la carrera. 
 
-Otro aspecto que ha restado tiempo y aprendizaje ha sido las jornadas. Pero dado que nos parece que hemos aprendido mucho con ellas nuestra propuesta es realizarla un curso previo. Podría aportar soltura y compañerismo que se podrían aprovechar en el resto de la carrera. 
-
-También pienso que se debería enseñar a utilizar las herramientas vistan en la asignatura desde cursos anteriores para familiarizarse con ellas ya que son esenciales.
+También **adelantaríamos la enseñanza de las herramientas como Git** vistan en la asignatura a cursos anteriores para familiarizarnos con ellas antes, ya que son esenciales.
 
 Como mejora Futura, proponemos:
 
