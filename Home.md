@@ -2,14 +2,14 @@
 ## Grupo 1
 ## ID ópera: 140
 
-## Miembros del grupo:
+## Miembros del grupo
 - [Castilla Marín, Daniel](https://github.com/mrchavea): 5
 - [Iglesias Domínguez, David](https://github.com/davigldom): 5
 - [Jara Álvarez, Carmen](https://github.com/carmenJaraAlvarez): 5
 - [Rodríguez Gallego, Javier](https://github.com/javirogo): 5
 - [Toro Matas, Ruben](https://github.com/Rubentoro): 5
 
-## Enlaces de Interés:
+## Enlaces de Interés
 - [Repositorio de código](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion)
 - [Sistema desplegado en Heroku](https://ganimedes-authentication.herokuapp.com/)
 - [Sistema desplegado en Google Cloud](http://35.246.81.197/)
