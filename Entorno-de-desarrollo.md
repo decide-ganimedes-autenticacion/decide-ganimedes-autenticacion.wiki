@@ -3,6 +3,7 @@
 * Ubuntu 18.04.1 LTS.
 ### Navegador:
 * Chromium Version 71.0.3578.98 (Official Build) snap (64-bit).
+* Mozilla Firefox for Ubuntu canonical -1.0
 ### Base de datos:
 * PostgreSQL 10
 ### Django:
@@ -11,8 +12,8 @@
 * Python 3.7
 ### Editor de código:
 * Visual Studio Code versión 1.29.1
-Demás dependencias:
-[Véase en requirements](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/requirements.txt)
+### Demás dependencias:
+* [Véase en requirements](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/requirements.txt)
 
 ***
 
