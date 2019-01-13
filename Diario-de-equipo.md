@@ -224,17 +224,17 @@ Se hace una reunión de cierre, donde revisamos la documentación a entregar y s
 
 Todos están de acuerdo en que los tiempos calculados y los efectuados por issue, han sido más adecuados esta vez, pero el grave problema que hubo en le M2 con el repositorio padre, que hubo que rehacer al completo así como la documentación final que ha sido más de la esperada, nos hace sobrepasar las previsiones.
 
-**El total de horas acumuladas por integrante a lo largo del desarrollo del proyecto son:**
+## Total de horas acumuladas por integrante a lo largo del proyecto
 
-**Daniel Catilla-79,5 horas**
+- **Daniel Catilla-79,5 horas**
 
-**David Iglesias-131 horas**
+- **David Iglesias-131 horas**
 
-**Carmen Jara-130 horas**
+- **Carmen Jara-130 horas**
 
-**Javier Rodriguez-130 horas**
+- **Javier Rodriguez-130 horas**
 
-**Rubén Toro-82 horas**
+- **Rubén Toro-82 horas**
 
 [El detalle de los trabajos efectuados finalmente se ha trasladado a la sección de planificación.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Planificaci%C3%B3n-del-proyecto#milestone-3)
 
