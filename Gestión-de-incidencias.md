@@ -103,56 +103,33 @@ Para estas dos situaciones, se han creado cuatro nuevos "templates", distinguien
 - **Módulos implicados**: lista de los módulos implicados en esta incidencia
 - El resto de apartados son los mismos que en las ["Incidencias de mejora"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/_edit#incidencias-de-mejora), ya que simplemente es una incidencia de mejora proveniente desde el repositorio padre.
 
+Cabe destacar que, si la incidencia es "para replicar", el coordinador de nuestro módulo será el encargado de copiar el contenido de la misma y pegarlo en una nueva incidencia en [el repositorio padre de Decide-Ganímedes](https://github.com/decide-ganimedes/decide-ganimedes). En este caso, el comentario del principio ("Incidencia para replicar en el repositorio padre de Decide-Ganímedes") se cambiará a "Incidencia replicada desde el módulo de Autenticación", y se le referenciará la incidencia en nuestro repositorio. Además, en la incidencia en nuestro repositorio se comentará lo siguiente: "Incidencia replicada al repositorio principal de Decide-Ganímedes(URL de la incidencia), y asignada al coordinador/es de [añadir módulos implicados]".
+
 ### Asignación de responsables ("Assignees")
-En el momento de creación de la incidencia, si se crea a partir de uno de los "templates" anteriores, serán asignados automáticamente todos los integrantes del equipo a dicha incidencia, para que todos tengan conocimiento de ésta. Posteriormente, se decidirá en una reunión o por el grupo de Telegram del equipo el reparto de tareas, dejando asignados únicamente a los responsables de dicha incidencia.
+Al igual que en las [incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/_edit#asignaci%C3%B3n-de-responsables-assignees), en el momento de la creación se asignan a todos los integrantes del equipo, teniendo que elegir a posteriori quienes serán los encargados de dicha incidencia, y desasignando al resto.
 
-### Etiquetas ("Labels"): prioridades y tipos
-Se establecerán diferentes tipos de etiquetas con el objetivo de categorizar las incidencias y tener un acceso más rápido y ordenado a las mismas. Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos clases:
-- **Etiquetas de prioridad**: Designan la importancia o precedencia de una incidencia respecto a otra:
-  - `prioridad:crítica`: Debe solucionarse de inmediato.
-  - `prioridad:alta`: Debe solucionarse cuanto antes.
-  - `prioridad:media`: Debe solucionarse cuando sea posible.
-  - `prioridad:baja`: Debe solucionarse en algún momento.
+En el caso de que la incidencia tenga que ser replicada en el repositorio padre de Decide-Ganímedes, se asignará dicha incidencia a los coordinadores de los módulos implicados en ella.
 
-- **Etiquetas de tipología de incidencia**: Clasifican la incidencia según el contenido principal de la misma:
-  - `bug`: Algo no funciona. Esta etiqueta se asignará automáticamente si se elige el "template" correspondiente a bug.
-  - `ayuda`: Se necesita ayuda para solucionarse.
-  - `mejora`: Nueva característica. Esta etiqueta se asignará automáticamente si se elige el "template" correspondiente a mejora.
-  - `tarea`: Incidencia hija de una incidencia de mayor envergadura. Esta etiqueta se asignará automáticamente si se elige el "template" correspondiente a tarea.
-  - `duplicado`: La incidencia ya existe.
-  - `inválido`: Esto parece no tener sentido.
-  - `wontfix`: No se resolverá, funciona como debería.
-  - `pregunta`: Información necesaria.
+### Etiquetas ("Labels")
+Para estos nuevos tipos de incidencia, se han creado dos nuevas etiquetas de tipología:
+- `para replicar`: Incidencia que tiene que ser replicada en el repositorio padre. Esta etiqueta se asignará automáticamente si se elige el "template" correspondiente a bug para replicar, o mejora para replicar.
+- `replicado`: Incidencia replicada desde el repositorio padre. Esta etiqueta se asignará automáticamente si se elige el "template" correspondiente a bug replicado, o mejora replicada.
+
+El resto de etiquetas serán las mismas que para [las incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/_edit#etiquetas-labels-prioridades-y-tipos).
 
 ### Asignación a un Proyecto (Projects): Estado
-Durante el proyecto las incidencias evolucionarán a través de una serie de estados, que nos indicarán en la situación en la que estas se encuentran. Esto se asignará en el apartado de asignar proyecto en cada incidencia. Una incidencia podrá pasar de un estado a otro si cumple con los requisitos y sigue el presente modelo. Muchos de los estados poseen reglas de automatización en la plataforma, por lo que en contadas ocasiones no será necesario gestionar las incidencias manualmente. Independientemente de esto, es siempre recomendable comprobar el estado de las incidencias, y alterarlo si fuese necesario, manualmente.
+Los estados asociados al Proyecto de la incidencia serán los mismos que para [las incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/_edit#asignaci%C3%B3n-a-un-proyecto-projects-estado). 
 
-A continuación, se muestran los estados en los que una incidencia puede encontrarse:
-- **Nuevo**: Por defecto las incidencias recién creadas se añadirán a este estado.
-- **Aceptado**: En él se encuentran las incidencias en estado *"Nuevo"* que tras una revisión han sido aprobadas, pero siguen estando pendiente de ser ejecutadas.
-- **Comenzado**: Las incidencias sobre las que actualmente se está trabajando. También se encuentran en él aquellas incidencias cerradas que vuelvan a ser abiertas.
-- **Arreglado**: Se encuentran las incidencias que recientemente acaban de ser terminadas y esperan la revisión para pasar al estado de **"Verificado"**.
-- **Verificado**: Estado al que pasan aquellas incidencias que han recibido una revisión satisfactoria. Un miembro del equipo (diferente al creador de la incidencia) la revisa y decide si esta queda finalizada o vuelve a ser mandada a **"Comenzado"**.
-- **Cerrado**: Estado al que pertenecen todas las incidencias que se han dado por finalizadas oficialmente tras una revisión. Para cerrar una incidencia, se recomienda que ésta sea referenciada en el pull request correspondiente (ver su [apartado correspondiente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#pull-requests))
+En el caso de que la incidencia sea para replicar en el repositorio padre de Decide-Ganímedes, tendrá que ser aceptada por cualquiera de los otros coordinadores. En este caso, una vez que la incidencia se cierre en el repositorio padre, el coordinador de nuestro módulo comentará en nuestra incidencia los resultados de la misma (replicando algún comentario desde arriba, si es necesario), y procederá a cerrar la incidencia en nuestro repositorio.
 
-Para la gestión del estado de las incidencias se usará la [herramienta de gestión de proyectos](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/projects/1) que provee la plataforma GitHub.
+En el caso de que la incidencia sea replicada desde el repositorio padre, una vez que se termine desde nuestro módulo nuestra implicación en dicha incidencia, podrá ser cerrada en nuestro repositorio por cualquier miembro del equipo. Si la incidencia tenía como único responsable a nuestro módulo, nuestro coordinador procederá a comentar en la incidencia en el repositorio del padre los resultados de la misma (replicando algún comentario, si es necesario), y la cerrará. En caso de que estén implicados más módulos, nuestro coordinador comentará en la incidencia del padre los resultados de nuestro módulo, y será el coordinador del último módulo en implementar su solución el encargado de cerrarla.
 
 ### Asignación de un Milestone
-Habrán cuatro "milestones" disponibles a lo largo del desarrollo del proyecto, cada uno con una fecha de finalización concreta, según el calendario oficial publicado en [la wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/index.php/Proyecto_-_18/19):
-- _"M0: Inscripción de los grupos"_
-  - _"V 26 Oct (G1 y G2)"_
-- _"M1: Sistema funcionando con incremento"_
-  - _"M 27 Nov (G1 y G2)"_
-- _"M2: Taller de automatización"_
-  - _"Semana del 17 de Diciembre (G1 Y G2 en horarios de teoría y laboratorios)"_
-- _"M3: Entrega y defensa de poyectos"_
-  - _"Semana del 14 de Enero (G1 Y G2 en horarios de teoría  laboratorios)"_
-- _"M4: Mejoras"_
-  - _"31 Enero (G1 y G2) en horario oficial"_
+La asignación del "Milestone" será exactamente igual que para [las incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/_edit#asignaci%C3%B3n-de-un-milestone).
 
-
- (será nombrado en la descripción de la incidencia y se le asignará la incidencia a nuestro coordinador, davigldom), el coordinador será el encargado de replicar dicha incidencia al repositorio de Autenticación. Además, deberá añadir en la descripción de dicha incidencia replicada la siguiente frase en itálica: Incidencia replicada desde el repositorio principal de Decide-Ganímedes.
- (serán nombrados los distintos módulos que se implican en la descripción de la incidencia), el coordinador (davigldom) será el encargado de replicar dicha incidencia al repositorio padre de Decide-Ganímedes, añadiendo la siguiente frase en itálica en la incidencia replicada: Incidencia replicada desde el módulo de Autenticación. Además, en la incidencia en el repositorio de Autenticación, se comentará: Incidencia replicada al repositorio principal de Decide-Ganímedes, y asignada al coordinador/es de [añadir módulos implicados].
+### Otras consideraciones
+Además de las consideraciones de [las incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/_edit#otras-consideraciones) podríamos considerar:
+- Cualquier comentario importante podrá ser replicado en cualquier dirección, es decir, tanto desde el repositorio padre al nuestro, como del nuestro al padre. Siempre que se referencie un comentario, se debe añadir el mensaje de "Comentario replicado desde...", con el link al comentario correspondiente. El coordinador será el encargado de esta tarea.
 
 ---
 
