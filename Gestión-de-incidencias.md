@@ -71,11 +71,17 @@ Habrán cuatro "milestones" disponibles a lo largo del desarrollo del proyecto, 
 - _"M4: Mejoras"_
   - _"31 Enero (G1 y G2) en horario oficial"_
 
+### Ejemplos de incidencias en nuestro proyecto
+A continuación, se mostrarán algunos ejemplos con incidencias creadas por el equipo en nuestro proyecto, habiendose seguido todos los pasos anteriores para su creación.
+- **Incidencia de bug**: Un ejemplo de este tipo de incidencia sería la de ["Votación no funciona al autenticarse con redes sociales"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/78).
+- **Incidencia de mejora**: Un ejemplo de este tipo de incidencia sería la de ["Registro e iniciar sesión con redes sociales"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/71).
+- **Incidencia de tarea**: Un ejemplo de este tipo de incidencia sería la de ["Tests de nuevas funcionalidades"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/36).
+
 ### Otras consideraciones
 - Cuando una incidencia está relacionada con un commit, por ejemplo, que el bug de dicha incidencia está causado por tal commit, se debe referenciar el commit en cuestión dentro de la incidencia, mediante su código SHA. En el caso de ser en una incidencia de bug, se referenciará en el apartado "Descripción del error", y en el caso de incidencia de mejora o tarea, en el apartado "Estado actual de la funcionalidad y qué se va a mejorar". Un ejemplo de este caso en nuestro proyecto es el siguiente.
 - Cuando un commit está relacionado con una incidencia, es decir, el commit soluciona o añade algo de lo que se especificaba en dicha incidencia, se debe referenciar la incidencia en la descripción del commit. Para más información, consulte [el apartado "Commits" de la Gestión del código fuente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#commits), donde podrá consultar ejemplos. 
-- Se pueden usar los comentarios de las incidencias para cualquier necesidad,ya sea contacto con los demás miembros asignados a la incidencia, tener un historial de avance de la incidencia, o comentar sobre los estados de la misma.
-- El coordinador del módulo debe ser el encargado de revisar cada incidencia, la tenga asignada o no, para comprobar que se cumplen las normas, avisar al responsable en caso contrario, o cerrar la incidencia en caso de que se considere necesario.
+- Se pueden usar los comentarios de las incidencias para cualquier necesidad,ya sea contacto con los demás miembros asignados a la incidencia, tener un historial de avance de la incidencia, o comentar sobre los estados de la misma. Este mecanismo se ha usado en la mayoría de incidencias del proyecto, aunque un ejemplo muy claro podría ser la incidencia de ["Automatización de Release con Travis"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/59).
+- El coordinador del módulo debe ser el encargado de revisar cada incidencia, la tenga asignada o no, para comprobar que se cumplen las normas, avisar al responsable en caso contrario, o cerrar la incidencia en caso de que se considere necesario. Un ejemplo de esto último podría ser la incidencia de ["Censo con Filtrado"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/7).
 
 ---
 
