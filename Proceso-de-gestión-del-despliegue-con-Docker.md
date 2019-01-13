@@ -2,7 +2,7 @@ Para el despliegue de Docker, se ha seleccionado como proveedor en la nube a Goo
 
 Esto ha supuesto una complicación añadida, porque si bien existen herramientas de conversión, nuestra versión 3.4 de Docker-compose es incompatible. Se ha decidido por tanto instanciar una Máquina Virtual en Google Cloud y desplegar en ella con Docker-Compose.
 
-## Alta cuenta Google cloud. 
+## Alta cuenta Google cloud
 Google nos facilita una cuenta temporal y gratuita con crédito de 300 euros de regalo. Solicita una tarjeta de crédito si bien asegura no ejecutar ningún cargo si no es por petición expresa.
 
 https://console.cloud.google.com/?hl=es
