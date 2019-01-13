@@ -7,7 +7,7 @@
 - [Iglesias Domínguez, David](https://github.com/davigldom): 5
 - [Jara Álvarez, Carmen](https://github.com/carmenJaraAlvarez): 5
 - [Rodríguez Gallego, Javier](https://github.com/javirogo): 5
-- [Toro Matas, Ruben](https://github.com/Rubentoro): 0
+- [Toro Matas, Ruben](https://github.com/Rubentoro): 5
 
 ## Enlaces de Interés:
 - [Repositorio de código](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion)
