@@ -13,16 +13,22 @@ La consola de Google, es muy operativa, si bien es tan extensa que cuesta locali
 
 _Image 1 - Paso 1_    
 ![image](https://user-images.githubusercontent.com/44395689/51072673-7ceda300-1664-11e9-9803-6fed7e083cca.png)    
+
 _Image 2 - Paso 2_    
 ![image](https://user-images.githubusercontent.com/44395689/51072682-a4dd0680-1664-11e9-90c3-2033407d1069.png)    
+
 _Image 3 - Paso 3_    
 ![image](https://user-images.githubusercontent.com/44395689/51072694-cdfd9700-1664-11e9-8371-fa73200190b6.png)    
+
 _Image 4 - Paso 4_    
 ![image](https://user-images.githubusercontent.com/44395689/51072701-ebcafc00-1664-11e9-9f4a-5108cc40b01d.png)    
+
 _Image 5 - Paso 5_    
 ![image](https://user-images.githubusercontent.com/44395689/51072711-3ba9c300-1665-11e9-8e00-cad62231d8bb.png)    
+
 _Image 6 - Paso 6_    
 ![image](https://user-images.githubusercontent.com/44395689/51072717-4fedc000-1665-11e9-9076-ee42cd63c5c8.png)    
+
 _Image 7 - Paso 7_    
 ![image](https://user-images.githubusercontent.com/44395689/51072727-83304f00-1665-11e9-98d0-2fa006818163.png)    
 
@@ -32,7 +38,7 @@ _Image 8 - Shell GC_
 ![image](https://user-images.githubusercontent.com/44395689/51072740-c8548100-1665-11e9-8ce7-3f4ee5350352.png)    
 
 
-## instalar sdk de Google Cloud
+## Instalar sdk de Google Cloud
 Google nos facilita también una herramienta de gestión desde local interactiva cuya instalación se realiza de la siguiente forma:
 
 ```
@@ -49,9 +55,9 @@ gcloud init
 gcloud compute ssh instancia1
 ```
 
-La herramienta se nos antoja cómoda pero no buena para automatizar al ser interactiva. Para ello, Google ofrece otra serie de servicios que no vamos a utilizar por evitar la facturación al ser este un proyecto educativo.
+La herramienta se nos antoja cómoda pero no buena para automatizar al ser interactiva. Para ello, Google ofrece otra serie de servicios que no vamos a utilizar por evitar la facturación al ser éste un proyecto educativo.
 
-## automatización inicio
+## Automatización inicio
 
 Vamos a automatizar por medio de scripts, conectándonos vía ssh, por lo que necesitaremos un par de claves RSA. Para ello podemos seguir estas [instrucciones para generar clave](https://git-scm.com/book/es/v1/Git-en-un-servidor-Generando-tu-clave-p%C3%BAblica-SSH)
 
@@ -62,7 +68,7 @@ _Image 9 - Claves_
 
 Copiamos script [docker_remoto](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/scripts/docker_remoto), damos permisos y ejecutamos vía ssh.
 
-Ejemplo de ejecución en Ubuntu desde directorio /home/usuario con script situado en el mismo:
+Ejemplo de ejecución en Ubuntu desde directorio `/home/usuario` con script situado en el mismo:
 
 `ssh user@ip_remota 'bash -s' < docker_remoto`
 
