@@ -43,6 +43,8 @@ Se establecerán diferentes tipos de etiquetas con el objetivo de categorizar la
   - `wontfix`: No se resolverá, funciona como debería.
   - `pregunta`: Información necesaria.
 
+Puede consultar todos las etiquetas de nuestro proyecto en [el siguiente enlace](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/labels).
+
 ### Asignación a un Proyecto (Projects): Estado
 Durante el proyecto las incidencias evolucionarán a través de una serie de estados, que nos indicarán en la situación en la que estas se encuentran. Esto se asignará en el apartado de asignar proyecto en cada incidencia. Una incidencia podrá pasar de un estado a otro si cumple con los requisitos y sigue el presente modelo. Muchos de los estados poseen reglas de automatización en la plataforma, por lo que en contadas ocasiones no será necesario gestionar las incidencias manualmente. Independientemente de esto, es siempre recomendable comprobar el estado de las incidencias, y alterarlo si fuese necesario, manualmente.
 
@@ -70,7 +72,9 @@ Habrán cuatro "milestones" disponibles a lo largo del desarrollo del proyecto, 
   - _"31 Enero (G1 y G2) en horario oficial"_
 
 ### Otras consideraciones
-- Se pueden usar los comentarios de las incidencias para cualquier necesidad, ya sea contacto con los demás miembros asignados a la incidencia, tener un historial de avance de la incidencia, o comentar sobre los estados de la misma.
+- Cuando una incidencia está relacionada con un commit, por ejemplo, que el bug de dicha incidencia está causado por tal commit, se debe referenciar el commit en cuestión dentro de la incidencia, mediante su código SHA. En el caso de ser en una incidencia de bug, se referenciará en el apartado "Descripción del error", y en el caso de incidencia de mejora o tarea, en el apartado "Estado actual de la funcionalidad y qué se va a mejorar". Un ejemplo de este caso en nuestro proyecto es el siguiente.
+- Cuando un commit está relacionado con una incidencia, es decir, el commit soluciona o añade algo de lo que se especificaba en dicha incidencia, se debe referenciar la incidencia en la descripción del commit. Para más información, consulte [el apartado "Commits" de la Gestión del código fuente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente#commits), donde podrá consultar ejemplos. 
+- Se pueden usar los comentarios de las incidencias para cualquier necesidad,ya sea contacto con los demás miembros asignados a la incidencia, tener un historial de avance de la incidencia, o comentar sobre los estados de la misma.
 - El coordinador del módulo debe ser el encargado de revisar cada incidencia, la tenga asignada o no, para comprobar que se cumplen las normas, avisar al responsable en caso contrario, o cerrar la incidencia en caso de que se considere necesario.
 
 ---
