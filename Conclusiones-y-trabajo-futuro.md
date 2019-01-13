@@ -10,6 +10,10 @@ Como sugerencia, trataría de mejorar la interfaz de usuario para que, al menos,
 Segundo, al ser el primer año que se implanta el proyecto "decide" para utilizar con los alumnos, el propio proyecto está lleno de errores. Si a eso le sumamos el hecho de que no hemos visto nunca antes ese framework, ni hemos trabajado lo suficiente con Python a lo largo de la carrera, se hace muy cuesta arriba comenzar a implantar las funcionalidades. En un entorno de trabajo, donde empiezas a trabajar con un equipo, generalmente hay cursos de formación y personas a las que poder recurrir si algo no te sale, comenzando por tareas pequeñas para aprender el entorno de trabajo en el que te encuentras, y poco a poco subiendo la dificultad.
 Si bien es cierto que hay una asignatura (Acceso Inteligente a la Información) donde dan una introducción al software, se trata de una asignatura optativa, que no todos los alumnos cursan. En nuestro grupo tan sólo dos personas cursaban dicha asignatura, y ha sido muy dificil la adaptación, mientras que, lo que entedemos que se propone con esta asignatura, será la gestión de cada grupo dentro del entorno de trabajo.
 
+#  Opinión y mejora de Rubén Toro
+ 
+En mi opinión la jornada es una actividad interesante pero para hacerla en un año previo. Podría aportar soltura y compañerismo que se podrían aprovechar en el resto de la carrera. Además, pienso que el proyecto realizado es de gran interés y se podría disfrutar mucho más disponiendo de un tiempo mayor. La jornada quita tiempo de investigación sobre las arquitecturas usadas en la aplicación, y deja poco tiempo para relacionarte con ella, en un periodo donde el tiempo disponible por las demás asignaturas es menor. Se nos da la opción de no asistir a la jornada para dedicarle mas tiempo al trabajo, pero en mi opinión se debería poder hacer las dos cosas. También pienso que se debería enseñar a utilizar las herramientas vistan en la asignatura desde cursos anteriores para familiarizarse con ellas ya que son a mi parecer esenciales.
+
 ---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
