@@ -1,7 +1,85 @@
--
-
-
 ## Enlaces de interés (borrar si no son necesarios)
 
 
-**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
+### Sistema operativo: 
+* Debian 7.3.0-17 
+* Ubuntu 18.04.1 LTS.
+### Máquina virtual: 
+* VMware Player 14.1.3
+### Navegador:
+* Chromium Version 71.0.3578.98 (Official Build) snap (64-bit).
+### Base de datos:
+* PostgreSQL 10
+### Django:
+* Django 2.0
+### Python:
+* Python 3.7
+### Editor de código:
+* Visual Studio Code versión 1.29.1
+
+***
+
+
+Una vez en el sistema operativo (se aconseja Ubuntu o similares) abrimos el terminal e introducimos los siguientes comandos:
+
+> `mkdir ~/librería`
+
+> `cd ~/librería`
+
+Creando entorno virtual:
+
+
+> `apt install python3 python3-pip postgresql -y`
+
+> `pip3 install virtualenv`
+
+> `virtualenv myenv`
+
+> `source myenv/bin/actívate`
+
+Creando repositorio local:
+
+> `mkdir ~/decide-repo`
+
+> `cd ~/decide-repo`
+
+> `apt-get install -y gitgit init`
+
+> `git remote add origin https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git`
+
+> `git config user.name “usuario”`
+
+> `git config user.email “email”`
+
+> `git pull origin master`
+
+> `pip3 install -r ~/decide-repo/requirements.txt`
+
+Borrado y creación de base de datos:
+
+> `sudo -u postgres -h localhost psql -c "create user decide with password 'decide'"`
+
+> `sudo -u postgres -h localhost psql -c "ALTER USER decide CREATEDB"`
+
+> `sudo -u postgres -h localhost psql -c "DROP DATABASE IF EXISTS decide"`
+
+> `sudo -u postgres -h localhost psql -c "create database decide owner 'decide'"`
+
+> `~/decide-repo/decide/manage.py makemigrations`
+
+> `~/decide-repo/decide/manage.py migrate`
+
+Compilar mensajes:
+
+> `~/decide-repo/decide/manage.py compilemessages`
+
+Creación de super usuario:
+
+> `~/decide-repo/decide/manage.py createsuperuser`
+
+Lanzar servidor:
+
+> `~/decide-repo/decide/manage.py runserver`
+
+_Se aconseja instalar un entorno de desarrollo como sería Visual Studio Code_ 
+
