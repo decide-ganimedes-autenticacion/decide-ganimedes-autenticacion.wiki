@@ -3,3 +3,6 @@ Creación de una página principal y demás vistas con idea de mejorar el flujo 
 Automatización con scripts de tareas que se repetían durante el desarrollo como borrado y creación de base de datos y migración entre otras. 
 Adaptar nuestras vistas al framework de Materialize propuesto para un estilo más atractivo. 
 Añadir integración con Travis y despliegue con Docker y Heroku.
+
+
+**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
