@@ -1,4 +1,4 @@
-## Mapa de herramientas
+## Mapa de principales herramientas
 Realizaremos un recorrido secuencial para ilustrar el proceso y la relacción entre las principales herramientas del proyecto:
 
 **1. Creación del código**  
