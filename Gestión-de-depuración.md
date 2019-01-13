@@ -1,49 +1,49 @@
-1. ## Informar
+## 1. Informar
+
+Para el proceso de información dada su importancia, se ha acordado con el resto de módulos del proyecto, intentando cubrir toda información necesaria.
+
+Cada vez que se ha detectado una issue, se ha informado de ella de forma metódica, indistintamente de su ubicación. Se ha automatizado su creación mediante templates y etiquetas específicas y se ha realizado un tratamiento individualizado de las mismas.
+
+Su relevancia y/o urgencia se ha propuesto desde el inicio con el etiquetado de prioridad, si bien este etiquetado evoluciona a medida que se estudia y según el contexto.
  
-**Issue Templete detallada y específica**
+**1.1 Issue Templete detallada y específica**
 
-Como ya se ha indicado en el apartado [Gestión de incidencias](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias), existen plantillas específicas (imagen 1) y etiquetas asociadas para distintas tipologías de bugs (imagen 2). Según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna. (imágenes 3 y 4)
-También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre.(Imagen 5)
+Como ya se ha indicado en el apartado [Gestión de incidencias](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias), existen plantillas específicas (Imagen 1 - Issues templates) y etiquetas asociadas para distintas tipologías de bugs (Imagen 2 - Etiquetas automáticas). Se han diferenciado según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna, ya que necesitan distinta información, como podemos ver en la Imagen 3 - Bugs para replicar e Imagen 4 - Bug propio.
+También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre.(Imagen 5 - Plantilla informe de bug)
 
 
-_Imagen 1-Issues templates_
-
+_Imagen 1 - Issues templates_    
 ![Issues templates](https://i.imgur.com/LmFS0hf.png)
 
-_Imagen 2- Etiquetas automáticas_
-
+_Imagen 2 - Etiquetas automáticas_    
 ![Etiquetas automáticas](https://i.imgur.com/PjD7hgn.png)
 
-_Imagen 3_
-
+_Imagen 3 - Bug para replicar_    
 ![Bugs para replicar](https://i.imgur.com/hnxnvhA.png)
 
-_Imagen 4_
-
+_Imagen 4 - Bug propio_    
 ![Bug propio](https://i.imgur.com/dvN3zKT.png)
 
-_Image 5- Plantilla Informe de bug_
-
+_Image 5- Plantilla Informe de bug_    
 ![Informe de bug](https://i.imgur.com/hnxnvhA.png)
 
-**Incidencias únicas** 
+**1.2 Incidencias únicas** 
 
-El tratamiento de las issues ha sido individual. Si se detecta más de una en la misma issue, se rehace y separa. Y si una vez cerrada se detecta de nuevo, se reapertura, como podemos ver en la imagen 6
+El tratamiento de las issues ha sido individual. Si se detecta que un mal funcionamiento tienen distintos bugs, se estructura la información de forma separada. Y si una vez cerrada se detecta de nuevo, se reapertura la misma issue indicándolo, como podemos ver en la Imagen 6 - Reapertura de Issue.
 
-_Imagen 6- Reapertura de Issue_
-
+_Imagen 6- Reapertura de Issue_    
 ![Reapertura de Issue](https://i.imgur.com/bnfd8Uh.png)
 
-2. ## Reproducir
+## 2. Reproducir
 
-### Si no dispongo de toda la información:
-No se nos ha dado el caso. La estructura de plantilla ha conllevado que toda incidencia haya estado correctamente documentada.
+### 2.1 Si no dispongo de toda la información:
+No se nos ha dado el caso. La estructura de plantilla ha conllevado que toda incidencia haya estado correctamente documentada. Las procedentes de otros módulos también, dado que se ha indicado, se ha intentado homologar el proceso. En cualquier caso, se hubiese intentado reproducir.
 
-### Si dispongo de la información:
-Se ha intentado reproducir en en el mismo entorno.
+### 2.2 Si dispongo de la información:
 
-_Imagen 7-Reproducción bug_
+Como primer paso, la incidencia informada se ha intentado **reproducir** en en el mismo entorno. Como podemos ver en la Imagen 7 - Reproducción bug, este primer paso permite a su vez, evaluar la importancia y decidir su prioridad.
 
+_Imagen 7-Reproducción bug_    
 ![Reproducción bug](https://i.imgur.com/LPM26TX.png)
 
 Técnicas de pruebas
@@ -55,11 +55,11 @@ _Imagen 8-Pruebas_
 Reproducir casos de prueba
 Usar logs
 
-3. ## Diagnosticar
+## 3. Diagnosticar
 Se han realizado hipótesis y experimentos, tal como hemos podido ver anteriormente en la imagen 7, donde se prevee que el bug pudiese estar relacionado con otro, y en la imagen 8, donde se van realizando pruebas excluyentes.
 
 
-4. ## Arreglar
+## 4. Arreglar
 Arreglar, pruebas y regresión
 
 ![Pruebas en desarrollo e integración](https://i.imgur.com/ghbexah.png)
@@ -72,7 +72,7 @@ Documentar
 
 Cambiar estado
 
-5. ## Analizar
+## 5. Analizar
 
 El conjunto de incidencias catalogadas como bugs que nos ha correspondido debugear, han sido de fácil reproducción y detección.  
 
