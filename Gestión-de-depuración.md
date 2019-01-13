@@ -1,17 +1,18 @@
-## 1. Informar
+## Informar
 
-Para el proceso de información dada su importancia, se ha acordado con el resto de módulos del proyecto, intentando cubrir toda información necesaria del problema y el entorno.
+El proceso de información, dada su importancia, se ha acordado con el resto de módulos del proyecto, intentando cubrir toda información necesaria del problema y el entorno.
 
-Cada vez que se ha detectado una issue, se ha informado de ella de forma metódica, indistintamente de su ubicación. Se ha automatizado su creación mediante templates y etiquetas específicas y se ha realizado un tratamiento individualizado de las mismas.
+Cada vez que se ha detectado una issue, se ha informado de ella de forma metódica, indistintamente de su ubicación. Se ha automatizado su creación mediante templates y etiquetas específicas y se ha realizado un tratamiento individualizado de las mismas, tal como se ha indicado en la [gestión de incidencias](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias).
 
 Su relevancia y/o urgencia se ha propuesto desde el inicio con el etiquetado de prioridad, si bien este etiquetado evoluciona a medida que se estudia y según el contexto.
 
-La asignación, se ha realizado en inicio a todos, hasta la puesta en común en grupo y asignación definitiva.
+Inicialmente laa asignación, se realiza a todos los integrantes del equipo, hasta la puesta en común en grupo y asignación definitiva.
  
-**1.1 Issue Templete detallada y específica**
+#### Issue Template detallada y específica
 
-Como ya se ha indicado en el apartado [Gestión de incidencias](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias), existen plantillas específicas (Imagen 1 - Issues templates) y etiquetas asociadas para distintas tipologías de bugs (Imagen 2 - Etiquetas automáticas). Se han diferenciado según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna, ya que necesitan distinta información, como podemos ver en la Imagen 3 - Bugs para replicar e Imagen 4 - Bug propio.
-También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre.(Imagen 5 - Plantilla informe de bug)
+Como ya se ha indicado en el apartado [gestión de incidencias](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias), existen plantillas específicas (Imagen 1 - Issues templates) y etiquetas asociadas para distintas tipologías de bugs (Imagen 2 - Etiquetas automáticas). Se han diferenciado según sean detectados en el subsistema y corresponda realizar debug a otro módulo, o detectados y pendientes de evaluación y solución interna, ya que necesitan distinta información (imágenes 3 y 4).
+
+También existe plantilla específica para elaborar informes que deben replicarse en el repositorio padre (Imagen 5 - Plantilla informe de bug)
 
 
 _Imagen 1 - Issues templates_    
@@ -29,7 +30,7 @@ _Imagen 4 - Bug propio_
 _Image 5- Plantilla Informe de bug_    
 ![Informe de bug](https://i.imgur.com/hnxnvhA.png)
 
-**1.2 Incidencias únicas** 
+#### Incidencias únicas
 
 El tratamiento de las issues ha sido individual. Si se detecta que un mal funcionamiento tienen distintos bugs, se estructura la información de forma separada. Un claro ejemplo podemos verlo en la Imagen 6 - Issues individuales, donde la primera y tercera entrada, en contra de lo que pudiese parecer, no son el mismo bug, aunque el entorno y contexto sea el mismo.
 
@@ -41,13 +42,13 @@ Si se informa de una incidencia de forma duplicada, se introduce como informaci�
 _Imagen 7- Reapertura de Issue_    
 ![Reapertura de Issue](https://i.imgur.com/bnfd8Uh.png)
 
-## 2. Reproducir
+## Reproducir
 
-### 2.1 Si no dispongo de toda la información:
+### Si no dispongo de toda la información
 
 No se nos ha dado el caso. La estructura de plantilla ha conllevado que toda incidencia haya estado correctamente documentada. Las procedentes de otros módulos también, dado que se ha indicado, se ha intentado homologar el proceso. En cualquier caso, se hubiese intentado reproducir de forma simple.
 
-### 2.2 Si dispongo de la información:
+### Si dispongo de la información
 
 Como primer paso, la incidencia informada se ha intentado **reproducir** en el mismo entorno. Como podemos ver en la Imagen 8 - Reproducción bug, este primer paso permite a su vez, evaluar la importancia y decidir su prioridad.
 
@@ -61,10 +62,10 @@ _Imagen 9-Pruebas_
 
 Los **logs**, han sido útiles en determinados casos, y ha sido cómodo su uso, dado que el proyecto original traía activado el modo debug y eran visibles en la excepción.
 
-## 3. Diagnosticar
+## Diagnosticar
 Se han realizado **hipótesis y experimentos**, tal como hemos podido ver anteriormente en la imagen 7 - Reapertura de Issue, donde se comenta la hipótesis de que el bug esté relacionado con otro, y en la imagen 8, donde se van realizando experimentos para su dignóstico.
 
-## 4. Arreglar
+## Arreglar
 Una vez efectuado el diagnóstico, se ha procedido a modificar el código original para añadir la solución, eliminando todo elemento añadido para pruebas.
 
 Una vez hecho esto, se ha subido, integrado y puesta en producción si correspondiera para comprobación. Como ejemplo la Imagen 10 - Pruebas en desarrollo e integración:
@@ -81,7 +82,7 @@ Los estados de los bugs, han ido evolucionando hasta llegar a su cierre (Imagen 
 _Imagen 12 - Estado actual_    
 ![Estado actual de bugs](https://i.imgur.com/2D9nZCK.png)
 
-## 5. Analizar
+## Analizar
 El aprendizaje de las correcciones efectuadas, nos ha parecido crucial. Es por ello, que se ha dejado constancia de los mismos.
 
 ----
