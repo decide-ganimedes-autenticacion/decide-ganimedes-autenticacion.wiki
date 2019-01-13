@@ -3,7 +3,7 @@
 * Ubuntu 18.04.1 LTS.
 ### Navegador:
 * Chromium Version 71.0.3578.98 (Official Build) snap (64-bit).
-* Mozilla Firefox for Ubuntu canonical -1.0 (64 bits)
+* Mozilla Firefox for Ubuntu canonical -1.0 (64-bit)
 ### Base de datos:
 * PostgreSQL 10
 ### Django:
