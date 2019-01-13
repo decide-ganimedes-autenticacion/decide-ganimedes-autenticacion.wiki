@@ -1,8 +1,6 @@
 ### Sistema operativo: 
 * Debian 7.3.0-17 
 * Ubuntu 18.04.1 LTS.
-### Máquina virtual: 
-* VMware Player 14.1.3
 ### Navegador:
 * Chromium Version 71.0.3578.98 (Official Build) snap (64-bit).
 ### Base de datos:
