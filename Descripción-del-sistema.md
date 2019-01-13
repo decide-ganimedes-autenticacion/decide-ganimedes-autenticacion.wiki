@@ -136,7 +136,7 @@ Ha sido necesario comunicarse con todos los módulos para poner en común el CCS
 4. Se ha cambiado completamente la forma de tener la sesión iniciada en la web, siendo antes solo un token para votar y ahora un inicio completo en la aplicación manteniéndose en cualquier lado de la web.
 5. Se ha traducido la interfaz completa al idioma español, ingles y catalán así como un selector de idioma en todas las vistas de la aplicación.
 6. Se ha implementado una página de inicio, un pie de página, un diseño único de la aplicación mediante CSS y una navegación que necesite introducir URLs a mano.
-7.Se han implementado nuevos tests acorde a las nuevas funcionalidades integradas.
+7. Se han implementado nuevos tests acorde a las nuevas funcionalidades integradas.
 8. Se ha introducido la funcionalidad de registrarse e iniciar sesión mediante Github, Google y Facebook.
 9. Actualmente es necesario confirmar el registro de usuario mediante la aceptación de un correo electrónico enviado a la dirección registrada.
 10. Se ha introducido reCaptcha de Google en el registro de usuario, lo que impide el registro de bots en la aplicación.
