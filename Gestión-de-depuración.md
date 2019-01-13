@@ -84,7 +84,7 @@ _Imagen 12 - Estado actual_
 ## 5. Analizar
 El aprendizaje de las correcciones efectuadas, nos ha parecido crucial. Es por ello, que se ha dejado constancia de los mismos.
 
-
 ----
 
-**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
+**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)** 
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)**
