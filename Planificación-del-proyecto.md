@@ -58,19 +58,38 @@ A continuación se especifican las tareas realizadas por cada miembro en cada un
 - Implementación de un [Pie de página](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/52).
 - Solucionado el bug [Select no aparece en las vistas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/28).
 
-
-
 # Milestone 3
 
-Tareas realizadas por David Iglesias:
+**Tareas realizadas por David Iglesias:**
+- [Automatización de release con travis](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/59).
+- Solucionado error al realizar [test de autenticación con recaptcha](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/87).
+- Solucionado error al [crear usuario en panel de administración](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/90) tras utilizar recaptcha.
+- Implementada [nueva forma de autenticarse](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/81).
+- Solucionado error al [votar con usuario registrado por redes sociales](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/78).
+- Implementado [registro e iniciar sesión con redes sociales](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/71).
 
-Tareas realizadas por Carmen Jara: 
+**Tareas realizadas por Carmen Jara:**
+- [Eliminar página antigua de autenticación (sign-up)](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/57).
+- Solucionado error en la [creación del usuario desde panel de administración](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/34).
+- Crea incidencia de error al [realizar votaciones](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/62).
+- Solucionado error al [desplegar aplicación de docker](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/80).
+- [Confirmación de registro por correo electrónico para usuarios](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/79).
 
-Tareas realizadas por Javier Rodríguez: 
+**Tareas realizadas por Javier Rodríguez:**
+- [Automatización de release con travis](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/59).
+- Implementada [nueva forma de autenticarse](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/81).
+- Solucionado [error en traducciones al realizar el despliegue de Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/88).
+- Solucionado [error de traducción al catalán en despliegue de Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/93).
 
-Tareas realizadas por Rubén Toro: 
+**Tareas realizadas por Rubén Toro:**
+- Solucionado error al [crear usuario en panel de administración](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/90) tras utilizar recaptcha.
+- Implementación de [recaptcha en registro de usuarios](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/84).
+- Solucionado error al realizar [test de autenticación con recaptcha](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/87).
+- [Traducir la interfaz a otros idiomas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/8).
 
-Tareas realizadas por Daniel Castilla:
+**Tareas realizadas por Daniel Castilla:**
+- Implementada [unificación de diseño y navegabilidad en la aplicación](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/82).
+- Implementado [registro e iniciar sesión con redes sociales](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/71).
 
 
 
