@@ -1,6 +1,3 @@
-## Enlaces de interés (borrar si no son necesarios)
-
-
 ### Sistema operativo: 
 * Debian 7.3.0-17 
 * Ubuntu 18.04.1 LTS.
