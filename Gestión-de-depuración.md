@@ -74,21 +74,15 @@ _Imagen 10 - Pruebas en desarrollo e integración_
 
 La documentación de la solución ha sido muy amplia en aquellos casos de interés, bien por la naturaleza y complejidad de la issue, o bien por su afectación al resto de módulos del proyecto. Claro ejemplo de ello es la realizada en la Imagen 11 - Arreglo documentado:
 
-_Imagen 11 - Arreglo documentado_
+_Imagen 11 - Arreglo documentado_    
 ![Arreglo documentado](https://i.imgur.com/gHHZTui.png)
 
 Los estados de los bugs, han ido evolucionando hasta llegar a su cierre (Imagen 12 - Estado actual)
-
+_Imagen 12 - Estado actual_    
+![Estado actual de bugs](https://i.imgur.com/2D9nZCK.png)
 
 ## 5. Analizar
-
-El conjunto de incidencias catalogadas como bugs que nos ha correspondido debugear, han sido de fácil reproducción y detección.  
-
-La estructura de forks utilizada por Decide-Ganímedes, ha resultado por una parte, costosa por la necesidad de replicados, pero por otra parte, a obligado a documentar, dejar constancia y analizar de forma clara para su puesta a disposición de otros módulos.
-
-Como ejemplo:
-
-
+El aprendizaje de las correcciones efectuadas, nos ha parecido crucial. Es por ello, que se ha dejado constancia de los mismos.
 
 
 ----
