@@ -4,9 +4,8 @@ En el caso de nuestro proyecto, no es necesaria la etapa de compilación del pro
 Por otro lado, nuestro proyecto tendrá distintas construcciones y entregas, realizadas cada vez que se integran los cambios con nuestra rama `master` mediante la aceptación de un pull request. En este caso, si el equipo lo considera oportuno debido a la magnitud de los cambios, se realizará una nueva "release" la cual se versionará y se liberará en el apartado de "releases" de GitHub. Para más información sobre esto último, consultar las [Liberaciones y entregas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-de-liberaciones-y-entregas).
 
 Por último, nuestro proyecto utiliza una serie de librerías externas o dependencias. Dichas dependencias se pueden clasificar en dos tipos:
-- **Dependencias basadas en Python**: las cuales 
-Respecto a esto, el resto de dependencias externas no basadas en Python (como puede ser el "materializeCSS", vendrán incluidas en nuestro proyecto, sin necesidad de instalación).
- Dichas dependencias se encuentran listadas en el fichero ["requirements.txt"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/requirements.txt), y se utilizará el instalador de paquetes "pip" para su instalación. 
+- **Dependencias basadas en Python**: las cuales se encuentran listadas en el fichero ["requirements.txt"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/requirements.txt), y se utilizará el instalador de paquetes "pip" para su instalación. Deberán ser instaladas una única vez, al iniciar el repositorio en local por primera vez, mediante el comando `pip install -r requirements.txt`. Si se estuviera utilizando la herramienta "VirtualEnv", dichas dependencias no se instalarían en nuestro sistema operativo, solo en el entorno virtual.
+- **Dependencias no basadas en Python**: Vendrán incluidas en nuestro proyecto, sin necesidad de instalación alguna. Un ejemplo de dicho tipo de dependencias puede ser "materializeCSS".
 
 ### Automatización de la construcción del proyecto
 
