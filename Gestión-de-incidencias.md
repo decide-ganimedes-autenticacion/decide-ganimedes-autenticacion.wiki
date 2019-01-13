@@ -72,7 +72,7 @@ Habrán cuatro "milestones" disponibles a lo largo del desarrollo del proyecto, 
   - _"31 Enero (G1 y G2) en horario oficial"_
 
 ### Ejemplos de incidencias en nuestro proyecto
-A continuación, se mostrarán algunos ejemplos con incidencias creadas por el equipo en nuestro proyecto, habiendose seguido todos los pasos anteriores para su creación.
+A continuación, se mostrarán algunos ejemplos con incidencias creadas por el equipo en nuestro proyecto, habiéndose seguido todos los pasos anteriores para su creación.
 - **Incidencia de bug**: Un ejemplo de este tipo de incidencia sería la de ["Votación no funciona al autenticarse con redes sociales"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/78).
 - **Incidencia de mejora**: Un ejemplo de este tipo de incidencia sería la de ["Registro e iniciar sesión con redes sociales"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/71).
 - **Incidencia de tarea**: Un ejemplo de este tipo de incidencia sería la de ["Tests de nuevas funcionalidades"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/36).
@@ -137,9 +137,16 @@ En el caso de que la incidencia sea replicada desde el repositorio padre, una ve
 ### Asignación de un Milestone
 La asignación del "Milestone" será exactamente igual que para [las incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/#asignaci%C3%B3n-de-un-milestone).
 
+### Ejemplos de incidencias en nuestro proyecto
+A continuación, se mostrarán ejemplos de estos cuatro nuevos tipos de incidencias, creadas para la comunicación con otros módulos:
+- **Incidencia de bug para replicar**: Un ejemplo de este tipo de incidencia sería la de ["Votación no funciona"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/62), cuya incidencia ya replicada en el repositorio padre sería la siguiente: ["Votación no funciona"](https://github.com/decide-ganimedes/decide-ganimedes/issues/51).
+- **Incidencia de bug replicada**: Un ejemplo de este tipo de incidencia sería la de ["Recuento de votos"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/35), cuya incidencia origen en el repositorio padre sería la siguiente: ["Recuento de votos"](https://github.com/decide-ganimedes/decide-ganimedes/issues/36).
+- **Incidencia de mejora para replicar**: Un ejemplo de este tipo de incidencia sería la de ["Nueva forma de autenticarse"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/81), cuya incidencia ya replicada en el repositorio padre sería la siguiente: ["Nueva forma de autenticarse"](https://github.com/decide-ganimedes/decide-ganimedes/issues/62).
+- **Incidencia de mejora replicada**: Un ejemplo de este tipo de incidencia sería la de ["Obtener datos de Usuario"](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/32), cuya incidencia origen en el repositorio padre sería la siguiente: ["Obtener datos de Usuario"](https://github.com/decide-ganimedes/decide-ganimedes/issues/30).
+
 ### Otras consideraciones
 Además de las consideraciones de [las incidencias internas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-incidencias/#otras-consideraciones) podríamos considerar:
-- Cualquier comentario importante podrá ser replicado en cualquier dirección, es decir, tanto desde el repositorio padre al nuestro, como del nuestro al padre. Siempre que se referencie un comentario, se debe añadir el mensaje de "Comentario replicado desde...", con el link al comentario correspondiente. El coordinador será el encargado de esta tarea.
+- Cualquier comentario importante podrá ser replicado en cualquier dirección, es decir, tanto desde el repositorio padre al nuestro, como del nuestro al padre. Siempre que se referencie un comentario, se debe añadir el mensaje de "Comentario replicado desde...", con el link al comentario correspondiente. El coordinador será el encargado de esta tarea. Un ejemplo de esto puede ser [el siguiente comentario en nuestro repositorio](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/32#issuecomment-450506152), o [el siguiente comentario en el repositorio padre](https://github.com/decide-ganimedes/decide-ganimedes/issues/62#issuecomment-452261731).
 
 ---
 
