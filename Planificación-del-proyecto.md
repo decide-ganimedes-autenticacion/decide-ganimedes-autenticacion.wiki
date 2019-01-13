@@ -33,7 +33,7 @@ Tareas realizadas por David Iglesias:
 
 
 Tareas realizadas por Carmen Jara: 
-* Creación de los test de atenticación para travis. #14
+* Creación de los test de autenticación para travis. #14
 * Tests de nuevas funcionalidades #36
 
 
