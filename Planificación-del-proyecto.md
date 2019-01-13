@@ -58,8 +58,7 @@ Tareas realizadas por Daniel Castilla:
 * Menú de navegación principal #42
 * Pie de página #52
 
-
-## Enlaces de interés (borrar si no son necesarios)
-
+---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Entorno-de-desarrollo)**
