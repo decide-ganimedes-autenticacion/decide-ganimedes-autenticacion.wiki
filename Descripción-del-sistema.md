@@ -1,6 +1,3 @@
-
-## DESCRIPCCIÓN DEL SISTEMA
-
 ### Descripción de la arquitectura.
 
 El sistema se trata de una plataforma de votación realizada en  `Django 2.0` y ` Python 3. 
@@ -146,5 +143,7 @@ Ha sido necesario comunicarse con todos los módulos para poner en común el CCS
 11. Se ha integrado la aplicación con Travis para la comprobación de los test en cada pull request a la rama master y la realización de releases.
 12. Se ha implementado el despliegue con Docker y Heroku.
 
-**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
+---
 
+**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Planificaci%C3%B3n-del-proyecto)**
