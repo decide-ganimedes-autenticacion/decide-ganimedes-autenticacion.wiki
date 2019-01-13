@@ -12,6 +12,6 @@
 ## Enlaces de Interés:
 - [Repositorio de código](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion)
 - [Sistema desplegado en Heroku](https://ganimedes-authentication.herokuapp.com/)
-- [Sistema desplegado en Google cloud](http://35.246.81.197/)
+- [Sistema desplegado en Google Cloud](http://35.246.81.197/)
 - [Travis CI](https://travis-ci.org/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion)
 
