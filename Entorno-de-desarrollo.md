@@ -24,8 +24,7 @@ Una vez en el sistema operativo (se aconseja Ubuntu o similares) abrimos el term
 
 > `cd ~/librería`
 
-Creando entorno virtual:
-
+### Creando entorno virtual:
 
 > `apt install python3 python3-pip postgresql -y`
 
@@ -35,7 +34,7 @@ Creando entorno virtual:
 
 > `source myenv/bin/actívate`
 
-Creando repositorio local:
+### Creando repositorio local:
 
 > `mkdir ~/decide-repo`
 
@@ -45,7 +44,7 @@ Creando repositorio local:
 
 > `git remote add origin "url del repositorio"`
 
-"url del repositorio":En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git
+"url del repositorio:": En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git
 
 > `git config user.name “usuario”`
 
@@ -59,7 +58,7 @@ Creando repositorio local:
 
 > `pip3 install -r ~/decide-repo/requirements.txt`
 
-Borrado y creación de base de datos:
+### Borrado y creación de base de datos:
 
 > `sudo -u postgres -h localhost psql -c "create user decide with password 'decide'"`
 
@@ -73,15 +72,15 @@ Borrado y creación de base de datos:
 
 > `~/decide-repo/decide/manage.py migrate`
 
-Compilar mensajes:
+### Compilar mensajes:
 
 > `~/decide-repo/decide/manage.py compilemessages`
 
-Creación de super usuario:
+### Creación de super usuario:
 
 > `~/decide-repo/decide/manage.py createsuperuser`
 
-Lanzar servidor:
+### Lanzar servidor:
 
 > `~/decide-repo/decide/manage.py runserver`
 
