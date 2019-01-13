@@ -69,7 +69,7 @@ sudo -u postgres -h localhost psql -c "create database decide owner 'decide'"
 
 _Se aconseja instalar un entorno de desarrollo como sería Visual Studio Code_ 
 
-Estos pasos se han conseguido automatizar con un script "initialize". Más información [aquí](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#automatizaci%C3%B3n-de-la-construcci%C3%B3n-del-proyecto)
+Estos pasos se han conseguido automatizar con un script "initialize". Más información en la [Gestión de la construcción e integración continua](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#automatizaci%C3%B3n-de-la-construcci%C3%B3n-del-proyecto).
 
 ---
 
