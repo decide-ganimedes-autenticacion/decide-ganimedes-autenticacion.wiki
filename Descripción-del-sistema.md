@@ -9,7 +9,7 @@ Se ha comenzado desde un proyecto en Django alojado en GitHub ya empezado al que
 ### Descripción funcional.
 
 El resultado ha sido una plataforma dividida en dos roles Administrador y usuario.
-Para comenzar, en cuanto entramos en la web, lo primero que nos encontramos es una página de inicio en la que podemos registrarnos como usuario o iniciar sesión como usuario como se puede ver en la imagen 1 . 
+Para comenzar, en cuanto entramos en la web, lo primero que nos encontramos es una página de inicio en la que podemos registrarnos como usuario o iniciar sesión como usuario (ver en la imagen 1). 
 
 Página de inicio: La página de inicio cuenta con un enlace al formulario de registro de usuario (ver imagen 2), al inicio de sesión como usuario y a iniciar sesión mediante redes sociales(ver imagen 3).
     
