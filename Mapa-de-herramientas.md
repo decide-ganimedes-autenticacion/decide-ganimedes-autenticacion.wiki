@@ -1,36 +1,36 @@
 ## Mapa de herramientas
 Realizaremos un recorrido secuencial para ilustrar el proceso y la relacción entre las principales herramientas del proyecto:
 
-1. Creación del código  
+**1. Creación del código**  
   
-   Se utiliza Django como framework    
-   https://www.djangoproject.com/
+   Se utiliza [Django](https://www.djangoproject.com/) como framework    
+   
 
-   El IDE utilizado por el equipo ha sido Visual Studio Code    
-   https://code.visualstudio.com/
+   El IDE utilizado por el equipo ha sido [Visual Studio Code](https://code.visualstudio.com/)   
+   
 
-   Terminal de Ubuntu y Debian    
-   https://help.ubuntu.com/community/UsingTheTerminal
+   Tambien ha sido primordial el uso de la [Terminal](https://help.ubuntu.com/community/UsingTheTerminal) de Ubuntu y Debian    
+   
 
-2. Subida a GitHub    
+**2. Subida a GitHub**    
 
-   GitHub es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git.    
-https://github.com
+   [GitHub](https://github.com) es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git.    
 
-3. Integración continua con Travis    
-   https://travis-ci.org
+**3. Integración continua con Travis CI**    
+   
+   [Travis CI](https://travis-ci.org) es un servicio para construir y testear software alojado en GitHub. También permite programar una serie de tareas e imponer condiciones para su realización.
+   
 
-4. Versión    
+**4. Lanzamiento de release**    
    Lanzamiento de release etiquetada en github con travis
 
-5. Despliegue con Heroku    
-   https://www.heroku.com/
+**5. Despliegue con Heroku**
+   [Heroku](https://www.heroku.com/), es una de las primeras plataformas de computación en la nube, que fue desarrollada con el objetivo de soportar solamente el lenguaje de programación Ruby, pero posteriormente se ha extendido el soporte a Java, Node.js, Scala, Clojure y Python y PHP.   
 
-6. Despliegue en Google Cloud
-   Se ha instanciado una máquina virtual ubuntu en Google Cloud, en donde se ha desplegado con docker-compose tres contenedores en producción.    
-   https://cloud.google.com   
-   https://www.docker.com   
-   https://docs.docker.com/compose   
+**6. Despliegue en Google Cloud**
+   Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción.     
+     
+     
 
 
 ![Mapa](https://i.imgur.com/E6LI8Y3.jpg)
