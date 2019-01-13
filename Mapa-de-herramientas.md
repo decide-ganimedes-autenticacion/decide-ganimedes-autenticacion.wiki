@@ -24,18 +24,18 @@ Realizaremos un recorrido secuencial para ilustrar el proceso y la relación ent
    Si la subida se solicita al repositorio es a una rama común, travis se activa realizando una construcción del proyecto y lanzando los test del mismo de forma previa, abortando la operación en caso de error o fallo. 
 
 #### 4. Lanzamiento de release 
-   Lanzamiento de release etiquetada en github con travis
-   Una vez pasa los test, travis 
+   La creación de una release se realiza al efectuarse un cambio en la rama master automáticamente, y queda guardada en el repositorio de GitHub. Podemos consultar más detalle en el apartado [liberaciones y entrega](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-de-liberaciones-y-entregas). 
 
 #### 5. Despliegue con Heroku
 
    [Heroku](https://www.heroku.com/), es una de las primeras plataformas de computación en la nube, que fue desarrollada con el objetivo de soportar solamente el lenguaje de programación Ruby, pero posteriormente se ha extendido el soporte a Java, Node.js, Scala, Clojure y Python y PHP. 
 
-   Heroku está configurado para estar a la escucha y realiza el despliegue del proyecto si Travis ha pasado los test y la rama de GitHub modificada  es la Master.
+   Heroku está configurado para estar a la escucha y realizar el despliegue del proyecto si Travis ha pasado los test y la rama de GitHub modificada  es la Master. Podemos consultar más detalle en el apartado [despliegue con Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-del-despliegue-con-Heroku). 
 
 #### 6. Despliegue en Google Cloud
 
-   Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción. 
+   Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción. Podemos consultar más detalle en el apartado [despliegue con Docker](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Proceso-de-gesti%C3%B3n-del-despliegue-con-Docker). 
+
 
    Se ha elaborado un ejecutable para inicializar y/o actualizar la instancia en la nube que se envía vía ssh desde un equipo local. El ejecutable se puede lanzar manualmente o incorporar a una lista de tareas, como por ejemplo cron en linux.     
 
