@@ -26,20 +26,20 @@ Y otras nuevas, necesarias para el desarrollo propio realizado:
 * django-heroku para desplegar en Heroku:    
   https://github.com/heroku/django-heroku
 
-* gunicorn como servidor WSGI HTTP    
+* gunicorn como servidor WSGI HTTP:    
   https://gunicorn.org/
 
-* psycopg2-binary 2.7.6.1 como adaptador para postgreSQL    
+* psycopg2-binary 2.7.6.1 como adaptador para postgreSQL:    
   https://pypi.org/project/psycopg2/   
 
 * python-gettext 4.0 para internacionalización:    
   https://docs.python.org/2/library/gettext.html
 
-* django-makemessages-xgettext 0.1.1 también para internacionalización.
-  Permite incluir información adicional a python-gettext:
+* django-makemessages-xgettext 0.1.1 también para internacionalización.    
+  Permite incluir información adicional a python-gettext:    
   https://pypi.org/project/django-makemessages-xgettext/
 
-* social-auth-app-django utilizado tal como podemos deducir por su nombre, para interactuar con redes sociales:
+* social-auth-app-django utilizado tal como podemos deducir por su nombre, para interactuar con redes sociales:    
   https://pypi.org/project/social-auth-app-django/
 
 * django-nocaptcha-recaptcha obviamente utilizado para incluir captcha en el proyecto:   
