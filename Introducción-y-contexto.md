@@ -4,5 +4,7 @@ Se trata de un proyecto educativo, pensado para el estudio de sistemas de votaci
 
 Decide al ser un proyecto Django, esta divida en módulos. Los módulos de la aplicación de Decide son repartidos y asignados a distintos grupos de trabajo. Nuestro módulo, el de autenticación, planteaba un sistema de autenticación muy simple y basado en el panel de administrador de Django.
 
+---
+
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
-**[ | Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Descripci%C3%B3n-del-sistema)**
+|  **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Descripci%C3%B3n-del-sistema)**
