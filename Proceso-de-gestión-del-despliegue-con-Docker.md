@@ -76,4 +76,5 @@ Esta configuración propuesta, no permite realizar el logeo con redes sociales, 
 
 ---
 
-**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
+**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)** 
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Mapa-de-herramientas)**
