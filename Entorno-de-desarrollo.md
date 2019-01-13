@@ -45,7 +45,7 @@ Creando repositorio local:
 
 > `git remote add origin "url del repositorio"`
 
-* _url del repositorio:_ En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git
+_url del repositorio:_ En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git
 
 > `git config user.name “usuario”`
 
