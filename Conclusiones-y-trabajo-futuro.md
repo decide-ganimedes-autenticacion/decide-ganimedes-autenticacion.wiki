@@ -4,7 +4,7 @@ Durante el desarrollo del proyecto, nuestro equipo ha podido sacar las siguiente
 
 Como mejoras, se proponen:
 
-Un mejor flujo de navegación para el usuario, pudiendo realizarse más vistas para cada función evitando lo máximo posible la interacción con el panel de administrador de Django pues resulta muy tedioso tareas sencillas como crear una votación o un censo.
+* Un mejor flujo de navegación para el usuario, pudiendo realizarse más vistas para cada función evitando lo máximo posible la interacción con el panel de administrador de Django pues resulta muy tedioso tareas sencillas como crear una votación o un censo.
 
 
 # Opinión y mejora de Javier Rodríguez Gallego
