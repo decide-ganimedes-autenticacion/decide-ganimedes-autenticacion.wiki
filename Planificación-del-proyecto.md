@@ -91,6 +91,7 @@ A continuación se especifican las tareas realizadas por cada miembro en cada un
 **Tareas realizadas por Daniel Castilla:**
 - Implementada [unificación de diseño y navegabilidad en la aplicación](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/82).
 - Implementado [registro e iniciar sesión con redes sociales](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/71).
+- Solucionado error al [votar con usuario registrado por redes sociales](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/78).
 
 
 
