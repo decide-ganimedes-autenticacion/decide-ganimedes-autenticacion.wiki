@@ -22,7 +22,7 @@
 
 **PUNTO 5**: Le preguntamos sobre la manera de conectar el proceso de gestión del código con el proceso de gestión de incidencia. Con #.
 
-# ****24 noviembre de 2018****
+# ****24 NOVIEMBRE DE 2018****
 
 ## **REUNIÓN DE COORDINADORES DECIDE-GANÍMEDES**
 
@@ -34,7 +34,7 @@
 
 **PUNTO 4**: Se propuso que se abriera la wiki a todo los miembros de decide-ganímedes. Aprobado
 
-# **28 de noviembre de 2018**
+# **28 DE NOVIEMBRE DE 2018**
 ## **REUNION DE PLANIFICACIÓN DEL MILESTONE**
 
 **PUNTO 1**: Se resumen las impresiones del primer Milestone de cada integrante.
@@ -60,7 +60,7 @@ Se tramitarán las revisiones de incidencias corrigiendo a otro integrante del e
 
 **Tareas para Javi Marín**: Montar el entorno y sacar una vista antes del Miércoles 5 de Noviembre.
 
-# ****05 diciembre de 2018****
+# ****05 DICIEMBRE DE 2018****
 
 ## **REUNIÓN DE REVISIÓN**
 
@@ -91,7 +91,7 @@ Javi Marín comunica en el grupo de telegram que se encontraba fuera y no pudo a
 
 Se le comunica la decisión adoptada en el día de ayer.
 
-# ****10 diciembre de 2018****
+# ****10 DICIEMBRE DE 2018****
 
 ## **Trabajo automatización**
 
