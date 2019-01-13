@@ -21,6 +21,7 @@ Tareas realizadas por Rubén Toro:
 
 Tareas realizadas por Daniel Castilla:
 * Desplegar la aplicación en su máquina.
+* Investigación sobre framework Materialize.
 
 # Milestone 2
 
