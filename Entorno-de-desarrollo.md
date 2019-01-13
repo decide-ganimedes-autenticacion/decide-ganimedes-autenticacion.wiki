@@ -11,6 +11,8 @@
 * Python 3.7
 ### Editor de código:
 * Visual Studio Code versión 1.29.1
+Demás dependencias:
+[Véase en requirements](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/blob/master/requirements.txt)
 
 ***
 
