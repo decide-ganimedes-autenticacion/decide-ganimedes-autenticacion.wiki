@@ -3,3 +3,5 @@ Durante la asignatura de Evaluación y Gestión de la Configuración (EGC) se pr
 Se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible. Por lo tanto, se asumen algunas carencias para permitir que sea entendible y extensible.
 
 Decide al ser un proyecto Django, esta divida en módulos. Los módulos de la aplicación de Decide son repartidos y asignados a distintos grupos de trabajo. Nuestro módulo, el de autenticación, planteaba un sistema de autenticación muy simple y basado en el panel de administrador de Django.
+
+**[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
