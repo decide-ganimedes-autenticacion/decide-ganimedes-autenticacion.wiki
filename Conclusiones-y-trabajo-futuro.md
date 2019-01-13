@@ -1,10 +1,8 @@
 Durante el desarrollo del proyecto, nuestro equipo ha podido sacar las siguientes conclusiones:
 
-La adaptación de nuestra metodología de trabajo a la requerida ha sido muy enriquecedora, pues nunca habíamos trabajado sobre una aplicación externa y con repositorios en GitHub, lo cual planteaba un **cambio radical de mentalidad** al adaptarnos al control de versiones basados en ramas. Una vez dedicado tiempo, la comprensión de la nueva metodología y la adaptación a la gestión de personas, nos parece un cambio positivo debido a las ventajas obvias como mayor seguridad, flujo de trabajo adaptable, ramificación, compartición selectiva entre otras muchas.
+La asignatura ofrece mucha **libertad a la hora de tomar decisiones**, lo cuál hace que se diferencie de las demás asignaturas significativamente, y nos ha parecido una idea muy referescante.
 
-La asignatura ofrece mucha **libertad a la hora de tomar decisiones**, lo cuál hace que se diferencie de las demás asignaturas significativamente, y nos ha parecido una idea muy buena.
-
-Además, también nos parece muy positiva la idea inicial de **modificar una aplicación "real"**, con código de otras personas, para que nos enfrentemos a los problemas que esto conlleva, mientras que nos **coordinamos entre un número alto de integrantes** por equipos.
+La adaptación de nuestra metodología de trabajo a la requerida ha sido muy enriquecedora, pues nunca habíamos trabajado sobre una aplicación externa y con repositorios en GitHub, lo cual planteaba un **cambio radical de mentalidad**. Nos parece muy positiva la idea inicial de **modificar una aplicación "real"**, con código de otras personas, para que nos enfrentemos a los problemas que esto conlleva, mientras que nos **coordinamos entre un número alto de integrantes** por equipos. La comprensión de esta nueva metodología y la adaptación a la gestión de personas son ventajas obvias de cara a nuestro futuro profesional.
 
 Es de considerar que es un **framework nuevo** para nosotros, y hemos trabajado poco con Phyton a lo largo de la carrera. Se hace cuesta arriba comenzar a implantar las funcionalidades. Si bien es cierto que hay una asignatura, Acceso Inteligente a la Información, donde dan una introducción a Django, se trata de una asignatura optativa, que no todos los alumnos cursan. Creando así una diferenciación o escalón entre conocimientos de unos y otros.
 
