@@ -17,7 +17,7 @@
 
 ---
 
-Una vez en el sistema operativo (se aconseja sistemas operativos basados en Linux) abrimos la terminal e introducimos los siguientes comandos:
+Una vez en el sistema operativo (se aconseja sistemas operativos basados en Linux) abrimos la terminal y creamos una carpeta:
 ```
 mkdir ~/librería
 cd ~/librería
