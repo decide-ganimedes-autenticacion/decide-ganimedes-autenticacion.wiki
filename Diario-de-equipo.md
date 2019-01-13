@@ -60,6 +60,10 @@ Se tramitarán las revisiones de incidencias corrigiendo a otro integrante del e
 
 **Tareas para Javi Marín**: Montar el entorno y sacar una vista antes del Miércoles 5 de Noviembre.
 
+**Calculamos que el reparto efectuado va a suponer aproximadamente 20 horas por persona. Se ha decidido no hacer diferencias entre las personas que optan a A o a B, ya que todos se muestran muy interesados en el aprendizaje.**
+
+**También se ha contabilizado las horas dedicadas al Milestone 1, arrojando un total de 30 horas por persona (salvo Javier Marín), muy superior a lo estimado.**
+
 # ****05 DICIEMBRE DE 2018****
 
 ## **REUNIÓN DE REVISIÓN**
@@ -130,9 +134,13 @@ En el grupo general, no quieren subida de Heroku actualmente, por lo que se elim
 
 # ****18 DE DICIEMBRE DE 2018****
 
-## **PRIORIZANDO TAREAS PENDIENTES**
+## **REUNIÓN DE GRUPO**
 
-Dada la cercaní del M2, se prioriza poner nuevamente heroku automatizado, los texts y la resolución del bug
+Dada la cercanía del M2, se prioriza poner nuevamente heroku automatizado, los texts y la resolución del bug
+
+**Se han contabilizado las horas dedicadas, resultando un total de 28 horas por persona, excediendo nuevamente la previsión efectuada.**
+
+**Se asignan todas las issues restantes que calculamos que puden necesitar 40 horas por persona. Parece excesivo, pero con la disponibilidad de tiempo en navidad, esperamos alcanzarlas.**
 
 # ****20 DE DICIEMBRE DE 2018****
 
@@ -217,6 +225,12 @@ Se consulta con nuestro tutor de prácticas, Manuel Reinas, el etiquetado de las
 
 Se hace un breve resumen de situación y se asignan las pocas tareas pendientes que quedan.
 Se decide poner fecha límite de subida al repositorio común, al sábado día 12.
+
+# ****13 DE ENERO DE 2018****
+## **REUNIÓN GRUPO**
+**Se hace una reunión de cierre, donde revisamos la documentación a entregar y se contabilizan y valora por parte del equipo los tiempos dedicados.**
+
+**Todos están de acuerdo en que los tiempos calculados y los efectuados por issue, han sido más adecuados esta vez, pero el grave problema que hubo en le M2 con el repositorio padre, que hubo que rehacer al completo así como la documentación final que ha sido más de la esperada, nos hace nuevamente sobrepasar las previsiones. 55 horas por personas en este periodo.**
 
 ---
 
