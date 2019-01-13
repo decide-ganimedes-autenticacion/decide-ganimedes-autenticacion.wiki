@@ -40,8 +40,6 @@ A continuación se especifican las tareas realizadas por cada miembro en cada un
 
 **Tareas realizadas por Javier Rodríguez:**
 - Implementación del [Registro con correo electrónico](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/12) 
-- Problemas al acceder a la interfaz de administración #24
-- Integración del correo electrónico en Cabina #29
 - [Automatización del despliegue en Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/40)
 - Solucionado el bug de [Recuento de votos](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/35).
 - Implementación de los mecanismos para el [Censo con filtrado](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/7).
