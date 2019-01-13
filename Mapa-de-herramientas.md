@@ -1,7 +1,7 @@
 ## Mapa de principales herramientas
 Realizaremos un recorrido secuencial para ilustrar el proceso y la relación entre las principales herramientas del proyecto. La numeración de los apartados corresponde a la numeración de la Imagen 1 - Mapa de las principales herramientas para su mejor visualización.
 
-**1 Creación del código**  
+#### 1. Creación del código
   
    Se utiliza [Django](https://www.djangoproject.com/) como framework    
    El IDE utilizado por el equipo ha sido [Visual Studio Code](https://code.visualstudio.com/)    
@@ -9,7 +9,7 @@ Realizaremos un recorrido secuencial para ilustrar el proceso y la relación ent
 
    Cada componente del equipo trabaja y codifica según su planificación individual con las herramientas que estime, que en este caso han coincidido en las arriba mencionadas.
 
-**2. Subida a GitHub**    
+#### 2. Subida a GitHub
 
    [GitHub](https://github.com) es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git. 
 
@@ -17,23 +17,24 @@ Realizaremos un recorrido secuencial para ilustrar el proceso y la relación ent
    Cada componente del equipo realiza las subidas al repositorio de GitHub que estima conveniente, según lo desarrollado en el apartado [Gestión del código fuente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)
  
 
-**3. Integración continua con Travis CI**    
+#### 3. Integración continua con Travis CI
    
    [Travis CI](https://travis-ci.org) es un servicio para construir y testear software alojado en GitHub. También permite programar una serie de tareas e imponer condiciones para su realización.   
 
    Si la subida se solicita al repositorio es a una rama común, travis se activa realizando una construcción del proyecto y lanzando los test del mismo de forma previa, abortando la operación en caso de error o fallo. 
 
-**4. Lanzamiento de release**    
+#### 4. Lanzamiento de release 
    Lanzamiento de release etiquetada en github con travis
    Una vez pasa los test, travis 
 
-**5. Despliegue con Heroku**
+#### 5. Despliegue con Heroku
 
    [Heroku](https://www.heroku.com/), es una de las primeras plataformas de computación en la nube, que fue desarrollada con el objetivo de soportar solamente el lenguaje de programación Ruby, pero posteriormente se ha extendido el soporte a Java, Node.js, Scala, Clojure y Python y PHP. 
 
    Heroku está configurado para estar a la escucha y realiza el despliegue del proyecto si Travis ha pasado los test y la rama de GitHub modificada  es la Master.
 
-**6. Despliegue en Google Cloud**
+#### 6. Despliegue en Google Cloud
+
    Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción. 
 
    Se ha elaborado un ejecutable para inicializar y/o actualizar la instancia en la nube que se envía vía ssh desde un equipo local. El ejecutable se puede lanzar manualmente o incorporar a una lista de tareas, como por ejemplo cron en linux.     
