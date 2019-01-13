@@ -37,25 +37,20 @@ Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo
     En este enlace se puede ver un ejemplo completo de propuesta de cambio dentro de nuestro repositorio. El ejemplo muestra más herramientas y pasos en la gestión del equipo, aparte de los nombrados en este apartado, pero se hace uso de todo lo mencionado anteriormente.
 
 ### Commits
-* Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que sólo pueda cambiarse una funcionalidad, pero hay que tratar de evitar que se realicen commits que contengan correcciones de varias incidencias.
-
-* Los mensajes de los commit deben contener un título corto y descriptivo y una descripción donde se explique el motivo o la solución aportada. En la descripción se tendrá que referenciar la incidencia, si el commit estuviese relacionado con alguna en concreto. La referencia a la incidencia se debe hacer de la siguiente manera:
-  * Para hacer mención a una incidencia:   
+- Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que sólo pueda cambiarse una funcionalidad, pero hay que tratar de evitar que se realicen commits que contengan correcciones de varias incidencias.
+- Los mensajes de los commit deben contener un título corto y descriptivo y una descripción donde se explique el motivo o la solución aportada. En la descripción se tendrá que referenciar la incidencia, si el commit estuviese relacionado con alguna en concreto. La referencia a la incidencia se debe hacer de la siguiente manera:
+  - Para hacer mención a una incidencia:   
 `Ref nombre-organizacion/nombre-repositorio#NúmeroDeIncidencia#NúmeroDeIncidencia`
-  * Para indicar cierre de forma general:    
+  - Para indicar cierre de forma general:    
 `Closed nombre-organizacion/nombre-repositorio#NúmeroDeIncidencia#NúmeroDeIncidencia`
-  * Para indicar cierre por que ha sido arreglado un bug:    
+  - Para indicar cierre por que ha sido arreglado un bug:    
 `Fixed  nombre-organizacion/nombre-repositorio#NúmeroDeIncidencia#NúmeroDeIncidencia`
-  * Para indicar cierre por que ha sido resuelto un cambio:    
+  - Para indicar cierre por que ha sido resuelto un cambio:    
 `Resolved nombre-organizacion/nombre-repositorio#NúmeroDeIncidencia#NúmeroDeIncidencia`
-
 - Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github para referenciar la incidencia que se ha completado con el commit.
-
 - Ejemplo de commit para nuestro repositorio:
-
-    **[Cambios para la configuración de Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/commit/1ba3f7eac0fcc894af417aed0cbab385bbe4f509)**
-
-    Se ha modificado el archivo settings.py para que, recibiendo una variable de entorno, se decida el servidor de Heroku en el que se va a desplegar la aplicación.
+  - **Título**: [Cambios para la configuración de Heroku](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/commit/1ba3f7eac0fcc894af417aed0cbab385bbe4f509)
+  - **Descripción:** Se ha modificado el archivo settings.py para que, recibiendo una variable de entorno, se decida el servidor de Heroku en el que se va a desplegar la aplicación.
 Se ha eliminado settings_heroku.py ya que se han unificado ambos archivos de configuración.
 Se ha eliminado el archivo local_settings_heroku.py del .gitignore.
 Ref [decide-ganimedes-autenticacion/decide-ganimedes-autenticacion#40](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/40)
