@@ -10,7 +10,7 @@ Un aspecto que ha restado tiempo al proyecto ha sido **las jornadas**. Pero dado
 
 También **adelantaríamos la enseñanza de las herramientas como Git** vistan en la asignatura a cursos anteriores para familiarizarnos con ellas antes, ya que son esenciales.
 
-Como mejora Futura, proponemos:
+Como **mejora Futura**, proponemos:
 
 Un mejor flujo de navegación para el usuario, pudiendo realizarse más vistas para cada función evitando lo máximo posible la interacción con el panel de administrador de Django pues resulta muy tedioso tareas sencillas como crear una votación o un censo.
 
