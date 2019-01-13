@@ -48,8 +48,8 @@ A continuación se especifican las tareas realizadas por cada miembro en cada un
 
 **Tareas realizadas por Rubén Toro:**
 - [Traducir la interfaz a otros idiomas](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/8).
-- Modificar los templates para generar la traducción #8
-- Implementar el selector de idioma y toda la configuración necesaria para activar la traducción #8
+  - Modificar los templates para generar la traducción #8
+  - Implementar el selector de idioma y toda la configuración necesaria para activar la traducción #8
 
 **Tareas realizadas por Daniel Castilla:**
 - Implementación de un [Diseño único](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/9).
