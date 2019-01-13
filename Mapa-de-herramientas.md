@@ -1,5 +1,5 @@
 ## Mapa de principales herramientas
-Realizaremos un recorrido secuencial para ilustrar el proceso y la relacción entre las principales herramientas del proyecto:
+Realizaremos un recorrido secuencial para ilustrar el proceso y la relación entre las principales herramientas del proyecto. La numeración de los apartados corresponde a la numeración de la Imagen 1 - Mapa de las principales herramientas para su mejor visualización.
 
 **1 Creación del código**  
   
@@ -19,23 +19,26 @@ Realizaremos un recorrido secuencial para ilustrar el proceso y la relacción en
 
 **3. Integración continua con Travis CI**    
    
-   [Travis CI](https://travis-ci.org) es un servicio para construir y testear software alojado en GitHub. También permite programar una serie de tareas e imponer condiciones para su realización.
-   
+   [Travis CI](https://travis-ci.org) es un servicio para construir y testear software alojado en GitHub. También permite programar una serie de tareas e imponer condiciones para su realización.   
 
    Si la subida se solicita al repositorio es a una rama común, travis se activa realizando una construcción del proyecto y lanzando los test del mismo de forma previa, abortando la operación en caso de error o fallo. 
 
 **4. Lanzamiento de release**    
    Lanzamiento de release etiquetada en github con travis
+   Una vez pasa los test, travis 
 
 **5. Despliegue con Heroku**
-   [Heroku](https://www.heroku.com/), es una de las primeras plataformas de computación en la nube, que fue desarrollada con el objetivo de soportar solamente el lenguaje de programación Ruby, pero posteriormente se ha extendido el soporte a Java, Node.js, Scala, Clojure y Python y PHP.   
+
+   [Heroku](https://www.heroku.com/), es una de las primeras plataformas de computación en la nube, que fue desarrollada con el objetivo de soportar solamente el lenguaje de programación Ruby, pero posteriormente se ha extendido el soporte a Java, Node.js, Scala, Clojure y Python y PHP. 
+
+   Heroku está configurado para estar a la escucha y realiza el despliegue del proyecto si Travis ha pasado los test y la rama de GitHub modificada  es la Master.
 
 **6. Despliegue en Google Cloud**
-   Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción.     
-     
-     
+   Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción. 
 
+   Se ha elaborado un ejecutable para lanzar en la instancia en la nube que se envía vía ssh desde local. El ejecutable se puede lanzar manualmente o incorporar a una lista de tareas, como por ejemplo cron en linux.     
 
+_Imagen 1 - Mapa de principales herramientas_    
 ![Mapa](https://i.imgur.com/E6LI8Y3.jpg)
 
 ## Toolset
