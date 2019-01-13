@@ -60,9 +60,12 @@ Se tramitarán las revisiones de incidencias corrigiendo a otro integrante del e
 
 **Tareas para Javi Marín**: Montar el entorno y sacar una vista antes del Miércoles 5 de Noviembre.
 
+El detalle de los trabajos ejecutados d
 **Calculamos que el reparto efectuado va a suponer aproximadamente 20 horas por persona. Se ha decidido no hacer diferencias entre las personas que optan a A o a B, ya que todos se muestran muy interesados en el aprendizaje.**
 
 **También se ha contabilizado las horas dedicadas al Milestone 1, arrojando un total de 30 horas por persona (salvo Javier Marín), muy superior a lo estimado.**
+
+[El detalle de los trabajos efectuados finalmente se ha trasladado a la sección de planificación.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Planificaci%C3%B3n-del-proyecto#milestone-1)
 
 # ****05 DICIEMBRE DE 2018****
 
@@ -137,9 +140,11 @@ Dada la cercanía del M2, se prioriza poner nuevamente heroku automatizado, los 
 
 **Se asignan todas las issues restantes que calculamos que puden necesitar 40 horas por persona. Parece excesivo, pero con la disponibilidad de tiempo en navidad, esperamos alcanzarlas.**
 
+[El detalle de los trabajos efectuados finalmente se ha trasladado a la sección de planificación.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Planificaci%C3%B3n-del-proyecto#milestone-2)
+
 # ****20 DE DICIEMBRE DE 2018****
 
-## **REPO PADRE HA RECOGIDO CAMBIOS NO DESEADOS**
+## **REPOSITORIO PADRE HA RECOGIDO CAMBIOS NO DESEADOS**
 
 Cambios de distintos módulos que no han realizado pull request. El proyecto no funciona. Los tests tampoco se pasan.
 Se ha trabajado conjuntamente con otros módulos pero no se localiza el problema.Se ha retrocedido en el repositorio de autenticación. Repositorio padre pendiente de consulta con tutor.
@@ -226,6 +231,8 @@ Se decide poner fecha límite de subida al repositorio común, al sábado día 1
 **Se hace una reunión de cierre, donde revisamos la documentación a entregar y se contabilizan y valora por parte del equipo los tiempos dedicados.**
 
 **Todos están de acuerdo en que los tiempos calculados y los efectuados por issue, han sido más adecuados esta vez, pero el grave problema que hubo en le M2 con el repositorio padre, que hubo que rehacer al completo así como la documentación final que ha sido más de la esperada, nos hace nuevamente sobrepasar las previsiones. 55 horas por personas en este periodo.**
+
+[El detalle de los trabajos efectuados finalmente se ha trasladado a la sección de planificación.](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Planificaci%C3%B3n-del-proyecto#milestone-3)
 
 ---
 
