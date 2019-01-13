@@ -48,4 +48,6 @@ Ejemplo ubuntu desde directorio /home/usuario con script situado en el mismo:
 
 ssh user@ip_remota 'bash -s' < docker_remoto
 
+---
+
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
