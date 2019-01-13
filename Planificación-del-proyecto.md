@@ -1,26 +1,31 @@
-Planificación del proyecto
 A continuación se especifican las tareas realizadas por cada miembro en cada uno de los milestones.
 
 # Milestone 1
+     
 Tareas realizadas por David Iglesias:
 
-* Creación de decide-ganimedes-autenticacion
-* Configuración local dedecide-ganimedes-autenticacion #1
-* Desplegar la aplicación en su máquina.
+* Creación del repositorio decide-ganimedes-autenticacion.
+* Problema al inicializar decide. #1
+* Creación del entorno personalizado de desarrollo.
 
 Tareas realizadas por Carmen Jara: 
-* Investigar sobre el entorno de desarrollo y crear una primera vista de Registro de usuario. #3
-* Desplegar la aplicación en su máquina.
+
+* Investigar sobre el entorno de desarrollo para crear una primera vista de Registro de usuario. #3 y #4
+* Creación del entorno personalizado de desarrollo.
 
 Tareas realizadas por Javier Rodríguez: 
-* Desplegar la aplicación en su máquina.
+     
+* Creación del entorno personalizado de desarrollo.
+* Investigar sobre el entorno de desarrollo. 
 
 Tareas realizadas por Rubén Toro: 
-* Desplegar la aplicación en su máquina.
+    
+* Creación del entorno personalizado de desarrollo.
 * Ayudar al equipo con el manejo de git por tener conocimientos previos a la asignatura.
 
 Tareas realizadas por Daniel Castilla:
-* Desplegar la aplicación en su máquina.
+    
+* Creación del entorno personalizado de desarrollo.
 * Investigación sobre framework Materialize.
 
 # Milestone 2
@@ -58,6 +63,22 @@ Tareas realizadas por Daniel Castilla:
 * Crear una página de inicio. #37
 * Menú de navegación principal #42
 * Pie de página #52
+
+
+
+# Milestone 3
+
+Tareas realizadas por David Iglesias:
+
+Tareas realizadas por Carmen Jara: 
+
+Tareas realizadas por Javier Rodríguez: 
+
+Tareas realizadas por Rubén Toro: 
+
+Tareas realizadas por Daniel Castilla:
+
+
 
 ---
 
