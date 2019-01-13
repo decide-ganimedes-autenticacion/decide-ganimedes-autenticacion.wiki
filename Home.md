@@ -3,11 +3,11 @@
 ## ID ópera: 140
 
 ## Miembros del grupo:
-- [Castilla Marín, Daniel](https://github.com/mrchavea): 0
-- [Iglesias Domínguez, David](https://github.com/davigldom): 100
-- [Jara Álvarez, Carmen](https://github.com/carmenJaraAlvarez): 0
-- [Rodríguez Gallego, Javier](https://github.com/javirogo): -(-(-1000))
-- [Toro Matas, Ruben](https://github.com/Rubentoro): 0
+- [Castilla Marín, Daniel](https://github.com/mrchavea): 5
+- [Iglesias Domínguez, David](https://github.com/davigldom): 5
+- [Jara Álvarez, Carmen](https://github.com/carmenJaraAlvarez): 5
+- [Rodríguez Gallego, Javier](https://github.com/javirogo): 5
+- [Toro Matas, Ruben](https://github.com/Rubentoro): 5
 
 ## Enlaces de Interés:
 - [Repositorio de código](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion)
