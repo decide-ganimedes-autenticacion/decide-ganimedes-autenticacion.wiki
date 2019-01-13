@@ -1,6 +1,6 @@
 ### Descripción de la arquitectura.
 
-El sistema se trata de una plataforma de votación realizada en  `Django 2.0` y ` Python 3. 
+El sistema se trata de una plataforma de votación realizada en  `Django 2.0` y `Python 3`. 
 Se ha comenzado desde un proyecto en Django alojado en GitHub ya empezado, al que se le ha ido implementando diferentes funcionalidades y corrigiendo todos los bugs que se han reportado como incidencias. Los datos se encuentran alojados en una base de datos creada en PostgreSQL.
 
 ### Descripción funcional.
