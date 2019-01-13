@@ -4,6 +4,7 @@ Automatización con scripts de tareas que se repetían durante el desarrollo com
 Adaptar nuestras vistas al framework de Materialize propuesto para un estilo más atractivo. 
 Añadir integración con Travis y despliegue con Docker y Heroku.
 
+---
 
 **[<< Volver a la portada](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki)**
-**[ | Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Introducci%C3%B3n-y-contexto)**
+| **[Siguiente apartado >>](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Introducci%C3%B3n-y-contexto)**
