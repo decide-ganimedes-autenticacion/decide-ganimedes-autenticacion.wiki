@@ -14,7 +14,7 @@ Realizaremos un recorrido secuencial para ilustrar el proceso y la relación ent
    [GitHub](https://github.com) es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git. 
 
 
-   Cada componente del equipo realiza las subidas al repositorio de GitHub que estima conveniente, según lo desarrollado en el apartado.......
+   Cada componente del equipo realiza las subidas al repositorio de GitHub que estima conveniente, según lo desarrollado en el apartado [Gestión del código fuente](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)
  
 
 **3. Integración continua con Travis CI**    
@@ -36,7 +36,7 @@ Realizaremos un recorrido secuencial para ilustrar el proceso y la relación ent
 **6. Despliegue en Google Cloud**
    Se ha instanciado una máquina virtual ubuntu en [Google Cloud](https://cloud.google.com), en donde se ha desplegado con [Docker-Compose](https://docs.docker.com/compose) tres contenedores [Docker](https://www.docker.com ) en producción. 
 
-   Se ha elaborado un ejecutable para lanzar en la instancia en la nube que se envía vía ssh desde local. El ejecutable se puede lanzar manualmente o incorporar a una lista de tareas, como por ejemplo cron en linux.     
+   Se ha elaborado un ejecutable para inicializar y/o actualizar la instancia en la nube que se envía vía ssh desde un equipo local. El ejecutable se puede lanzar manualmente o incorporar a una lista de tareas, como por ejemplo cron en linux.     
 
 _Imagen 1 - Mapa de principales herramientas_    
 ![Mapa](https://i.imgur.com/E6LI8Y3.jpg)
