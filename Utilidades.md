@@ -1,17 +1,18 @@
-# Ej subida desde modificación en local de rama de tarea signupInvestigation hasta rama master
+Se ha decido crear esta página para recoger los comandos de Git más utilizados, así como las funciones que tienen, con el fin de ayudar a su comprensión y facilitar su uso entre los miembros del equipo.
 
+## Subir una modificación en local de la rama 'ramaPrueba' hasta la rama master.
 
-Situarse en repositorio local (comprobar con ls -a que tenemos el archivo .git)
+Nos situamos en repositorio local (comprobar con ls -a que tenemos el archivo .git)
 
-Desde rama sigupInvestigation:
+Situados en la rama ramaPrueba:
 
-git pull origin signupInvestigacion
+git pull origin ramaPrueba
 
 git add .    (desde esa carpeta, por tanto situarse en raiz del proyecto)
 
 git commit
 
-git push origin signupInvestigacion 
+git push origin ramaPrueba
 
 git checkout develop 
 
