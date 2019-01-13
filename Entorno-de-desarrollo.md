@@ -40,7 +40,9 @@ Creando repositorio local:
 
 > `apt-get install -y gitgit init`
 
-> `git remote add origin https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git`
+> `git remote add origin "url del repositorio"`
+
+_En el caso de autenticación: https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion.git_
 
 > `git config user.name “usuario”`
 
