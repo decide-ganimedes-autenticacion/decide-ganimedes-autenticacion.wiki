@@ -32,7 +32,7 @@ Por tanto, nuestro repositorio se utilizará de la siguiente forma, describiendo
 23. Cambiar los archivos necesarios para que, al subir el código de la rama `masterPR` a la rama `master` del repositorio padre, no surjan conflictos de configuración.
 24. Realizar un pull request desde GitHub de nuestra rama `masterPR` a la rama `master` del repositorio padre.
 
-- **[Ejemplo práctico completo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Ejercicio-de-propuesta-de-cambios)**: En este enlace se puede ver un ejemplo completo de propuesta de cambio dentro de nuestro repositorio. El ejemplo muestra más herramientas y pasos en la gestión del equipo, aparte de los nombrados en este apartado, pero se hace uso de todo lo mencionado anteriormente.
+**[Ejemplo práctico completo](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/wiki/Ejercicio-de-propuesta-de-cambios)**: En este enlace se puede ver un ejemplo completo de propuesta de cambio dentro de nuestro repositorio. El ejemplo muestra más herramientas y pasos en la gestión del equipo, aparte de los nombrados en este apartado, pero se hace uso de todo lo mencionado anteriormente.
 
 ### Commits
 - Un commit debe contener tan solo cambios referentes a una única incidencia. Esto no quiere decir que sólo pueda cambiarse una funcionalidad, pero hay que tratar de evitar que se realicen commits que contengan correcciones de varias incidencias.
