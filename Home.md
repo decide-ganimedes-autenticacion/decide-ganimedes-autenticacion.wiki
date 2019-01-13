@@ -6,7 +6,7 @@
 - [Castilla Marín, Daniel](https://github.com/mrchavea): 0
 - [Iglesias Domínguez, David](https://github.com/davigldom): 100
 - [Jara Álvarez, Carmen](https://github.com/carjaralv): 0
-- [Rodríguez Gallego, Javier](https://github.com/javirogo): -(-1000)
+- [Rodríguez Gallego, Javier](https://github.com/javirogo): -(-(-1000))
 - [Toro Matas, Ruben](https://github.com/Rubentoro): 0
 
 ## Enlaces de Interés:
