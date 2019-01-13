@@ -60,18 +60,8 @@ Una vez que esté cerrada la votación, el administrador podrá hacer el cómput
 
 ![image](https://user-images.githubusercontent.com/28593750/51074760-23e13780-1683-11e9-97a8-d6762f1c116c.png)
 
-
- 
-
-
  Los datos se encuentran el una base de datos creada en PostgreSQL. 
 
-
-
-
-
-### Gestión de la construcción e integración continua
-Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a la rama master de este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
 
 ### Gestión del equipo (En desarrollo) -> Apartado extra correspondiente al primer tema de teoria que se puede completar por ejemplo con como resolver los conflictos que puede haber dentro del equipo
 
