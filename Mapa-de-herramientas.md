@@ -1,25 +1,28 @@
 ## Mapa de principales herramientas
 Realizaremos un recorrido secuencial para ilustrar el proceso y la relacción entre las principales herramientas del proyecto:
 
-**1. Creación del código**  
+**1 Creación del código**  
   
    Se utiliza [Django](https://www.djangoproject.com/) como framework    
-   
-
-   El IDE utilizado por el equipo ha sido [Visual Studio Code](https://code.visualstudio.com/)   
-   
-
+   El IDE utilizado por el equipo ha sido [Visual Studio Code](https://code.visualstudio.com/)    
    Tambien ha sido primordial el uso de la [Terminal](https://help.ubuntu.com/community/UsingTheTerminal) de Ubuntu y Debian    
-   
+
+   Cada componente del equipo trabaja y codifica según su planificación individual con las herramientas que estime, que en este caso han coincidido en las arriba mencionadas.
 
 **2. Subida a GitHub**    
 
-   [GitHub](https://github.com) es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git.    
+   [GitHub](https://github.com) es una plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git. 
+
+
+   Cada componente del equipo realiza las subidas al repositorio de GitHub que estima conveniente, según lo desarrollado en el apartado.......
+ 
 
 **3. Integración continua con Travis CI**    
    
    [Travis CI](https://travis-ci.org) es un servicio para construir y testear software alojado en GitHub. También permite programar una serie de tareas e imponer condiciones para su realización.
    
+
+   Si la subida se solicita al repositorio es a una rama común, travis se activa realizando una construcción del proyecto y lanzando los test del mismo de forma previa, abortando la operación en caso de error o fallo. 
 
 **4. Lanzamiento de release**    
    Lanzamiento de release etiquetada en github con travis
