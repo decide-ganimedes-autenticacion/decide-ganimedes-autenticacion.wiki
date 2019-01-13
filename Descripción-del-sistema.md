@@ -126,8 +126,25 @@ No existía seguridad contra el registro de bots en la web, lo que podía ocasio
 Se ha utilizado recaptchaV2 ofrecida por Google y la integración de esta mediante una librería externa llamada django-nocaptcha-recaptcha para evitar el spam de bots que podrían afectar al funcionamiento de la web.
 Para ello se ha introducido la función de la API django-nocaptcha-recaptcha en form.py y el correspondiente atributo para crear el cuadro en la vista de signup.html. Ver la [issue #84](https://github.com/decide-ganimedes-autenticacion/decide-ganimedes-autenticacion/issues/84)
 
-#### Relación con los demás módulos de Decide-ganimedes
-Ha sido necesario comunicarse con todos los módulos para poner en común el CCS y la traducción de la web completa. Para ello se ha escogido un integrante de cada módulo que se ha encargado de integrarse con los demás. Con la separación del inicio de sesión de votación a individual ha sido necesario comunicarse con el módulo de votación para hacer las pruebas de errores y llegar al acuerdo de como se debía realizar el cambio. Ha sido necesaria la intervención de todos los módulos en el arreglo del padre decide-ganimedes por el error ocurrido en el Milestone 2 cuando se rompió por un error en la subida del código al repositorio padre por algún módulo.
+### Relación con los demás módulos de Decide-ganimedes
+
+**Integración entre todos los módulos**
+
+- Ha sido necesario comunicarse con todos los módulos para poner en común el CCS y la traducción de la web completa. Para ello se ha escogido un integrante de cada módulo que se ha encargado de integrarse con los demás.
+
+- Ha sido necesaria la intervención de todos los módulos en el arreglo del padre decide-ganimedes por el error ocurrido en el Milestone 2 cuando se rompió por un error en la subida del código al repositorio padre por algún módulo.
+
+**Almacenamiento**
+
+- Se han tenido que integrar los datos del usuario, así como la utilización del token.
+
+**Censo y cabina**
+
+- Utilizan nuestra autenticación para realizar sus acciones.
+
+**visualización**
+
+- Utilizan los datos de usuario que facilitamos, a petición suya, para realizar estadísticas.
 
 ### Enumeración explícita de los cambios que se han desarrollado
 1. Se ha implementado una vista totalmente nueva de registro de usuario.
